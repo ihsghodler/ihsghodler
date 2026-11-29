@@ -238,7 +238,7 @@ span.ix-ubah { display: inline; }
   .ix-table.is-hp:not(.is-semua-baris) tr.ix-hp-lebih, .ix-table.is-hp:not(.is-semua-baris) tr.ix-hp-lebih + tr.is-note { display: none !important; }
   .ix-scroll + .ix-hp-btn + .ix-hp-btn { margin-top: 6px; }
 }
-</style><link rel="stylesheet" href="assets/menu-situs.css?v=ecea01ea"><link rel="stylesheet" href="assets/dashboard-hp.css?v=ec947b02"></head><body><script src="pengaturan.js?v=609b9a6d"></script><script src="assets/menu-situs.js?v=0d80a92d"></script><div id="dash-root"><div class="ix-latar" id="latar" aria-hidden="true" data-draw="latar" data-source="ihsg_harian"></div>
+</style><link rel="stylesheet" href="assets/menu-situs.css?v=ecea01ea"></head><body><script src="pengaturan.js?v=609b9a6d"></script><script src="assets/menu-situs.js?v=0d80a92d"></script><div id="dash-root"><div class="ix-latar" id="latar" aria-hidden="true" data-draw="latar" data-source="ihsg_harian"></div>
 <div class="ix">
   <header class="ix-head" id="kepala">
     <p class="ix-update" id="pembaruan-terakhir"><span class="ix-update-titik" aria-hidden="true"></span>Terakhir diperbarui <b data-draw="fig" data-source="ringkasan" data-field="diperbarui_label" data-row="0">—</b></p>
@@ -1375,4 +1375,4 @@ dash.draw('tb-a-butir', (tb) => { const A = diPekan('arsip_butir'); if (!A) retu
 dash.draw('tb-riwayat', (tb) => { const H = rowsOf('riwayat'); if (!H) return tb.replaceChildren();
   isi(tb, H, (r) => r.pekan, [['is-nowrap is-strong', (r) => r.label], ['is-num', (r) => num(r.dasar, 2)], ['is-num', (r) => num(r.bawah)], ['is-num', (r) => num(r.atas)], ['is-nowrap', (r) => r.bias],
     ['is-num', (r) => num(r.tutup_akhir, 2)], ['is-num', (r) => delta(r.pct)], ['is-nowrap', (r) => pill(r.dalam_rentang)], ['is-nowrap', (r) => pill(r.arah_tepat)], ['is-num', (r) => num(r.jml_simpang)], ['is-wide', (r) => r.pelajaran || '\u2014']]); });
-</script><script>window.__run();</script><script src="assets/dashboard-hp.js?v=3b796f1b"></script></body></html>
+</script><script>window.__run();</script></body></html>
