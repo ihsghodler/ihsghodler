@@ -16,7 +16,7 @@
   },
   {
    "label": "Data ditarik",
-   "value": "2026-11-29T19:34:14+07:00"
+   "value": "2026-11-29T19:38:14+07:00"
   }
  ],
  "ringkasan": [
@@ -24,11 +24,11 @@
    "pekan": "2026-11-30",
    "label_pekan": "30 Nov – 4 Des 2026",
    "data_per": "2026-11-27",
-   "dibuat": "2026-11-29T19:34:57+07:00",
-   "diperbarui": "2026-11-29T19:34:57+07:00",
+   "dibuat": "2026-11-29T19:39:09+07:00",
+   "diperbarui": "2026-11-29T19:39:09+07:00",
    "ihsg_dasar": 5338.46,
    "ihsg_w1": 3.73,
-   "diperbarui_label": "Minggu, 29 Nov 2026, 19.34 WIB",
+   "diperbarui_label": "Minggu, 29 Nov 2026, 19.39 WIB",
    "skor": 0.51,
    "bias": "Cenderung menguat",
    "bias_kode": "naik",
@@ -196,11 +196,11 @@
    "faktor": "Bitcoin",
    "bobot": 11.0,
    "ukuran": "Perubahan 7 hari (termasuk akhir pekan)",
-   "nilai": -4.02,
+   "nilai": -4.03,
    "tren": "di bawah MA20, MA20 menurun",
-   "skor": -1.3,
-   "terakhir": 58702.35,
-   "kontribusi": -0.143,
+   "skor": -1.31,
+   "terakhir": 58697.68,
+   "kontribusi": -0.144,
    "arah": "menekan",
    "pantauan": 0,
    "wtd": null,
@@ -1671,21 +1671,21 @@
    "id": "btc",
    "nama": "Bitcoin",
    "kelompok": "Faktor",
-   "terakhir": 58702.0,
+   "terakhir": 58698.0,
    "tanggal": "2026-11-29",
-   "w1": -4.02,
-   "m1": -21.29,
+   "w1": -4.03,
+   "m1": -21.3,
    "satuan": "%",
    "vs_ma20": -7.64,
    "tren": "di bawah MA20",
    "kini": null,
    "wtd": null,
    "urut": 27,
-   "harga_terakhir": 58702.0,
+   "harga_terakhir": 58698.0,
    "tgl_terakhir": "2026-11-29",
    "h1": 59321.0,
    "tgl_h1": "2026-11-28",
-   "dod": -1.04,
+   "dod": -1.05,
    "sementara": 1
   },
   {
@@ -1842,6 +1842,30 @@
    "status": "menunggu",
    "catatan": "",
    "jenis": "arus pasif"
+  },
+  {
+   "konsensus_lama": "Pendapatan ±US$109 miliar; EPS ±US$2,47",
+   "tren_lama": "naik",
+   "berubah_tgl": "2026-11-29",
+   "id": "us-nvda",
+   "tanggal": "2026-12-01",
+   "hari": "Selasa",
+   "jam_wib": "",
+   "wilayah": "AS",
+   "agenda": "Pemeriksaan Kongres atas Nvidia",
+   "periode": "",
+   "sebelumnya": "",
+   "konsensus": "",
+   "tren": "",
+   "tren_catatan": "Wawancara tertutup DPR AS 1 Des; sumber menyebut dengar pendapat Senat 3 Des (jadwal belum pasti).",
+   "penting": "sedang",
+   "pantau": "Temuan baru soal akuntansi Nvidia bisa memicu lagi aksi jual saham AI dan menekan EIDO.",
+   "aktual": "",
+   "hasil": "",
+   "efek": "",
+   "status": "menunggu",
+   "catatan": "",
+   "jenis": ""
   },
   {
    "konsensus_lama": null,
@@ -2799,6 +2823,15 @@
   {
    "id": "b01",
    "tanggal": "2026-11-29",
+   "ringkasan": "Analis melihat peluang rebound berlanjut Senin; rebalancing MSCI dan FTSE dinilai bisa menarik beli asing ke bank besar, sementara ambil untung dan ex-dividen interim BBCA berpotensi memicu volatilitas.",
+   "sumber": "Kontan",
+   "url": "https://investasi.kontan.co.id/news/ihsg-diproyeksi-rebound-pada-senin-30112026-cermati-sentimen-pendorongnya",
+   "lingkup": "Domestik",
+   "dampak": "positif"
+  },
+  {
+   "id": "b02",
+   "tanggal": "2026-11-29",
    "ringkasan": "Rupiah diperkirakan bergerak Rp18.250–18.550 pekan ini karena pasar memperhitungkan kenaikan bunga The Fed 25 bps pada pertengahan Desember dan kekhawatiran kenaikan lanjutan pada 2027.",
    "sumber": "Investor Daily",
    "url": "https://investor.id/market/463746/rupiah-pekan-depan-berpotensi-melemah-hingga-rp-18550",
@@ -2806,7 +2839,7 @@
    "dampak": "negatif"
   },
   {
-   "id": "b02",
+   "id": "b03",
    "tanggal": "2026-11-29",
    "ringkasan": "JISDOR mencetak rekor terlemah Rp18.390 pada Kamis; usulan tarif Section 301 AS menempatkan Indonesia di kelompok 18% yang bisa naik ke 25% bila perundingan gagal, dengar pendapat publik Januari 2027.",
    "sumber": "Legawa",
@@ -2815,7 +2848,7 @@
    "dampak": "negatif"
   },
   {
-   "id": "b03",
+   "id": "b04",
    "tanggal": "2026-11-29",
    "ringkasan": "OPEC+ bertemu Minggu untuk menetapkan target produksi 2027 di tengah perselisihan kapasitas anggota dan perkiraan surplus minyak; perpanjangan kuota yang berlaku dinilai paling mungkin.",
    "sumber": "The Washington Post",
@@ -2824,7 +2857,7 @@
    "dampak": "netral"
   },
   {
-   "id": "b04",
+   "id": "b05",
    "tanggal": "2026-11-29",
    "ringkasan": "Pekan ini padat data: PMI manufaktur, inflasi November, dan neraca dagang RI pada Selasa, lalu ISM dan data tenaga kerja AS menjelang FOMC 8–9 Desember.",
    "sumber": "CNBC Indonesia",
@@ -2833,7 +2866,7 @@
    "dampak": "netral"
   },
   {
-   "id": "b05",
+   "id": "b06",
    "tanggal": "2026-11-28",
    "ringkasan": "IHSG naik 3,73% sepekan ke 5.338,45, tetapi asing masih jual bersih Rp163 miliar di pasar reguler; rebalancing MSCI awal Desember berpotensi menambah volatilitas BRPT dan BRMS.",
    "sumber": "Kontan",
@@ -2842,7 +2875,7 @@
    "dampak": "netral"
   },
   {
-   "id": "b06",
+   "id": "b07",
    "tanggal": "2026-11-28",
    "ringkasan": "Meski IHSG menguat, TLKM menjadi saham dengan jual bersih asing terbesar sepanjang pekan terakhir November.",
    "sumber": "Kontan",
@@ -2851,7 +2884,7 @@
    "dampak": "negatif"
   },
   {
-   "id": "b07",
+   "id": "b08",
    "tanggal": "2026-11-27",
    "ringkasan": "IHSG melonjak ±1,8% ke 5.338 pada Jumat; asing beli bersih dengan BBCA, BUMI, dan BBRI paling banyak dibeli. Media lain mencatat beli bersih seluruh pasar ±Rp1,01 triliun.",
    "sumber": "Kompas",
@@ -2860,7 +2893,7 @@
    "dampak": "positif"
   },
   {
-   "id": "b08",
+   "id": "b09",
    "tanggal": "2026-11-27",
    "ringkasan": "Wall Street menutup pekan terbaik dalam lebih dari setahun: S&P 500 naik ±5,6% dan Nasdaq ±6,7% sepekan dipimpin pemulihan saham AI dan chip, meski November masih negatif.",
    "sumber": "Spectrum News (AP)",
@@ -2869,7 +2902,7 @@
    "dampak": "positif"
   },
   {
-   "id": "b09",
+   "id": "b10",
    "tanggal": "2026-11-27",
    "ringkasan": "Jajak pendapat Reuters memperkirakan PMI manufaktur resmi China November 49,4, naik tipis dari 49,3 tetapi masih kontraksi; PMI RatingDog diperkirakan turun ke 51,5.",
    "sumber": "Investing.com (Reuters)",
@@ -2878,7 +2911,7 @@
    "dampak": "netral"
   },
   {
-   "id": "b10",
+   "id": "b11",
    "tanggal": "2026-11-27",
    "ringkasan": "Laba industri China Oktober melonjak 20,1% setahun, tercepat sejak Mei; laba sektor tambang naik 38,8%, menopang sentimen komoditas.",
    "sumber": "MLQ.ai",
@@ -2887,7 +2920,7 @@
    "dampak": "positif"
   },
   {
-   "id": "b11",
+   "id": "b12",
    "tanggal": "2026-11-26",
    "ringkasan": "USTR mengusulkan tarif tambahan hingga 18% untuk barang asal Indonesia lewat penyelidikan Section 301 atas 14 negara; rupiah sempat ditutup di rekor terlemah.",
    "sumber": "CNBC Indonesia",
@@ -2904,6 +2937,30 @@
    "resistance": "5.340–5.400",
    "sumber": "Kontan",
    "url": "https://investasi.kontan.co.id/news/ihsg-rebound-373-sepekan-simak-proyeksi-dan-rekomendasi-saham-untuk-pekan-depan"
+  },
+  {
+   "sekuritas": "Mirae Asset Sekuritas",
+   "pandangan": "Peluang rebound Senin; rebalancing MSCI–FTSE bisa menarik asing ke bank besar, waspadai ambil untung",
+   "support": "5.276 dan 5.194",
+   "resistance": "5.409–5.503",
+   "sumber": "Kontan",
+   "url": "https://investasi.kontan.co.id/news/ihsg-diproyeksi-rebound-pada-senin-30112026-cermati-sentimen-pendorongnya"
+  },
+  {
+   "sekuritas": "MNC Sekuritas",
+   "pandangan": "Menguat terbatas dengan volatilitas tinggi jelang penutupan Senin akibat rebalancing MSCI",
+   "support": "5.200–5.245",
+   "resistance": "5.385–5.400 (lanjutan 5.520)",
+   "sumber": "Faktual Indonesia",
+   "url": "https://faktualid.com/ekonomi/aagwaa/ihsg-bei-menguat-seiring-optimisme-penegakan-hukum-otoritas-pekan-depan-bergerak-fluktuatif/"
+  },
+  {
+   "sekuritas": "Republik Investor",
+   "pandangan": "Pemulihan menguat bila tembus 5.350–5.400; waspadai kenaikan yang hanya short covering",
+   "support": "5.300",
+   "resistance": "5.350–5.400",
+   "sumber": "Kontan",
+   "url": "https://investasi.kontan.co.id/news/ihsg-diproyeksi-rebound-pada-senin-30112026-cermati-sentimen-pendorongnya"
   }
  ],
  "pelacakan": [
@@ -3186,6 +3243,20 @@
    "dampak_alasan": ""
   },
   {
+   "id": "k-us-nvda",
+   "kategori": "Kalender",
+   "butir": "Pemeriksaan Kongres atas Nvidia",
+   "proyeksi": "Tanpa konsensus angka",
+   "aktual": "Dijadwalkan 1 Des",
+   "status": "menunggu",
+   "catatan": "",
+   "urut": 15,
+   "implikasi": "Menunggu rilis",
+   "implikasi_kode": "tunggu",
+   "dampak": "",
+   "dampak_alasan": ""
+  },
+  {
    "id": "k-ez-cpi",
    "kategori": "Kalender",
    "butir": "Inflasi Zona Euro (flash)",
@@ -3193,7 +3264,7 @@
    "aktual": "Dijadwalkan 1 Des, 17:00 WIB",
    "status": "menunggu",
    "catatan": "",
-   "urut": 15,
+   "urut": 16,
    "implikasi": "Menunggu rilis",
    "implikasi_kode": "tunggu",
    "dampak": "",
@@ -3207,7 +3278,7 @@
    "aktual": "Dijadwalkan 1 Des, 22:00 WIB",
    "status": "menunggu",
    "catatan": "",
-   "urut": 16,
+   "urut": 17,
    "implikasi": "Menunggu rilis",
    "implikasi_kode": "tunggu",
    "dampak": "",
@@ -3221,7 +3292,7 @@
    "aktual": "Dijadwalkan 1 Des, 22:00 WIB",
    "status": "menunggu",
    "catatan": "",
-   "urut": 17,
+   "urut": 18,
    "implikasi": "Menunggu rilis",
    "implikasi_kode": "tunggu",
    "dampak": "",
@@ -3235,7 +3306,7 @@
    "aktual": "Dijadwalkan 2 Des, 20:15 WIB",
    "status": "menunggu",
    "catatan": "",
-   "urut": 18,
+   "urut": 19,
    "implikasi": "Menunggu rilis",
    "implikasi_kode": "tunggu",
    "dampak": "",
@@ -3249,7 +3320,7 @@
    "aktual": "Dijadwalkan 3 Des, 20:30 WIB",
    "status": "menunggu",
    "catatan": "",
-   "urut": 19,
+   "urut": 20,
    "implikasi": "Menunggu rilis",
    "implikasi_kode": "tunggu",
    "dampak": "",
@@ -3263,7 +3334,7 @@
    "aktual": "Dijadwalkan 3 Des, 22:00 WIB",
    "status": "menunggu",
    "catatan": "",
-   "urut": 20,
+   "urut": 21,
    "implikasi": "Menunggu rilis",
    "implikasi_kode": "tunggu",
    "dampak": "",
@@ -3277,7 +3348,7 @@
    "aktual": "Dijadwalkan 4 Des, 20:30 WIB",
    "status": "menunggu",
    "catatan": "",
-   "urut": 21,
+   "urut": 22,
    "implikasi": "Menunggu rilis",
    "implikasi_kode": "tunggu",
    "dampak": "",
@@ -3291,7 +3362,7 @@
    "aktual": "Dijadwalkan 4 Des, 22:00 WIB",
    "status": "menunggu",
    "catatan": "",
-   "urut": 22,
+   "urut": 23,
    "implikasi": "Menunggu rilis",
    "implikasi_kode": "tunggu",
    "dampak": "",
@@ -3305,7 +3376,7 @@
    "aktual": "Belum ada data pekan ini",
    "status": "menunggu",
    "catatan": "",
-   "urut": 23,
+   "urut": 24,
    "implikasi": "Menunggu data",
    "implikasi_kode": "tunggu",
    "dampak": "",
@@ -3319,7 +3390,7 @@
    "aktual": "Belum ada data pekan ini",
    "status": "menunggu",
    "catatan": "",
-   "urut": 24,
+   "urut": 25,
    "implikasi": "Menunggu data",
    "implikasi_kode": "tunggu",
    "dampak": "",
@@ -3333,7 +3404,7 @@
    "aktual": "Belum ada data pekan ini",
    "status": "menunggu",
    "catatan": "",
-   "urut": 25,
+   "urut": 26,
    "implikasi": "Menunggu data",
    "implikasi_kode": "tunggu",
    "dampak": "",
@@ -3347,7 +3418,7 @@
    "aktual": "Belum ada data pekan ini",
    "status": "menunggu",
    "catatan": "",
-   "urut": 26,
+   "urut": 27,
    "implikasi": "Menunggu data",
    "implikasi_kode": "tunggu",
    "dampak": "",
@@ -3361,7 +3432,7 @@
    "aktual": "Belum ada data pekan ini",
    "status": "menunggu",
    "catatan": "",
-   "urut": 27,
+   "urut": 28,
    "implikasi": "Menunggu data",
    "implikasi_kode": "tunggu",
    "dampak": "",
@@ -3375,7 +3446,7 @@
    "aktual": "Belum ada data pekan ini",
    "status": "menunggu",
    "catatan": "",
-   "urut": 28,
+   "urut": 29,
    "implikasi": "Menunggu data",
    "implikasi_kode": "tunggu",
    "dampak": "",
@@ -3389,7 +3460,7 @@
    "aktual": "Belum ada data pekan ini",
    "status": "menunggu",
    "catatan": "",
-   "urut": 29,
+   "urut": 30,
    "implikasi": "Menunggu data",
    "implikasi_kode": "tunggu",
    "dampak": "",
@@ -3403,7 +3474,7 @@
    "aktual": "Belum ada data pekan ini",
    "status": "menunggu",
    "catatan": "",
-   "urut": 30,
+   "urut": 31,
    "implikasi": "Menunggu data",
    "implikasi_kode": "tunggu",
    "dampak": "",
@@ -3417,7 +3488,7 @@
    "aktual": "Belum ada data pekan ini",
    "status": "menunggu",
    "catatan": "",
-   "urut": 31,
+   "urut": 32,
    "implikasi": "Menunggu data",
    "implikasi_kode": "tunggu",
    "dampak": "",
@@ -3707,7 +3778,7 @@
    "label": "30 Nov – 4 Des 2026",
    "faktor": "Bitcoin",
    "bobot": 11.0,
-   "skor": -1.3,
+   "skor": -1.31,
    "arah": "menekan",
    "pekan_itu": null,
    "status": "menunggu"
@@ -4660,6 +4731,17 @@
    "catatan": ""
   },
   {
+   "id": "2026-11-30-k-us-nvda",
+   "pekan": "2026-11-30",
+   "label": "30 Nov – 4 Des 2026",
+   "kategori": "Kalender",
+   "butir": "Pemeriksaan Kongres atas Nvidia",
+   "proyeksi": "Tanpa konsensus angka",
+   "aktual": "Dijadwalkan 1 Des",
+   "status": "menunggu",
+   "catatan": ""
+  },
+  {
    "id": "2026-11-30-k-ez-cpi",
    "pekan": "2026-11-30",
    "label": "30 Nov – 4 Des 2026",
@@ -5481,6 +5563,17 @@
    "label": "30 Nov – 4 Des 2026",
    "tanggal": "2026-12-01",
    "agenda": "BPS: neraca dagang Okt, inflasi Nov",
+   "konsensus": "",
+   "aktual": "",
+   "hasil": "",
+   "status": "menunggu"
+  },
+  {
+   "id": "2026-11-30-us-nvda",
+   "pekan": "2026-11-30",
+   "label": "30 Nov – 4 Des 2026",
+   "tanggal": "2026-12-01",
+   "agenda": "Pemeriksaan Kongres atas Nvidia",
    "konsensus": "",
    "aktual": "",
    "hasil": "",
