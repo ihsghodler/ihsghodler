@@ -235,6 +235,8 @@ span.ix-ubah { display: inline; }
   .ix-table.is-hp tr.is-buka + tr.is-note { display: flex; padding-top: 0; }
   .ix-table.is-hp tr.is-buka + tr.is-note td { display: block; flex: 1 1 100%; }
   .ix-table.is-hp tr.has-note.is-buka { border-bottom: 0; }
+  .ix-table.is-hp:not(.is-semua-baris) tr.ix-hp-lebih, .ix-table.is-hp:not(.is-semua-baris) tr.ix-hp-lebih + tr.is-note { display: none !important; }
+  .ix-scroll + .ix-hp-btn + .ix-hp-btn { margin-top: 6px; }
 }
 </style><link rel="stylesheet" href="assets/menu-situs.css?v=ecea01ea"><link rel="stylesheet" href="assets/dashboard-hp.css?v=ec947b02"></head><body><script src="pengaturan.js?v=609b9a6d"></script><script src="assets/menu-situs.js?v=0d80a92d"></script><div id="dash-root"><div class="ix-latar" id="latar" aria-hidden="true" data-draw="latar" data-source="ihsg_harian"></div>
 <div class="ix">
@@ -812,6 +814,7 @@ const UTAMA = {
   'tabel-rekam': [0, 1], 'tabel-kalibrasi': [0, 2], 'tabel-riwayat': [0, 6], 'tabel-a-harian': [0, 1, 2], 'tabel-a-faktor': [0, 2],
   'tabel-a-kalender': [1, 4], 'tabel-a-butir': [1, 4],
 };
+const BARIS_RINGKAS = 5;
 // Pasang (sekali) tombol lipat tepat setelah `anchor`; label(terbuka) memberi teksnya.
 function tombolHp(anchor, key, label, onKlik, kecil) {
   let b = anchor.nextElementSibling;
@@ -840,7 +843,15 @@ function rapikanHp() {
   root.querySelectorAll('table.ix-table').forEach((tb) => {
     tb.classList.add('is-hp');
     const heads = [...tb.querySelectorAll('thead th')].map((th) => th.textContent.trim()), utama = UTAMA[tb.id] || [0, 1];
-    let adaRinci = false;
+    let adaRinci = false, nData = 0;
+    // tabel panjang diringkas: hanya BARIS_RINGKAS baris data pertama yang tampil sampai "Lihat semua" diketuk
+    const semua = [...tb.querySelectorAll('tbody tr')], total = semua.filter((tr) => !tr.classList.contains('is-group') && !tr.classList.contains('is-note') && tr.children.length > 1).length;
+    const ringkas = total > BARIS_RINGKAS + 2;
+    semua.forEach((tr) => {
+      const data = !tr.classList.contains('is-group') && !tr.classList.contains('is-note') && tr.children.length > 1;
+      if (data) nData++;
+      tr.classList.toggle('ix-hp-lebih', ringkas && (data ? nData > BARIS_RINGKAS : nData >= BARIS_RINGKAS && !tr.classList.contains('is-note')));
+    });
     tb.querySelectorAll('tbody tr').forEach((tr) => {
       if (tr.classList.contains('is-group') || tr.classList.contains('is-note')) return;
       const tds = [...tr.children];
@@ -860,8 +871,11 @@ function rapikanHp() {
       if (rinci) adaRinci = true;
     });
     const wrap = tb.closest('.ix-scroll') || tb;
-    if (adaRinci) tombolHp(wrap, 'tabel', (o) => (o ? 'Tutup semua rincian' : 'Buka semua rincian'), (o) => tb.querySelectorAll('tr.ix-hp-row').forEach((tr) => tr.classList.toggle('is-buka', o)));
-    else hapusTombolHp(wrap, 'tabel');
+    let anchor = wrap;
+    if (ringkas) anchor = tombolHp(wrap, 'baris', (o) => (o ? 'Tampilkan lebih sedikit' : 'Lihat semua (' + total + ' baris)'), (o) => tb.classList.toggle('is-semua-baris', o));
+    else { tb.classList.remove('is-semua-baris'); hapusTombolHp(wrap, 'baris'); }
+    if (adaRinci) tombolHp(anchor, 'tabel', (o) => (o ? 'Tutup semua rincian' : 'Buka semua rincian'), (o) => tb.querySelectorAll('tr.ix-hp-row').forEach((tr) => tr.classList.toggle('is-buka', o)));
+    else hapusTombolHp(anchor, 'tabel');
   });
   ujungTab();
 }
