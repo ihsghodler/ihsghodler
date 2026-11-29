@@ -181,6 +181,61 @@ span.ix-ubah { display: inline; }
 .ix-alok-pemicu, .ix-alok-geser { margin: 0; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); line-height: 1.55; max-width: 92ch; }
 .ix-alok-geser { padding: 8px 12px; border: 1px dashed var(--color-border-line); border-radius: 6px; color: var(--color-fg); }
 .ix-h3 { margin: var(--cds-gap-lg) 0 var(--cds-gap-xs); font-size: var(--cds-font-size-body); font-weight: var(--cds-font-weight-medium); color: var(--color-fg-muted); letter-spacing: .04em; text-transform: uppercase; }
+
+/* ---- Tampilan ponsel (lebar <= 600px). Tombol lipat dibuat ix.js; di layar lebar tombol disembunyikan. ---- */
+.ix-hp-btn { display: none; }
+@container (max-width: 600px) {
+  .ix { gap: var(--cds-gap-md); }
+  .ix-page { gap: var(--cds-gap-md); }
+  .ix-card { padding: 14px; }
+  .ix-hp-btn { display: block; width: 100%; margin-top: 10px; padding: 8px 12px; font: inherit; font-size: var(--cds-font-size-caption); font-weight: var(--cds-font-weight-medium);
+    color: var(--color-fg); background: none; border: 1px solid var(--color-border-line); border-radius: 8px; cursor: pointer; }
+  .ix-hp-btn.is-kecil { display: inline; width: auto; margin: 0 0 var(--cds-gap-sm); padding: 0; border: 0; text-decoration: underline; color: var(--color-fg-muted); }
+  /* C: tab menempel di atas, bisa digeser, tepi kanan memudar sebagai tanda masih ada tab lain */
+  .ix-tabs { position: sticky; top: 0; z-index: 5; background: var(--color-bg);
+    -webkit-mask-image: linear-gradient(90deg, #000 85%, transparent); mask-image: linear-gradient(90deg, #000 85%, transparent); }
+  .ix-tabs.is-ujung { -webkit-mask-image: none; mask-image: none; }
+  .ix-tab { padding: 10px 10px; }
+  /* A: empat KPI menjadi satu kartu "Sekilas" 2x2; penjelasan dibuka dengan tombol */
+  .ix-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0; background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); overflow: hidden; }
+  .ix-kpis > .ix-card { border: 0; border-radius: 0; padding: 10px 12px; }
+  .ix-kpis > .ix-card:nth-child(odd) { border-right: 1px solid var(--color-border-line); }
+  .ix-kpis > .ix-card:nth-child(-n+2) { border-bottom: 1px solid var(--color-border-line); }
+  .ix-kpis .ix-big { font-size: 20px; margin: 4px 0 2px; }
+  .ix-kpis .ix-kpi-label { font-size: 11px; letter-spacing: .02em; }
+  .ix-kpis:not(.is-buka) .ix-kpi-sub, .ix-kpis:not(.is-buka) .ix-skor-geser { display: none; }
+  .ix-kpis.is-buka { grid-template-columns: minmax(0, 1fr); }
+  .ix-kpis.is-buka > .ix-card { border-right: 0; border-bottom: 1px solid var(--color-border-line); }
+  .ix-kpis.is-buka > .ix-card:last-child { border-bottom: 0; }
+  .ix-kpis + .ix-hp-btn { margin-top: calc(-1 * var(--cds-gap-md) + 6px); }
+  /* B: keterangan dipotong dua baris, daftar panjang dan rincian komposisi dilipat */
+  .ix-sub:not(.is-buka) { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; margin-bottom: 2px; }
+  .ix-list:not(.is-buka) > li:nth-child(n+4) { display: none; }
+  .ix-list:not(.is-buka) > li:nth-child(3) { border-bottom: 0; padding-bottom: 0; }
+  #kartu-alokasi:not(.is-buka) :is(.is-acuan, .is-lalu, .ix-alok-pemicu, .ix-alok-geser, .ix-alok-rinci, .ix-note) { display: none; }
+  /* D: tabel menjadi daftar; ketuk baris untuk melihat semua kolomnya */
+  .ix-scroll { overflow: visible; }
+  .ix-table.is-hp, .ix-table.is-hp tbody { display: block; }
+  .ix-table.is-hp thead { display: none; }
+  .ix-table.is-hp tr { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; padding: 9px 0; border-bottom: 1px solid var(--color-border-line); }
+  .ix-table.is-hp tr:last-child { border-bottom: 0; }
+  .ix-table.is-hp td { display: none; padding: 0; border: 0; min-width: 0 !important; }
+  .ix-table.is-hp tr.ix-hp-row { cursor: pointer; }
+  .ix-table.is-hp tr.ix-hp-row::after { content: '▾'; order: 1; flex: none; font-size: 11px; color: var(--color-fg-muted); transition: transform .15s; }
+  .ix-table.is-hp tr.ix-hp-row.is-buka::after { transform: rotate(180deg); }
+  .ix-table.is-hp td.is-utama { display: block; order: 1; max-width: 50%; text-align: right; white-space: normal; }
+  .ix-table.is-hp td.is-utama.is-num { white-space: nowrap; }
+  .ix-table.is-hp td.is-utama.is-pertama { order: 0; flex: 1 1 0; max-width: none; text-align: left; white-space: normal; font-weight: var(--cds-font-weight-medium); }
+  .ix-table.is-hp tr.is-buka td:not(.is-utama) { display: block; order: 2; flex: 1 1 100%; font-size: var(--cds-font-size-caption); text-align: right; white-space: normal; }
+  .ix-table.is-hp tr.is-buka td:not(.is-utama)::before { content: attr(data-label); float: left; max-width: 45%; margin-right: 12px; text-align: left; color: var(--color-fg-muted); }
+  .ix-table.is-hp tr.is-buka td:not(.is-utama) > * { white-space: normal; }
+  .ix-table.is-hp tr.is-buka td.is-detail-awal { margin-top: 6px; padding-top: 6px; border-top: 1px dashed var(--color-border-line); }
+  .ix-table.is-hp tr.is-group td, .ix-table.is-hp tr.ix-hp-satu td { display: block; flex: 1 1 100%; text-align: left; }
+  .ix-table.is-hp tr.is-note { display: none; }
+  .ix-table.is-hp tr.is-buka + tr.is-note { display: flex; padding-top: 0; }
+  .ix-table.is-hp tr.is-buka + tr.is-note td { display: block; flex: 1 1 100%; }
+  .ix-table.is-hp tr.has-note.is-buka { border-bottom: 0; }
+}
 </style><link rel="stylesheet" href="assets/menu-situs.css?v=ecea01ea"><link rel="stylesheet" href="assets/dashboard-hp.css?v=ec947b02"></head><body><script src="pengaturan.js?v=609b9a6d"></script><script src="assets/menu-situs.js?v=0d80a92d"></script><div id="dash-root"><div class="ix-latar" id="latar" aria-hidden="true" data-draw="latar" data-source="ihsg_harian"></div>
 <div class="ix">
   <header class="ix-head" id="kepala">
@@ -736,9 +791,88 @@ function buka(id, link) {
   pages.forEach((p) => { p.hidden = p.id !== id; });
   tabs.forEach((t) => t.setAttribute('aria-selected', String(t.dataset.tab === id)));
   if (link) dash.setLink(id);
+  // ponsel: tab terpilih digeser ke layar, halaman naik ke awal tab bila sedang di bawah
+  const t = tabs.find((x) => x.dataset.tab === id), p = pages.find((x) => x.id === id);
+  if (t && navTab.scrollWidth > navTab.clientWidth) navTab.scrollTo({left: t.offsetLeft - 24, behavior: 'smooth'});
+  if (link && p && p.getBoundingClientRect().top < 0) window.scrollBy(0, p.getBoundingClientRect().top - navTab.offsetHeight - 8);
 }
+const navTab = root.querySelector('.ix-tabs');
 tabs.forEach((t) => t.addEventListener('click', () => buka(t.dataset.tab, true)));
 if (location.hash.length > 1) buka(location.hash.slice(1), false);
+const ujungTab = () => navTab.classList.toggle('is-ujung', navTab.scrollLeft + navTab.clientWidth >= navTab.scrollWidth - 4);
+navTab.addEventListener('scroll', ujungTab, {passive: true});
+
+// ---- tampilan ponsel: kartu dilipat dan tabel menjadi daftar ----
+// Tombol-tombol ini hanya tampil di lebar <= 600px (lihat ix.css); di layar lebar tidak berpengaruh.
+// Kolom utama tiap tabel di ponsel: indeks pertama = nama baris (kiri), sisanya angka di kanan.
+const UTAMA = {
+  'tabel-pasar': [0, 6, 7], 'tabel-level': [0, 1, 2], 'tabel-teknikal': [0, 2], 'tabel-faktor': [0, 8], 'tabel-sekuritas': [0, 1],
+  'tabel-kalender': [3, 0], 'tabel-hasil': [2, 6], 'tabel-nanti': [3, 0], 'tabel-sektor': [1, 10], 'tabel-ide': [0, 1, 12],
+  'tabel-ide-baru': [0, 1, 2], 'tabel-waspada': [0, 1], 'tabel-pelacakan': [0, 2, 3], 'tabel-evaluasi': [1, 0], 'tabel-kesesuaian': [1, 4],
+  'tabel-rekam': [0, 1], 'tabel-kalibrasi': [0, 2], 'tabel-riwayat': [0, 6], 'tabel-a-harian': [0, 1, 2], 'tabel-a-faktor': [0, 2],
+  'tabel-a-kalender': [1, 4], 'tabel-a-butir': [1, 4],
+};
+// Pasang (sekali) tombol lipat tepat setelah `anchor`; label(terbuka) memberi teksnya.
+function tombolHp(anchor, key, label, onKlik, kecil) {
+  let b = anchor.nextElementSibling;
+  if (!b || b.dataset.hp !== key) {
+    b = h('button', 'ix-hp-btn' + (kecil ? ' is-kecil' : '')); b.type = 'button'; b.dataset.hp = key;
+    b.addEventListener('click', () => { b.dataset.buka = b.dataset.buka === '1' ? '' : '1'; onKlik(b.dataset.buka === '1'); write(b, b._label(b.dataset.buka === '1')); });
+    anchor.after(b);
+  }
+  b._label = label; write(b, label(b.dataset.buka === '1'));
+  return b;
+}
+const hapusTombolHp = (anchor, key) => { const b = anchor.nextElementSibling; if (b && b.dataset.hp === key) b.remove(); };
+function rapikanHp() {
+  const kpi = root.querySelector('.ix-kpis');
+  if (kpi) tombolHp(kpi, 'kpi', (o) => (o ? 'Tutup penjelasan' : 'Penjelasan'), (o) => kpi.classList.toggle('is-buka', o));
+  root.querySelectorAll('.ix-sub').forEach((s) => {
+    if ((s.textContent || '').length > 110) tombolHp(s, 'sub', (o) => (o ? 'Ringkas' : 'Selengkapnya'), (o) => s.classList.toggle('is-buka', o), true);
+  });
+  root.querySelectorAll('ul.ix-list').forEach((ul) => {
+    const n = ul.children.length;
+    if (n > 3) tombolHp(ul, 'list', (o) => (o ? 'Tampilkan lebih sedikit' : 'Lihat semua (' + n + ')'), (o) => ul.classList.toggle('is-buka', o));
+    else { ul.classList.remove('is-buka'); hapusTombolHp(ul, 'list'); }
+  });
+  const alok = root.querySelector('#kartu-alokasi'), alokNote = alok && alok.querySelector(':scope > .ix-note');
+  if (alokNote) tombolHp(alokNote, 'alok', (o) => (o ? 'Tutup rincian' : 'Rincian dan pekan lalu'), (o) => alok.classList.toggle('is-buka', o));
+  root.querySelectorAll('table.ix-table').forEach((tb) => {
+    tb.classList.add('is-hp');
+    const heads = [...tb.querySelectorAll('thead th')].map((th) => th.textContent.trim()), utama = UTAMA[tb.id] || [0, 1];
+    let adaRinci = false;
+    tb.querySelectorAll('tbody tr').forEach((tr) => {
+      if (tr.classList.contains('is-group') || tr.classList.contains('is-note')) return;
+      const tds = [...tr.children];
+      if (tds.length === 1 && heads.length > 1) { tr.classList.add('ix-hp-satu'); return; }
+      tr.classList.remove('ix-hp-satu');
+      let col = 0, rinci = false;
+      tds.forEach((td) => {
+        const i = col; col += td.colSpan || 1;
+        if (heads[i] && td.dataset.label !== heads[i]) td.dataset.label = heads[i];
+        const u = utama.indexOf(i);
+        td.classList.toggle('is-utama', u >= 0);
+        td.classList.toggle('is-pertama', u === 0);
+        td.classList.toggle('is-detail-awal', u < 0 && !rinci);
+        if (u < 0) rinci = true;
+      });
+      tr.classList.toggle('ix-hp-row', rinci);
+      if (rinci) adaRinci = true;
+    });
+    const wrap = tb.closest('.ix-scroll') || tb;
+    if (adaRinci) tombolHp(wrap, 'tabel', (o) => (o ? 'Tutup semua rincian' : 'Buka semua rincian'), (o) => tb.querySelectorAll('tr.ix-hp-row').forEach((tr) => tr.classList.toggle('is-buka', o)));
+    else hapusTombolHp(wrap, 'tabel');
+  });
+  ujungTab();
+}
+root.addEventListener('click', (e) => {
+  const tr = e.target.closest('tr.ix-hp-row');
+  if (!tr || e.target.closest('a, button, select, input') || getComputedStyle(tr).display !== 'flex') return;
+  tr.classList.toggle('is-buka');
+});
+let jadwalHp = 0;
+new MutationObserver(() => { if (!jadwalHp) jadwalHp = requestAnimationFrame(() => { jadwalHp = 0; rapikanHp(); }); }).observe(root, {childList: true, subtree: true});
+rapikanHp();
 
 // ---- tooltip bersama untuk grafik ----
 function tipFor(el) {
