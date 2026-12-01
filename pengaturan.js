@@ -72,7 +72,7 @@ window.IHSG_SITUS = {
     },
     {
       id: 'whatsapp', jenis: 'tautan',
-      nama: 'WhatsApp',
+      nama: 'WA',
       ket: 'Hubungi IHSGHodler lewat WhatsApp',
       url: 'https://wa.me/6285122345992', ikon: 'whatsapp'   // samakan nomor dengan kontak.whatsapp di bawah
     }
