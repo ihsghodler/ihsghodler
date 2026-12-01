@@ -2320,6 +2320,30 @@
    "url": "https://www.mediakompeten.co.id/berita-saham-korporasi-terpopuler-november",
    "baru": false,
    "urut": 17
+  },
+  {
+   "id": "2026-10-01-aali-buyback",
+   "tanggal": "2026-10-01",
+   "dicatat": "2026-10-01",
+   "emiten": "AALI",
+   "kategori": "Buyback",
+   "teks": "Buyback saham maksimal Rp400 miliar dari kas internal pada 2 Oktober – 28 Desember 2026.",
+   "sumber": "Gotrade News",
+   "url": "https://www.heygotrade.com/id/news/aksi-korporasi-emiten-dooh-rights-issue-akuisisi-inet-dividen-interim-bmri-buyback-aali-dada-arb/",
+   "baru": false,
+   "urut": 18
+  },
+  {
+   "id": "2026-10-01-dooh-right-issue-inet",
+   "tanggal": "2026-10-01",
+   "dicatat": "2026-10-01",
+   "emiten": "DOOH, INET",
+   "kategori": "Right issue",
+   "teks": "Merancang right issue dengan potensi dilusi 95,24% untuk mendanai akuisisi INET senilai sekitar Rp2 triliun.",
+   "sumber": "Gotrade News",
+   "url": "https://www.heygotrade.com/id/news/aksi-korporasi-emiten-dooh-rights-issue-akuisisi-inet-dividen-interim-bmri-buyback-aali-dada-arb/",
+   "baru": false,
+   "urut": 19
   }
  ],
  "pasar": [
