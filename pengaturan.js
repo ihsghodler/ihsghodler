@@ -15,7 +15,7 @@
      ket   = keterangan singkat di bawah nama, tampil di pop-up.
      url   = alamat tujuan. Untuk halaman di situs ini harus sama dengan nama
              berkasnya, misalnya "cek-keuangan.html".
-     ikon  = grafik | dompet | perisai | youtube | instagram | tiktok | discord | tautan
+     ikon  = grafik | dompet | perisai | youtube | instagram | tiktok | discord | whatsapp | tautan
      jenis = "halaman" (halaman situs ini) atau "tautan" (situs luar, dibuka di tab baru)
 
    Urutan menu mengikuti urutan daftar di bawah.
@@ -69,6 +69,12 @@ window.IHSG_SITUS = {
       nama: 'Join discord!',
       ket: 'Diskusi bareng komunitas',
       url: 'https://discord.gg/3V3pH9ETeM', ikon: 'discord'
+    },
+    {
+      id: 'whatsapp', jenis: 'tautan',
+      nama: 'WhatsApp',
+      ket: 'Hubungi IHSGHodler lewat WhatsApp',
+      url: 'https://wa.me/6285122345992', ikon: 'whatsapp'   // samakan nomor dengan kontak.whatsapp di bawah
     }
   ],
 

@@ -35,6 +35,7 @@
     instagram: '<rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/>',
     tiktok: '<path d="M14 3.5v11a3.6 3.6 0 11-3.6-3.6"/><path d="M14 3.5c.4 2.6 2.2 4.4 5 4.6"/>',
     discord: '<path d="M7 7.5c3.2-1.4 6.8-1.4 10 0 1.7 2.4 2.5 5.3 2.3 8.5-1.5 1.2-3 1.9-4.6 2.2l-.9-1.6c-2.5.6-5.1.6-7.6 0l-.9 1.6c-1.6-.3-3.1-1-4.6-2.2C4.5 12.8 5.3 9.9 7 7.5z"/><circle cx="9.6" cy="12.6" r="1.2" fill="currentColor" stroke="none"/><circle cx="14.4" cy="12.6" r="1.2" fill="currentColor" stroke="none"/>',
+    whatsapp: '<path d="M4.5 19.5l1.1-3.8A8 8 0 1112 20a8 8 0 01-3.9-1z"/><path d="M9.2 8.6c.2-.4.6-.5.9-.3l.9 1.6c.1.3 0 .6-.2.8l-.4.4c.5 1 1.3 1.8 2.3 2.3l.4-.4c.2-.2.5-.3.8-.2l1.6.9c.3.2.3.6 0 .9-.5.6-1.3.9-2.1.6-2.1-.8-3.7-2.4-4.5-4.5-.2-.8 0-1.6.3-2.1z" fill="currentColor" stroke="none"/>',
     tautan: '<path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M19 14v5a1 1 0 01-1 1H5a1 1 0 01-1-1V6a1 1 0 011-1h5"/>',
     tutup: '<path d="M6 6l12 12M18 6L6 18"/>',
     panah: '<path d="M9 6l6 6-6 6"/>'

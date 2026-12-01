@@ -134,7 +134,12 @@
 .ms-i-instagram .ms-ikon { color: var(--ms-ig); }
 .ms-i-tiktok .ms-ikon { color: var(--ms-tt); }
 .ms-i-discord .ms-ikon { color: var(--ms-dc); }
+.ms-i-whatsapp .ms-ikon { color: #25d366; }
 
+/* Layar 1100–1399px: item sedikit dirapatkan agar delapan menu (termasuk WhatsApp) muat tanpa terpotong. */
+@media (min-width: 1100px) and (max-width: 1399px) {
+  .ms-item { padding: 0 7px; gap: 5px; }
+}
 /* Layar sedang dan kecil: logo disembunyikan (menu "Home" sudah ada) agar ketujuh menu muat. */
 @media (max-width: 1099px) {
   .ms-merek { display: none; }
