@@ -2116,6 +2116,80 @@
    "catatan": "Dicatat mingguan dari berita; MA terisi setelah riwayatnya cukup."
   }
  ],
+ "kabar_saham": [
+  {
+   "id": "2026-11-30-adro-dividen-interim",
+   "tanggal": "2026-11-30",
+   "dicatat": "2026-12-01",
+   "emiten": "ADRO",
+   "kategori": "Dividen",
+   "teks": "Bagi dividen interim tahun buku 2026 sebesar US$350 juta (sekitar Rp6,43 triliun), setara kira-kira Rp223 per saham atau 67,8% dari laba bersih sembilan bulan 2026. Indikasi yield sekitar 9% dari harga penutupan Rp2.470; nilai rupiah final mengikuti kurs tengah BI pada tanggal pencatatan.\nJadwal: cum 8 Des, ex 9 Des, recording 10 Des, pembayaran 17 Des 2026.",
+   "sumber": "Investor Daily",
+   "url": "https://investor.id/market/463972/muncul-dividen-interim-kisaran-rp-223-per-saham",
+   "baru": true,
+   "urut": 1
+  },
+  {
+   "id": "2026-11-30-mtel-buyback",
+   "tanggal": "2026-11-30",
+   "dicatat": "2026-12-01",
+   "emiten": "MTEL",
+   "kategori": "Buyback",
+   "teks": "Buyback saham maksimal Rp500 miliar (paling banyak 3,06% modal disetor) pada 30 November 2026 – 26 Februari 2027, dari kas internal dan tanpa RUPS. Alasannya menjaga stabilitas harga setelah saham turun lebih dari 61% sepanjang 2026; secara pro forma EPS naik dari Rp19,35 menjadi Rp19,84.",
+   "sumber": "Kontan; Investor Daily",
+   "url": "https://investasi.kontan.co.id/news/harga-saham-anjlok-61-emiten-telekomunikasi-ini-siapkan-rp-500-miliar-untuk-buyback",
+   "baru": true,
+   "urut": 2
+  },
+  {
+   "id": "2026-11-30-nest-patungan-yan-palace",
+   "tanggal": "2026-11-30",
+   "dicatat": "2026-12-01",
+   "emiten": "NEST",
+   "kategori": "Akuisisi & kerja sama",
+   "teks": "Mendirikan perusahaan patungan PT Swiftlet Life Science Industry di Semarang bersama Yan Palace Bio Health (International) Co., Ltd. Porsi NEST 49% (setor Rp1,84 miliar dari kas) dan Yan Palace 51%, total modal Rp3,75 miliar. Usahanya budidaya, perdagangan, dan penelitian burung walet. Yan Palace adalah pelanggan utama NEST.",
+   "sumber": "Kontan; Periskop",
+   "url": "https://periskop.id/pasar-modal/20261201/esta-indonesia-nest-usaha-patungan-walet-rp1-84-miliar",
+   "baru": true,
+   "urut": 3
+  },
+  {
+   "id": "2026-11-20-pgas-pipeline-proyek",
+   "tanggal": "2026-11-20",
+   "dicatat": "2026-12-01",
+   "emiten": "PGAS",
+   "kategori": "Proyek",
+   "teks": "Pipeline proyek yang rampung 2027–2028 (paparan publik 2026):\na. Pipa minyak Cikampek–Plumpang 96 km, kapasitas 79.800 barel per hari, untuk distribusi BBM Jabodetabek; progres fisik 64,6% (September 2026), target commissioning kuartal III/2027.\nb. Injection point biometana di Pagardewa, Sumatera Selatan; progres 76,6%, target commissioning kuartal I/2027.\nc. Terminal LNG Teluk Lamong, Jawa Timur; progres fisik masih 0,9%, target commissioning kuartal II/2028.\nd. New West Java Regasification dengan kapasitas regasifikasi hingga 500 MMSCFD untuk pasokan gas Jawa Barat; target operasi kuartal III/2028.\nCapex 2026 US$353 juta, terealisasi US$151 juta hingga September. Proyek ini menambah pendapatan berulang dari transmisi dan regasifikasi.",
+   "sumber": "Investortrust; Antara; Garuda TV",
+   "url": "https://investortrust.id/business/123190/pgn-kucurkan-capex-us-353-juta-bangun-infrastruktur-lng-hingga-pipa-minyak-cikampekplumpang",
+   "baru": true,
+   "urut": 4
+  },
+  {
+   "id": "2026-10-01-aali-buyback",
+   "tanggal": "2026-10-01",
+   "dicatat": "2026-10-01",
+   "emiten": "AALI",
+   "kategori": "Buyback",
+   "teks": "Buyback saham maksimal Rp400 miliar dari kas internal pada 2 Oktober – 28 Desember 2026.",
+   "sumber": "Gotrade News",
+   "url": "https://www.heygotrade.com/id/news/aksi-korporasi-emiten-dooh-rights-issue-akuisisi-inet-dividen-interim-bmri-buyback-aali-dada-arb/",
+   "baru": false,
+   "urut": 5
+  },
+  {
+   "id": "2026-10-01-dooh-right-issue-inet",
+   "tanggal": "2026-10-01",
+   "dicatat": "2026-10-01",
+   "emiten": "DOOH, INET",
+   "kategori": "Right issue",
+   "teks": "Merancang right issue dengan potensi dilusi 95,24% untuk mendanai akuisisi INET senilai sekitar Rp2 triliun.",
+   "sumber": "Gotrade News",
+   "url": "https://www.heygotrade.com/id/news/aksi-korporasi-emiten-dooh-rights-issue-akuisisi-inet-dividen-interim-bmri-buyback-aali-dada-arb/",
+   "baru": false,
+   "urut": 6
+  }
+ ],
  "pasar": [
   {
    "id": "ihsg",
