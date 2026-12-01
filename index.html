@@ -307,13 +307,6 @@ span.ix-ubah { display: inline; }
       <h2 class="ix-h2" id="h-penggerak">Kenapa pasar bergerak dan penggerak berikutnya</h2>
       <div class="ix-penggerak" data-draw="l-penggerak" data-source="ringkasan evaluasi kalender pelacakan berita">—</div>
     </div>
-
-    <div class="ix-card" id="kartu-tren-berubah">
-      <h2 class="ix-h2" id="h-tren-berubah">Tren yang berubah pekan ini</h2>
-      <p class="ix-sub">Dibanding penutupan Jumat sebelum pekan ini, untuk IHSG, pasar global penting, indeks sektoral BEI, serta komoditas dan tarif kapal. Tren dinilai dari susunan harga dan MA20, MA50, MA200 (naik kuat, naik, pemulihan, koreksi, turun, turun kuat). Daftar juga memuat harga yang menembus MA20, MA50, atau MA200 meski labelnya belum berubah.</p>
-      <ul class="ix-list" id="daftar-tren-berubah" data-draw="l-tren-berubah" data-source="ringkasan"></ul>
-    </div>
-
     <div class="ix-card" id="kartu-grafik">
       <h2 class="ix-h2" id="h-grafik">IHSG, rata-rata bergerak, dan rentang proyeksi</h2>
       <ul class="ix-legend" aria-label="Keterangan grafik IHSG">
@@ -1189,6 +1182,11 @@ dash.draw('l-penggerak', (el) => {
   if (ok(R.asing_pekan)) dk.append(butir('Arus dana asing pekan ini', (R.asing_pekan < 0 ? 'Jual bersih ' : 'Beli bersih ') + 'Rp' + num(Math.abs(R.asing_pekan)) + ' miliar di seluruh pasar.'));
   if (!dk.children.length) dk.append(h('li', 'ix-muted', 'Belum ada catatan.'));
   kiri.append(dk);
+  // tepat di bawah "Kenapa pasar bergerak": tren yang berubah sejak penutupan Jumat (susunan harga vs MA20/50/200)
+  const hTren = h('h3', 'ix-h3', 'Tren yang berubah pekan ini'); hTren.style.marginTop = '28px';
+  kiri.append(hTren,
+    h('p', 'ix-sub', 'Dibanding penutupan Jumat: IHSG, pasar global, sektor BEI, komoditas, dan tarif kapal; label dari susunan harga dan MA20/MA50/MA200, termasuk harga yang menembus MA.'),
+    daftarTrenBerubah(R));
   // kanan: penggerak berikutnya (agenda tujuh hari ke depan yang belum rilis, yang penting didahulukan)
   const kanan = h('div', 'ix-pg-kol'), dn = h('ul', 'ix-list');
   kanan.append(h('h3', 'ix-h3', 'Penggerak berikutnya'));
@@ -1343,10 +1341,10 @@ dash.draw('tb-komoditas', (tb) => { const K = rowsOf('komoditas_sektor'); if (!K
       return out; }],
   ]); });
 
-// ---- tren yang berubah pekan ini (label tren dari MA, Jumat vs penutupan terakhir) ----
-dash.draw('l-tren-berubah', (ul) => { const R = (rowsOf('ringkasan') || [])[0]; if (!R) return ul.replaceChildren();
-  const T = Array.isArray(R.tren_berubah) ? R.tren_berubah : [];
-  if (!T.length) return ul.replaceChildren(h('li', 'ix-muted', 'Belum ada tren yang berubah atau harga yang menembus MA sejak penutupan Jumat.'));
+// ---- tren yang berubah pekan ini (label tren dari MA, Jumat vs penutupan terakhir); tampil di kolom "Kenapa pasar bergerak" ----
+function daftarTrenBerubah(R) {
+  const ul = h('ul', 'ix-list'), T = Array.isArray(R.tren_berubah) ? R.tren_berubah : [];
+  if (!T.length) { ul.append(h('li', 'ix-muted', 'Belum ada tren yang berubah atau harga yang menembus MA sejak penutupan Jumat.')); return ul; }
   ul.replaceChildren(...T.map((x) => {
     const li = h('li'), top = h('div', 'ix-row'), na = NADA_KK[x.nada_awal] || NADA_KK.netral, nk = NADA_KK[x.nada] || NADA_KK.netral;
     top.append(h('b', '', x.nama), h('span', 'ix-tag', x.kelompok));
@@ -1356,7 +1354,9 @@ dash.draw('l-tren-berubah', (ul) => { const R = (rowsOf('ringkasan') || [])[0]; 
     const ket = [x.rinci, ok(x.gerak) ? 'harga ' + sgn(x.gerak, 2) + ' sejak ' + tgl(x.sejak) : '', x.per ? 'data ' + tgl(x.per) : ''].filter(Boolean).join(' · ');
     li.append(top, baris, sub(ket.charAt(0).toUpperCase() + ket.slice(1)));
     return li;
-  })); });
+  }));
+  return ul;
+}
 
 const STATUS_SNY = {relevan: ['✓ Relevan', 'ix-up'], melemah: ['! Melemah', 'ix-flat'], 'tidak relevan': ['✕ Tidak relevan', 'ix-down'], 'belum diuji': ['Belum diuji', 'ix-flat']};
 dash.draw('tb-sinyal-makro', (tb) => { const M = rowsOf('sinyal_makro'); if (!M) return tb.replaceChildren();
