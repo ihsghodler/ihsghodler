@@ -116,15 +116,9 @@
     /* ---------- Penyimpanan lokal (auto-save) ---------- */
     const WA_TARGET_NUMBER = String((window.IHSG_SITUS && window.IHSG_SITUS.kontak && window.IHSG_SITUS.kontak.whatsapp) || '6285122345992').replace(/\D/g, '');
 
-    /* Penghitung berapa kali aplikasi dibuka (per perangkat/browser) */
-    const OPEN_COUNT_KEY = 'ihsghodler-open-count';
-    const OPEN_COUNT = (() => {
-      try {
-        const n = (parseInt(localStorage.getItem(OPEN_COUNT_KEY), 10) || 0) + 1;
-        localStorage.setItem(OPEN_COUNT_KEY, String(n));
-        return n;
-      } catch (e) { return null; }
-    })();
+    /* Penghitung "Dibuka N×" dipindah ke halaman utama (assets/kunjungan.js, kunci penyimpanan sama:
+       ihsghodler-open-count) sejak 1 Des 2026; di halaman ini tidak ditampilkan dan tidak menambah hitungan. */
+    const OPEN_COUNT = null;
 
     const STORAGE_KEY = 'ihsghodler-planner-v1';
     const DEFAULTS = {

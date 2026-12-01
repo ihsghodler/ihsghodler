@@ -15,6 +15,9 @@ body{margin:0;background:var(--color-bg);color:var(--color-fg)}
 padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 .dash-select{font:inherit;padding:6px 10px;border:1px solid var(--color-border-line);border-radius:8px;background-color:var(--color-panel);color:var(--color-fg)}
 .situs-kaki{margin-top:32px;font-size:12px;color:var(--color-fg-muted);line-height:1.6}
+#kepala{position:relative}
+.situs-kunjungan{position:absolute;top:2px;right:0;margin:0;font-size:11px;letter-spacing:.01em;color:var(--color-fg-muted);opacity:.55;white-space:nowrap;pointer-events:auto}
+@media (max-width:600px){.situs-kunjungan{position:static;justify-self:end;margin:-4px 0 0}}
 .situs-kaki a{color:inherit}
 </style><style>/* Proyeksi Mingguan IHSG - gaya halaman. Semua warna dari token dashboard. */
 .ix { container-type: inline-size; display: grid; gap: var(--cds-gap-lg); grid-template-columns: minmax(0, 1fr);
@@ -271,7 +274,7 @@ span.ix-ubah { display: inline; }
   .ix-table.is-hp:not(.is-semua-baris) tr.ix-hp-lebih, .ix-table.is-hp:not(.is-semua-baris) tr.ix-hp-lebih + tr.is-note { display: none !important; }
   .ix-scroll + .ix-hp-btn + .ix-hp-btn { margin-top: 6px; }
 }
-</style><link rel="stylesheet" href="assets/menu-situs.css?v=ecea01ea"></head><body><script src="pengaturan.js?v=609b9a6d"></script><script src="assets/menu-situs.js?v=0d80a92d"></script><div id="dash-root"><div class="ix-latar" id="latar" aria-hidden="true" data-draw="latar" data-source="ihsg_harian"></div>
+</style><link rel="stylesheet" href="assets/menu-situs.css?v=ecea01ea"></head><body><script src="pengaturan.js?v=609b9a6d"></script><script src="assets/menu-situs.js?v=0d80a92d"></script><script src="assets/kunjungan.js?v=247be8dd" defer></script><div id="dash-root"><div class="ix-latar" id="latar" aria-hidden="true" data-draw="latar" data-source="ihsg_harian"></div>
 <div class="ix">
   <header class="ix-head" id="kepala">
     <p class="ix-update" id="pembaruan-terakhir"><span class="ix-update-titik" aria-hidden="true"></span>Terakhir diperbarui <b data-draw="fig" data-source="ringkasan" data-field="diperbarui_label" data-row="0">—</b></p>
