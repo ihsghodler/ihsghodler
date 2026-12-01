@@ -25,10 +25,10 @@
    "label_pekan": "30 Nov – 4 Des 2026",
    "data_per": "2026-11-27",
    "dibuat": "2026-11-29T19:39:09+07:00",
-   "diperbarui": "2026-12-01T08:19:24+07:00",
+   "diperbarui": "2026-12-01T12:32:16+07:00",
    "ihsg_dasar": 5338.46,
    "ihsg_w1": 3.73,
-   "diperbarui_label": "Selasa, 1 Des 2026, 08.19 WIB",
+   "diperbarui_label": "Selasa, 1 Des 2026, 12.32 WIB",
    "skor": 0.51,
    "bias": "Cenderung menguat",
    "bias_kode": "naik",
@@ -179,6 +179,36 @@
     {
      "judul": "Musiman akhir tahun",
      "teks": "Sejak 2002, pekan-pekan Desember IHSG rata-rata +0,75% dan naik 67% dari waktu, dibanding +0,25% dan 58% untuk pekan biasa (2017–2025: +0,40% vs +0,13%). Arahnya konsisten di tiga periode, tetapi selisihnya kecil dibanding gerak mingguan; dipakai sebagai konteks, bukan bobot skor."
+    }
+   ],
+   "tren_berubah": [
+    {
+     "kelompok": "Sektor",
+     "nama": "Infrastruktur",
+     "awal": "Turun kuat",
+     "kini": "Turun",
+     "nada_awal": "turun",
+     "nada": "turun",
+     "berubah": true,
+     "tembus_besar": false,
+     "rinci": "menembus MA20 ke atas",
+     "gerak": 2.69,
+     "sejak": "2026-11-27",
+     "per": "2026-11-30"
+    },
+    {
+     "kelompok": "Komoditas",
+     "nama": "Minyak Brent",
+     "awal": "Koreksi",
+     "kini": "Koreksi",
+     "nada_awal": "netral",
+     "nada": "netral",
+     "berubah": false,
+     "tembus_besar": true,
+     "rinci": "menembus MA200 ke bawah",
+     "gerak": -6.41,
+     "sejak": "2026-11-27",
+     "per": "2026-12-01"
     }
    ]
   }
@@ -5078,7 +5108,7 @@
    "tanggal": "2026-11-30",
    "jenis": "Kaitan",
    "butir": "Kenapa pasar bergerak",
-   "rincian": "IHSG naik 1,05% ke 5.394 dan menembus 5.382 (Fibonacci 23,6%), didorong beli asing pada bank besar (±Rp243 M sesi I) saat rebalancing MSCI terserap. Semalam Wall Street naik (Nasdaq +1,45%) dan PMI RI pagi ini 54,8, tertinggi sejak 2021, tetapi dolar AS menguat sehingga skor turun dari +0,51 ke +0,36: penggerak sejalan, sedikit memburuk; kenaikan IHSG sudah mencerminkan gambaran awal pekan.",
+   "rincian": "IHSG naik 1,05% ke 5.394 dan menembus 5.382 (Fibonacci 23,6%), didorong beli asing pada bank besar (±Rp243 M sesi I) saat rebalancing MSCI terserap. Semalam Wall Street naik (Nasdaq +1,45%) dan PMI RI pagi ini 54,8, tertinggi sejak 2021, tetapi dolar AS menguat sehingga skor turun dari +0,51 ke +0,41: penggerak sejalan, sedikit memburuk; kenaikan IHSG sudah mencerminkan gambaran awal pekan.",
    "nada": "tetap",
    "urut": 22
   },
