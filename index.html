@@ -119,7 +119,25 @@ span.ix-ubah { display: inline; }
 .ix-table tr:last-child td { border-bottom: 0; }
 .ix-table .is-num { text-align: right; white-space: nowrap; }
 .ix-table .is-nowrap { white-space: nowrap; }
-.ix-table .is-wide { min-width: 210px; }
+.ix-table .is-wide { min-width: 280px; }
+/* teks panjang: inti dulu, sisanya dilipat (ix.js rapikanTeks) */
+.ix-lipat .ix-inti { font-weight: var(--cds-font-weight-medium); }
+.ix-lipat:not(.is-buka) .ix-sisa { display: none; }
+.ix-lipat.is-buka .ix-sisa { color: var(--color-fg-muted); }
+.ix-lagi { font: inherit; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; text-underline-offset: 2px; white-space: nowrap; }
+.ix-lagi:hover { color: var(--color-fg); }
+.ix-poin-lead { display: block; font-weight: var(--cds-font-weight-medium); }
+.ix-note .ix-poin-lead { font-weight: var(--cds-font-weight-medium); color: var(--color-fg); }
+.ix-poin { margin: 4px 0 0; padding-left: 18px; display: grid; gap: 3px; }
+.ix-poin li { padding-left: 2px; }
+.ix-poin li::marker { color: var(--color-fg-muted); }
+details.ix-cara { display: inline; }
+details.ix-cara > summary { display: inline; cursor: pointer; list-style: none; text-decoration: underline; text-underline-offset: 2px; margin-left: 4px; white-space: nowrap; }
+details.ix-cara > summary::-webkit-details-marker { display: none; }
+details.ix-cara > summary::after { content: ' ▾'; text-decoration: none; display: inline-block; margin-left: 2px; }
+details.ix-cara[open] > summary::after { content: ' ▴'; }
+details.ix-cara[open] { display: block; margin-top: 4px; padding: 8px 10px; border-left: 2px solid var(--color-border-line); }
+details.ix-cara[open] > summary { display: block; margin: 0 0 4px; }
 .ix-table .is-mid { min-width: 128px; }
 .ix-table .is-sm { min-width: 84px; }
 /* kolom pelengkap (selisih vs MA): miring, lebih kecil, samar, agar mata fokus ke gerak harga */
@@ -167,6 +185,8 @@ span.ix-ubah { display: inline; }
 .ix-list { margin: 0; padding: 0; list-style: none; display: grid; gap: var(--cds-gap-md); }
 .ix-list li { display: grid; gap: 4px; padding-bottom: var(--cds-gap-md); border-bottom: 1px solid var(--color-border-line); line-height: 1.5; }
 .ix-list li:last-child { border-bottom: 0; padding-bottom: 0; }
+.ix-list li.ix-tren-ringkas { display: block; padding-bottom: 6px; margin-top: -6px; border-bottom: 0; font-size: var(--cds-font-size-caption); }
+.ix-list li.ix-tren-pisah { padding-bottom: 0; border-bottom: 0; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); letter-spacing: .02em; }
 .ix-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; }
 .ix-facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--cds-gap-md); margin: 0; }
 .ix-facts div { min-width: 0; }
@@ -937,6 +957,7 @@ function rapikanHp() {
   const kpi = root.querySelector('.ix-kpis');
   if (kpi) tombolHp(kpi, 'kpi', (o) => (o ? 'Tutup penjelasan' : 'Penjelasan'), (o) => kpi.classList.toggle('is-buka', o));
   root.querySelectorAll('.ix-sub').forEach((s) => {
+    if (s.querySelector('details.ix-cara')) { s.classList.add('is-buka'); hapusTombolHp(s, 'sub'); return; }  // sudah punya lipatan sendiri
     if ((s.textContent || '').length > 110) tombolHp(s, 'sub', (o) => (o ? 'Ringkas' : 'Selengkapnya'), (o) => s.classList.toggle('is-buka', o), true);
   });
   root.querySelectorAll('ul.ix-list').forEach((ul) => {
@@ -990,9 +1011,93 @@ root.addEventListener('click', (e) => {
   if (!tr || e.target.closest('a, button, select, input') || getComputedStyle(tr).display !== 'flex') return;
   tr.classList.toggle('is-buka');
 });
+// ---- teks panjang dirapikan otomatis (semua lebar layar), supaya teks tulisan tugas harian/mingguan tetap konsisten ----
+// 1) Sel tabel dan isi daftar > BATAS_LIPAT karakter: kalimat inti tebal, sisanya dilipat di balik "selengkapnya".
+// 2) Paragraf panjang (.ix-text, .ix-note): kalimat pertama sebagai kesimpulan, kalimat berikutnya jadi poin.
+// 3) Penjelasan bawah judul kartu dan KPI yang panjang: kalimat pertama tampil, sisanya di lipatan "Cara membaca".
+const BATAS_LIPAT = 160, BATAS_POIN = 280, BATAS_CARA = 170;
+const SINGKATAN = /(?:^|\s)(?:dll|dsb|dst|vs|mis|No|Tbk|Jl|Dr|Bpk|sd|s\.d)$/;
+// posisi akhir kalimat pertama yang sah (sesudah . ! ? diikuti spasi dan huruf besar/angka, di luar kurung)
+function akhirKalimat(t, dari) {
+  let dalam = 0;
+  for (let i = dari || 0; i < t.length - 1; i++) {
+    const c = t[i];
+    if (c === '(' || c === '[') dalam++; else if ((c === ')' || c === ']') && dalam) dalam--;
+    else if (!dalam && (c === '.' || c === '!' || c === '?') && /\s/.test(t[i + 1]) && /[A-Z0-9"“'‘]/.test(t.slice(i + 1).trimStart()[0] || '')
+             && !SINGKATAN.test(t.slice(Math.max(0, i - 6), i))) return i + 1;
+  }
+  return -1;
+}
+// pecah teks polos: [inti, sisa]; sisa '' bila tidak perlu dilipat
+function pecahInti(t) {
+  t = t.trim();
+  let i = akhirKalimat(t);
+  if (i < 0 || i > 210) {
+    const sc = t.indexOf('; ');
+    if (sc > 50 && sc < 210) i = sc + 1;
+    else { const km = t.lastIndexOf(', ', 170); i = km > 70 ? km + 1 : -1; }
+  }
+  if (i < 0) return [t, ''];
+  const inti = t.slice(0, i).trim(), sisa = t.slice(i).trim();
+  return sisa.length < 40 ? [t, ''] : [inti, sisa];
+}
+function lipatTeks(node) {
+  const [inti, sisa] = pecahInti(node.nodeValue);
+  if (!sisa) return;
+  const w = h('span', 'ix-lipat'), b = h('button', 'ix-lagi', 'selengkapnya');
+  b.type = 'button';
+  w.append(h('span', 'ix-inti', inti), document.createTextNode(' '), h('span', 'ix-sisa', sisa), document.createTextNode(' '), b);
+  node.replaceWith(w);
+}
+// kelompokkan anak-anak sebuah elemen per kalimat (elemen sebaris seperti <b>/<a> ikut kelompoknya)
+function kelompokKalimat(el) {
+  const grup = [[]];
+  [...el.childNodes].forEach((n) => {
+    if (n.nodeType !== 3) { grup[grup.length - 1].push(n); return; }
+    let t = n.nodeValue, j;
+    while ((j = akhirKalimat(t)) > 0) { grup[grup.length - 1].push(document.createTextNode(t.slice(0, j))); grup.push([]); t = t.slice(j).replace(/^\s+/, ''); }
+    if (t) grup[grup.length - 1].push(document.createTextNode(t));
+  });
+  return grup.filter((g) => g.some((n) => (n.textContent || '').trim()));
+}
+const panjangTeks = (el) => (el.textContent || '').replace(/\s+/g, ' ').trim().length;
+const bolehRapikan = (el) => !el.querySelector('ul, ol, table, button, details, .ix-lipat, .ix-poin, input, select, svg') && !el.closest('.ix-kk-tab');
+function rapikanTeks() {
+  // 1) sel tabel dan isi butir daftar
+  root.querySelectorAll('table.ix-table td, .ix-list > li > div:not([class])').forEach((el) => {
+    if (el.querySelector('.ix-lipat')) return;
+    const n = [...el.childNodes].find((x) => x.nodeType === 3 && x.nodeValue.trim().length > BATAS_LIPAT && !x.nodeValue.includes('\n'));
+    if (n) lipatTeks(n);
+  });
+  // 2) paragraf panjang -> kesimpulan + poin
+  root.querySelectorAll('p.ix-text, p.ix-note').forEach((p) => {
+    if (panjangTeks(p) < BATAS_POIN || !bolehRapikan(p)) return;
+    const g = kelompokKalimat(p);
+    if (g.length < 3) return;
+    const ul = h('ul', 'ix-poin');
+    g.slice(1).forEach((x) => { const li = h('li'); li.append(...x); ul.append(li); });
+    const lead = h('span', 'ix-poin-lead'); lead.append(...g[0]);
+    p.replaceChildren(lead, ul);
+  });
+  // 3) penjelasan di bawah judul kartu dan KPI -> kalimat pertama + "Cara membaca"
+  root.querySelectorAll('p.ix-sub, p.ix-kpi-sub').forEach((p) => {
+    if (panjangTeks(p) < BATAS_CARA || !bolehRapikan(p)) return;
+    const g = kelompokKalimat(p);
+    if (g.length < 2) return;
+    const d = h('details', 'ix-cara'), s = h('summary', '', p.classList.contains('ix-kpi-sub') ? 'Selengkapnya' : 'Cara membaca');
+    d.append(s);
+    g.slice(1).forEach((x, k) => { if (k) d.append(document.createTextNode(' ')); d.append(...x); });
+    p.replaceChildren(...g[0], d);
+  });
+}
+root.addEventListener('click', (e) => {
+  const b = e.target.closest('button.ix-lagi'); if (!b) return;
+  const w = b.closest('.ix-lipat'), o = !w.classList.contains('is-buka');
+  w.classList.toggle('is-buka', o); write(b, o ? 'ringkas' : 'selengkapnya');
+});
 let jadwalHp = 0;
-new MutationObserver(() => { if (!jadwalHp) jadwalHp = requestAnimationFrame(() => { jadwalHp = 0; rapikanHp(); }); }).observe(root, {childList: true, subtree: true});
-rapikanHp();
+new MutationObserver(() => { if (!jadwalHp) jadwalHp = requestAnimationFrame(() => { jadwalHp = 0; rapikanTeks(); rapikanHp(); }); }).observe(root, {childList: true, subtree: true});
+rapikanTeks(); rapikanHp();
 
 // ---- tooltip bersama untuk grafik ----
 function tipFor(el) {
@@ -1221,7 +1326,14 @@ dash.draw('l-penggerak', (el) => {
   kiri.append(h('h3', 'ix-h3', 'Kenapa pasar bergerak'));
   if (last && last.catatan) dk.append(butir(tglHari(last.tanggal), last.catatan));
   const kaitan = E.find((e) => e.jenis === 'Kaitan');
-  if (kaitan) dk.append(butir('Kenapa penggerak bergeser', kaitan.rincian));
+  if (kaitan && kaitan.rincian) {
+    // kalimat pertama sering mengulang catatan harian di atasnya ("IHSG naik x% ke ..."): buang bila tiga kata awalnya sama
+    let t = String(kaitan.rincian).trim();
+    const awal = (s) => String(s || '').toLowerCase().replace(/[^\p{L}\p{N}%,]+/gu, ' ').trim().split(' ').slice(0, 3).join(' ');
+    const j = akhirKalimat(t);
+    if (last && last.catatan && j > 0 && awal(t) === awal(last.catatan)) t = t.slice(j).trim();
+    if (t) dk.append(butir('Kenapa penggerak bergeser', t));
+  }
   if (!last) {
     if (R.narasi) dk.append(butir('Gambaran awal pekan', R.narasi));
     B.filter((b) => b.id !== 'b00').slice(0, 2).forEach((b) => dk.append(butir(tgl(b.tanggal) + ' · ' + (b.sumber || ''), b.ringkasan, [h('span', 'ix-tag', b.dampak || 'netral')])));
@@ -1392,7 +1504,15 @@ dash.draw('tb-komoditas', (tb) => { const K = rowsOf('komoditas_sektor'); if (!K
 function daftarTrenBerubah(R) {
   const ul = h('ul', 'ix-list'), T = Array.isArray(R.tren_berubah) ? R.tren_berubah : [];
   if (!T.length) { ul.append(h('li', 'ix-muted', 'Belum ada tren yang berubah atau harga yang menembus MA sejak penutupan Jumat.')); return ul; }
+  // label yang tidak berubah (hanya menembus MA) cukup satu baris ringkas
+  const ringkas = (x) => {
+    const li = h('li', 'ix-tren-ringkas'), nk = NADA_KK[x.nada] || NADA_KK.netral;
+    li.append(h('b', '', x.nama), document.createTextNode(' '), h('span', nk[1], nk[0] + ' ' + x.kini),
+      h('span', 'ix-muted', ' · ' + [x.rinci, ok(x.gerak) ? sgn(x.gerak, 2) : ''].filter(Boolean).join(' · ')));
+    return li;
+  };
   ul.replaceChildren(...T.map((x) => {
+    if (!x.berubah) return ringkas(x);
     const li = h('li'), top = h('div', 'ix-row'), na = NADA_KK[x.nada_awal] || NADA_KK.netral, nk = NADA_KK[x.nada] || NADA_KK.netral;
     top.append(h('b', '', x.nama), h('span', 'ix-tag', x.kelompok));
     const baris = h('div');
@@ -1402,6 +1522,11 @@ function daftarTrenBerubah(R) {
     li.append(top, baris, sub(ket.charAt(0).toUpperCase() + ket.slice(1)));
     return li;
   }));
+  const tetap = T.filter((x) => !x.berubah);
+  if (tetap.length && tetap.length < T.length) {   // pemisah antara tren yang berubah dan yang hanya menembus MA
+    const pisah = h('li', 'ix-tren-pisah', 'Label tetap, harga menembus MA:');
+    ul.insertBefore(pisah, ul.children[T.length - tetap.length]);
+  } else if (tetap.length) ul.prepend(h('li', 'ix-tren-pisah', 'Tidak ada label tren yang berubah. Harga yang menembus MA:'));
   return ul;
 }
 
