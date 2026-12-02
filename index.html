@@ -121,7 +121,7 @@ span.ix-ubah { display: inline; }
 .ix-table .is-nowrap { white-space: nowrap; }
 .ix-table .is-wide { min-width: 280px; }
 /* teks panjang: inti dulu, sisanya dilipat (ix.js rapikanTeks) */
-.ix-lipat .ix-inti { font-weight: var(--cds-font-weight-medium); }
+.ix-lipat .ix-inti { color: var(--color-fg); }
 .ix-lipat:not(.is-buka) .ix-sisa { display: none; }
 .ix-lipat.is-buka .ix-sisa { color: var(--color-fg-muted); }
 .ix-lagi { font: inherit; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; text-underline-offset: 2px; white-space: nowrap; }
@@ -1038,7 +1038,7 @@ function pecahInti(t) {
     else { const km = t.lastIndexOf(', ', 170); i = km > 70 ? km + 1 : -1; }
   }
   if (i < 0) return [t, ''];
-  const inti = t.slice(0, i).trim(), sisa = t.slice(i).trim();
+  const inti = t.slice(0, i).trim().replace(/[;,]$/, '…'), sisa = t.slice(i).trim();
   return sisa.length < 40 ? [t, ''] : [inti, sisa];
 }
 function lipatTeks(node) {
@@ -1083,6 +1083,12 @@ function rapikanTeks() {
   root.querySelectorAll('p.ix-sub, p.ix-kpi-sub').forEach((p) => {
     if (panjangTeks(p) < BATAS_CARA || !bolehRapikan(p)) return;
     const g = kelompokKalimat(p);
+    // kalimat pertama yang masih panjang (> 150 karakter, teks polos) dipotong di titik dua atau koma
+    if (g[0].length === 1 && g[0][0].nodeType === 3 && g[0][0].nodeValue.length > 150) {
+      const t = g[0][0].nodeValue, td = t.indexOf(': '), km = t.lastIndexOf(', ', 150);
+      const j = td > 30 && td < 150 ? td + 1 : km > 60 ? km + 1 : -1;
+      if (j > 0) g.splice(0, 1, [document.createTextNode(t.slice(0, j).replace(/[,:]$/, '…'))], [document.createTextNode(t.slice(j).trim())]);
+    }
     if (g.length < 2) return;
     const d = h('details', 'ix-cara'), s = h('summary', '', p.classList.contains('ix-kpi-sub') ? 'Selengkapnya' : 'Cara membaca');
     d.append(s);
