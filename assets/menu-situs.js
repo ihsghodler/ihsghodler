@@ -51,6 +51,20 @@
       '<path class="ms-logo__garis" d="M8 21.5l5.5-5.5 4 4 7-7.5"/><path class="ms-logo__garis" d="M19 12.5h5.5V18"/></svg>';
   }
 
+  // Logo emas tab Privat: gembok di atas dasar bergradasi emas.
+  function logoEmas() {
+    return '<svg class="ms-logo ms-logo--emas" viewBox="0 0 32 32" aria-hidden="true" focusable="false">' +
+      '<defs><linearGradient id="ms-emas-g" x1="0" y1="0" x2="1" y2="1">' +
+      '<stop offset="0" stop-color="#fdeeb5"/><stop offset=".48" stop-color="#e3b84a"/><stop offset="1" stop-color="#a5761b"/>' +
+      '</linearGradient></defs>' +
+      '<rect width="32" height="32" rx="9" fill="url(#ms-emas-g)"/>' +
+      '<rect x="1" y="1" width="30" height="30" rx="8" fill="none" stroke="#fff6d6" stroke-opacity=".55"/>' +
+      '<path d="M11.6 14.6v-2.7a4.4 4.4 0 018.8 0v2.7" fill="none" stroke="#3d2b06" stroke-width="2.4" stroke-linecap="round"/>' +
+      '<rect x="9" y="14.4" width="14" height="10.2" rx="2.6" fill="#3d2b06"/>' +
+      '<circle cx="16" cy="18.7" r="1.7" fill="#f2cf6f"/><path d="M16 19.6v2.3" stroke="#f2cf6f" stroke-width="1.5" stroke-linecap="round"/>' +
+      '</svg>';
+  }
+
   function esc(t) {
     return String(t == null ? '' : t).replace(/[&<>"']/g, function (c) {
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
@@ -88,9 +102,14 @@
         (luar(m) ? ' title="' + esc((m.ket || m.nama) + ' (tab baru)') + '"' : '') + '>' +
         ikon(m.ikon) + '<span>' + esc(m.nama) + '</span></a></li>';
     }).join('');
+    var V = S.privat;
+    var privat = V && V.url ?
+      '<a class="ms-privat" href="' + esc(V.url) + '" title="' + esc(V.ket || V.nama) + '"' +
+      ' aria-label="' + esc((V.nama || 'Privat') + (V.ket ? ': ' + V.ket : '')) + '">' +
+      logoEmas() + '<span>' + esc(V.nama || 'Privat') + '</span></a>' : '';
     nav.innerHTML = '<div class="ms-bar__isi">' +
       '<a class="ms-merek" href="' + esc(home ? home.url : './') + '" aria-label="' + esc(merek + ', halaman utama') + '">' +
-      logo() + '<span>' + esc(merek) + '</span></a>' +
+      logo() + '<span>' + esc(merek) + '</span></a>' + privat +
       '<ul class="ms-daftar">' + li + '</ul></div>';
     return nav;
   }

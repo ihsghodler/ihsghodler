@@ -90,6 +90,38 @@
 .ms-logo__dasar { fill: var(--ms-accent); }
 .ms-logo__garis { fill: none; stroke: var(--ms-accent-fg); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
 
+/* Tab Privat (logo emas) di samping lambang merek; tetap tampil di layar kecil. */
+.ms-privat {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 34px;
+  padding: 3px 12px 3px 3px;
+  border-radius: 999px;
+  border: 1px solid #dcb455;
+  background: linear-gradient(135deg, #fffaf0 0%, #fbedc4 55%, #f2d98f 100%);
+  color: #6a4a08;
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 13px;
+  letter-spacing: .01em;
+  white-space: nowrap;
+  box-shadow: 0 1px 2px rgba(120, 84, 10, .18);
+  transition: box-shadow .15s ease, filter .15s ease;
+}
+.ms-privat:hover { filter: brightness(1.04); box-shadow: 0 2px 8px rgba(160, 112, 18, .32); }
+.ms-privat:focus-visible { outline: 2px solid #b98a24; outline-offset: 2px; }
+.ms-privat .ms-logo { width: 26px; height: 26px; border-radius: 50%; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-tema="terang"]) .ms-privat {
+    border-color: rgba(227, 184, 74, .55);
+    background: linear-gradient(135deg, rgba(227, 184, 74, .20), rgba(165, 118, 27, .14));
+    color: #f6d77e;
+    box-shadow: none;
+  }
+}
+
 .ms-daftar {
   position: relative;
   flex: 1 1 auto;
@@ -136,9 +168,14 @@
 .ms-i-discord .ms-ikon { color: var(--ms-dc); }
 .ms-i-whatsapp .ms-ikon { color: #25d366; }
 
-/* Layar 1100–1399px: item sedikit dirapatkan agar delapan menu (termasuk WhatsApp) muat tanpa terpotong. */
+/* Desktop: item dirapatkan agar delapan menu (termasuk WhatsApp) muat di samping lambang dan tab Privat. */
+@media (min-width: 1100px) {
+  .ms-bar__isi { gap: 6px; }
+  .ms-item { padding: 0 5px; gap: 5px; }
+}
+/* Layar 1100–1399px: lambang tampil tanpa teks merek (tautan tetap ke halaman utama) agar menu tidak terpotong. */
 @media (min-width: 1100px) and (max-width: 1399px) {
-  .ms-item { padding: 0 7px; gap: 5px; }
+  .ms-merek > span { display: none; }
 }
 /* Layar sedang dan kecil: logo disembunyikan (menu "Home" sudah ada) agar ketujuh menu muat. */
 @media (max-width: 1099px) {
@@ -158,6 +195,11 @@
   .ms-item { min-height: 34px; padding: 0 8px; border: 1px solid var(--ms-line); font-size: 12.5px; gap: 5px; }
   .ms-item.is-aktif { border-color: transparent; }
   .ms-ikon { width: 15px; height: 15px; }
+  /* Tab Privat mengalir sebagai tombol pertama di deretan menu (tidak memakan satu baris sendiri). */
+  .ms-bar__isi { flex-wrap: wrap; gap: 5px 4px; }
+  .ms-daftar, .ms-daftar.is-kiri, .ms-daftar.is-kanan, .ms-daftar.is-kiri.is-kanan { display: contents; }
+  .ms-privat { min-height: 34px; padding: 2px 11px 2px 2px; font-size: 12.5px; gap: 6px; }
+  .ms-privat .ms-logo { width: 28px; height: 28px; }
 }
 
 /* ---------------------------------------------------------------- pop-up */

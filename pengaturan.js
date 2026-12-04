@@ -78,6 +78,14 @@ window.IHSG_SITUS = {
     }
   ],
 
+  /* Tab "Privat" berlogo emas, tampil tepat di samping lambang IHSGHodler di menu atas
+     (juga di HP). Kosongkan url untuk menyembunyikannya. */
+  privat: {
+    nama: 'Privat',
+    ket: 'Portal klien perencanaan keuangan (khusus klien terdaftar)',
+    url: 'https://ihsghodler.github.io/subscription/'
+  },
+
   /* Pop-up sambutan. Muncul di halaman "diHalaman"; setelah ditutup berubah
      menjadi menu ringkas di paling atas semua halaman. */
   popup: {
