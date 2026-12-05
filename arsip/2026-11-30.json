@@ -16,7 +16,7 @@
   },
   {
    "label": "Data ditarik",
-   "value": "2026-12-05T06:07:12+07:00"
+   "value": "2026-12-05T07:33:16+07:00"
   }
  ],
  "ringkasan": [
@@ -192,9 +192,9 @@
      "berubah": true,
      "tembus_besar": false,
      "rinci": "",
-     "gerak": -27.6,
+     "gerak": -25.2,
      "sejak": "2026-11-29",
-     "per": "2026-12-04"
+     "per": "2026-12-05"
     },
     {
      "kelompok": "Komoditas",
@@ -3242,15 +3242,15 @@
    "satuan": "%",
    "vs_ma20": -5.75,
    "tren": "di bawah MA20",
-   "kini": 43408.0,
-   "wtd": -26.05,
+   "kini": 44847.0,
+   "wtd": -23.6,
    "urut": 27,
-   "harga_terakhir": 43408.0,
-   "tgl_terakhir": "2026-12-04",
+   "harga_terakhir": 44847.0,
+   "tgl_terakhir": "2026-12-05",
    "h1": 52761.0,
    "tgl_h1": "2026-12-03",
-   "dod": -17.73,
-   "sementara": 0
+   "dod": -15.0,
+   "sementara": 1
   },
   {
    "id": "dxy",
