@@ -28,8 +28,8 @@ window.IHSG_SITUS = {
     {
       id: 'home', jenis: 'halaman',
       nama: 'Home',
-      judul: 'Proyeksi Mingguan IHSG',
-      ket: 'Dashboard proyeksi mingguan IHSG',
+      judul: 'Update Mingguan IHSG',
+      ket: 'Dashboard update mingguan IHSG',
       url: './', ikon: 'grafik'
     },
     {
@@ -91,9 +91,9 @@ window.IHSG_SITUS = {
   popup: {
     diHalaman: 'home',
     judul: 'Selamat datang di IHSGHodler 👋',
-    teks: 'Proyeksi mingguan IHSG, alat cek kesehatan keuangan, dan komunitas investor dalam satu tempat. Mau mulai dari mana?',
+    teks: 'Update mingguan IHSG, alat cek kesehatan keuangan, dan komunitas investor dalam satu tempat. Mau mulai dari mana?',
     judulSosial: 'Ikuti & gabung komunitas',
-    tombol: 'Tutup & lihat proyeksi IHSG',
+    tombol: 'Tutup & lihat update mingguan IHSG',
     catatan: 'Setelah ditutup, menu ini pindah ke bagian paling atas setiap halaman.',
     munculSetiap: 'kunjungan',  // 'kunjungan' = muncul setiap kali link situs dibuka (tidak muncul lagi saat pindah halaman);
                                 // atau angka hari, misalnya 7 = setelah ditutup baru muncul lagi 7 hari kemudian

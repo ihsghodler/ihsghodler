@@ -1,3 +1,3 @@
-# Proyeksi Mingguan IHSG
+# Update Mingguan IHSG
 
 Salinan publik dashboard ihsghodler, diperbarui otomatis. Bukan saran investasi.
