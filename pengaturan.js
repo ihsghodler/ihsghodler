@@ -95,7 +95,7 @@ window.IHSG_SITUS = {
     judulSosial: 'Ikuti & gabung komunitas',
     tombol: 'Tutup & lihat update mingguan IHSG',
     catatan: 'Setelah ditutup, menu ini pindah ke bagian paling atas setiap halaman.',
-    munculSetiap: 'kunjungan',  // 'kunjungan' = muncul setiap kali link situs dibuka (tidak muncul lagi saat pindah halaman);
+    munculSetiap: 7,            // 'kunjungan' = muncul setiap kali link situs dibuka (tidak muncul lagi saat pindah halaman);
                                 // atau angka hari, misalnya 7 = setelah ditutup baru muncul lagi 7 hari kemudian
     versi: 1                    // naikkan angka ini agar pop-up langsung muncul lagi untuk semua pengunjung
   },
