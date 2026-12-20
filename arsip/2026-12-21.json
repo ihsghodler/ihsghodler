@@ -16,7 +16,7 @@
   },
   {
    "label": "Data ditarik",
-   "value": "2026-12-20T19:35:04+07:00"
+   "value": "2026-12-20T20:12:38+07:00"
   }
  ],
  "ringkasan": [
@@ -3491,21 +3491,21 @@
    "id": "btc",
    "nama": "Bitcoin",
    "kelompok": "Faktor",
-   "terakhir": 46526.0,
+   "terakhir": 47005.0,
    "tanggal": "2026-12-20",
-   "w1": -2.23,
-   "m1": -22.4,
+   "w1": -1.22,
+   "m1": -21.6,
    "satuan": "%",
-   "vs_ma20": -2.88,
+   "vs_ma20": -1.93,
    "tren": "di bawah MA20",
    "kini": null,
    "wtd": null,
    "urut": 27,
-   "harga_terakhir": 46526.0,
+   "harga_terakhir": 47005.0,
    "tgl_terakhir": "2026-12-20",
    "h1": 47047.0,
    "tgl_h1": "2026-12-19",
-   "dod": -1.11,
+   "dod": -0.09,
    "sementara": 1
   },
   {
@@ -9992,7 +9992,7 @@
    "kuadran_kode": "wall-street",
    "kuadran": "Risk-on, dana ke AS",
    "kalimat": "Investor global berani ambil risiko, tetapi dananya menumpuk di AS: IHSG cenderung tertinggal. Lima hari lalu masih di \"Risk-off\".",
-   "skor_global": 0.062,
+   "skor_global": 0.073,
    "skor_em": -0.509,
    "skor_indonesia": -0.091,
    "label_global": "Netral",
@@ -10081,12 +10081,12 @@
    "id": "btc",
    "lapis": "global",
    "indikator": "Bitcoin",
-   "terakhir": 46488.4102,
+   "terakhir": 47104.8398,
    "tanggal": "2026-12-20",
-   "ubah_5h": 5.096,
-   "ubah_20h": -21.915,
-   "skor": -0.21,
-   "label": "Negatif",
+   "ubah_5h": 6.489,
+   "ubah_20h": -20.88,
+   "skor": -0.132,
+   "label": "Netral",
    "arti": "naik = selera risiko tinggi"
   },
   {
@@ -10231,8 +10231,75 @@
   {
    "id": "j0",
    "tanggal": "2026-12-18",
-   "global": 0.062,
+   "global": 0.073,
    "em": -0.509
+  }
+ ],
+ "minervini_hampir": [
+  {
+   "id": "PKPK",
+   "kode": "PKPK",
+   "nama": "Paragon Karya Perkasa",
+   "sektor": "Jasa industri",
+   "harga": 6150.0,
+   "rs": 98,
+   "syarat": "7/8",
+   "jml": 7,
+   "kurang": "harga di atas MA50",
+   "ma50": 6728,
+   "tanggal": "2026-12-18"
+  },
+  {
+   "id": "BDMN",
+   "kode": "BDMN",
+   "nama": "Bank Danamon Indonesia",
+   "sektor": "Keuangan",
+   "harga": 4750.0,
+   "rs": 96,
+   "syarat": "7/8",
+   "jml": 7,
+   "kurang": "harga di atas MA50",
+   "ma50": 4764,
+   "tanggal": "2026-12-18"
+  },
+  {
+   "id": "ASGR",
+   "kode": "ASGR",
+   "nama": "Astra Graphia",
+   "sektor": "Teknologi",
+   "harga": 2270.0,
+   "rs": 95,
+   "syarat": "7/8",
+   "jml": 7,
+   "kurang": "harga di atas MA50",
+   "ma50": 2402,
+   "tanggal": "2026-12-18"
+  },
+  {
+   "id": "ULTJ",
+   "kode": "ULTJ",
+   "nama": "Ultrajaya Milk Industry & Trading Co.",
+   "sektor": "Konsumen primer",
+   "harga": 2000.0,
+   "rs": 93,
+   "syarat": "7/8",
+   "jml": 7,
+   "kurang": "harga di atas MA50",
+   "ma50": 2042,
+   "tanggal": "2026-12-18"
+  },
+  {
+   "id": "INDF",
+   "kode": "INDF",
+   "nama": "Indofood Sukses Makmur",
+   "sektor": "Konsumen primer",
+   "harga": 7400.0,
+   "rs": 91,
+   "syarat": "7/8",
+   "jml": 7,
+   "kurang": "≥30% dari titik terendah 1 tahun",
+   "ma50": 6994,
+   "tanggal": "2026-12-18"
   }
  ],
  "minervini_ringkas": [
