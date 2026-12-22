@@ -16,7 +16,7 @@
   },
   {
    "label": "Data ditarik",
-   "value": "2026-12-22T06:07:14+07:00"
+   "value": "2026-12-23T06:07:10+07:00"
   }
  ],
  "ringkasan": [
@@ -25,10 +25,10 @@
    "label_pekan": "21–25 Des 2026",
    "data_per": "2026-12-18",
    "dibuat": "2026-12-19T07:46:22+07:00",
-   "diperbarui": "2026-12-22T08:51:29+07:00",
+   "diperbarui": "2026-12-23T06:10:53+07:00",
    "ihsg_dasar": 5191.5,
    "ihsg_w1": -0.06,
-   "diperbarui_label": "Selasa, 22 Des 2026, 08.51 WIB",
+   "diperbarui_label": "Rabu, 23 Des 2026, 06.10 WIB",
    "skor": -0.36,
    "bias": "Cenderung melemah",
    "bias_kode": "turun",
@@ -55,24 +55,24 @@
    "saham_disaring": 60,
    "lebar_pct": 2.07,
    "cakupan": "4 dari 12",
-   "ihsg_terakhir": 5191.83,
-   "ihsg_tanggal": "2026-12-21",
-   "wtd_pct": 0.01,
+   "ihsg_terakhir": 5186.45,
+   "ihsg_tanggal": "2026-12-22",
+   "wtd_pct": -0.1,
    "posisi": "di dalam rentang inti",
    "sementara": 0,
-   "status": "sesuai",
-   "status_label": "Sesuai gambaran awal",
+   "status": "menyimpang",
+   "status_label": "Ada penyimpangan",
    "kata_tutup": "ditutup di",
-   "jml_simpang": 0,
-   "jml_pantau": 2,
-   "hari_ke": 1,
-   "kalimat": "IHSG ditutup di 5.191,83 (+0,01% sejak penutupan Jumat), di dalam rentang inti (inti 5.084–5.299, lebar 4.976–5.407). Penggerak masih sejalan dari gambaran awal pekan.",
+   "jml_simpang": 1,
+   "jml_pantau": 1,
+   "hari_ke": 2,
+   "kalimat": "IHSG ditutup di 5.186,45 (−0,10% sejak penutupan Jumat), di dalam rentang inti (inti 5.084–5.299, lebar 4.976–5.407). Penggerak membaik dari gambaran awal pekan; belum priced in.",
    "narasi": "IHSG memantul 2,57% Jumat ke 5.191 setelah turun lima hari, sehingga sepekan hampir datar (−0,06%). Pekan ini hanya tiga hari bursa (21–23 Des) karena BEI libur 24–25 Des, jadi likuiditas tipis. Penentunya PCE inti AS 23 Des, arus asing di bank besar menjelang cum dividen 30 Des, dan apakah pantulan Jumat berlanjut.",
-   "skor_kini": -0.32,
-   "bias_kini": "Cenderung melemah",
-   "skor_ubah": 0.04,
-   "vonis": "Belum ada yang menyimpang",
-   "vonis_rincian": "",
+   "skor_kini": -0.1,
+   "bias_kini": "Mendatar",
+   "skor_ubah": 0.26,
+   "vonis": "Belum jelas: pasar belum merespons perubahan itu",
+   "vonis_rincian": "Dari 1 butir yang berubah: 1 belum direspons pasar. IHSG −0,10% sejak Jumat, support terdekat 5.156.",
    "vonis_nada": "tetap",
    "kalibrasi": "Bobot diperbaiki dari rekam jejak 5 pekan: Indeks global 15% menjadi 13,3% (arah cocok 1 dari 4 pekan); Bitcoin 10% menjadi 11,0% (arah cocok 2 dari 4 pekan); USD Index (DXY) 15% menjadi 16,6% (arah cocok 2 dari 4 pekan); EIDO 15% menjadi 13,3% (arah cocok 1 dari 4 pekan); FTSE Indonesia 10% menjadi 8,8% (arah cocok 1 dari 4 pekan); Berita & sentimen 20% menjadi 22,1% (arah cocok 2 dari 4 pekan). Realisasi 5 pekan terakhir rata-rata −0,63% dari titik tengah; koreksi titik tengah tidak dipakai sejak v2.0 karena uji 10 tahun menunjukkan geseran justru menambah galat.",
    "pelajaran": "Bias melemah (skor −1,30) berubah menjadi datar: IHSG −0,06% ke 5.191,50, tetap di dalam rentang inti 5.097–5.292. Tekanan BI Rate sudah terserap lewat turun lima hari, lalu pulih dalam satu hari. Kenaikan BI Rate ke 6,25% di luar konsensus langsung tercermin di harga dalam dua hari. Kejutan kebijakan domestik cepat priced in, sehingga skor berita tidak perlu dibuat lebih negatif sesudahnya. Indeks global dan tren lintas pasar berbalik mendukung di tengah pekan (Wall Street +1,73%). Faktor yang paling negatif di awal pekan rawan berbalik setelah aksi jual besar. Asing tetap jual bersih tiap hari (Rp1,35 triliun sepekan), tetapi pembeli domestik menahan support 5.062 (terendah 5.029,60). Arus asing negatif tidak otomatis berarti IHSG turun bila saham sudah jenuh jual.",
@@ -85,28 +85,28 @@
    "cakupan_lebar": "8 dari 12",
    "keyakinan": "rendah",
    "keyakinan_ket": "Keyakinan rendah: dalam uji ulang Nov 2017–Nov 2026, arah skor tepat 56%, setara dengan menebak \"selalu naik\" (56%). Rentang lebih bisa diandalkan daripada arah. Pekan nyata: arah tepat 2 dari 5.",
-   "sisa_hari": 4,
-   "sisa_dasar": 5191.83,
-   "sisa_bawah": 5096,
-   "sisa_atas": 5288,
-   "sisa_bawah_lebar": 4999,
-   "sisa_atas_lebar": 5385,
+   "sisa_hari": 3,
+   "sisa_dasar": 5186.45,
+   "sisa_bawah": 5103,
+   "sisa_atas": 5270,
+   "sisa_bawah_lebar": 5020,
+   "sisa_atas_lebar": 5353,
    "skor_berbalik": 0,
-   "arah_kode": "sejalan",
-   "arah_label": "Sejalan",
-   "arah_teks": "Skor penggerak −0,18 menjadi −0,16 sejak awal pekan.",
-   "priced_kode": "",
-   "priced_teks": "IHSG +0,01% sejak penutupan Jumat, sejalan dengan gambaran awal pekan.",
-   "arah_kalimat": "Penggerak masih sejalan dari gambaran awal pekan.",
-   "asing_pekan": -238.1,
-   "skor_kemarin": -0.36,
-   "label_kemarin": "Jumat, 18 Des",
-   "skor_ubah_harian": 0.04,
+   "arah_kode": "membaik",
+   "arah_label": "Membaik",
+   "arah_teks": "Skor penggerak −0,18 menjadi −0,05 sejak awal pekan.",
+   "priced_kode": "belum",
+   "priced_teks": "Belum priced in: IHSG baru −0,10% sejak Jumat, ruang naik masih ada.",
+   "arah_kalimat": "Penggerak membaik dari gambaran awal pekan; belum priced in.",
+   "asing_pekan": -729.0,
+   "skor_kemarin": -0.32,
+   "label_kemarin": "Senin, 21 Des",
+   "skor_ubah_harian": 0.22,
    "label_awal": "Jumat, 18 Des",
-   "label_terbaru": "Senin, 21 Des",
+   "label_terbaru": "Selasa, 22 Des",
    "makro_narasi": "Bunga global masih condong naik: pasar memberi peluang ±85% Fed menaikkan bunga lagi ke 4,25–4,50% pada 27 Jan 2027. Yang berubah pekan ini, BI menaikkan BI Rate ke 6,25% di luar konsensus dan BoJ naik ke 1,50%, sehingga yield SBN 10 tahun naik ke ±8,1% dan selisih dengan UST (±5,0%) tetap lebar. Rupiah sedikit pulih ke Rp18.413, tetapi asing masih jual bersih Rp1,35 triliun sepekan. Brent naik kembali ke ±US$88 karena serangan tanker, batubara tetap kuat, sedangkan nikel dan emas melemah. Bagi IHSG, bunga tinggi lebih lama menahan valuasi dan arus asing, dengan batubara, dividen bank, dan rupiah yang stabil sebagai penahan.",
    "makro_proyeksi_per": "19 Des 2026",
-   "makro_data_per": "22 Des 2026",
+   "makro_data_per": "23 Des 2026",
    "makro_sinyal": [
     {
      "id": "bdi6",
@@ -124,8 +124,8 @@
      "grup": "rupiah",
      "judul": "UST 10 tahun 3 bulan",
      "sektor": "",
-     "nilai": -0.28,
-     "nilai_teks": "−0,28 poin %",
+     "nilai": -0.27,
+     "nilai_teks": "−0,27 poin %",
      "arah": "mendukung",
      "teks": "rupiah cenderung lebih kuat dalam empat pekan",
      "uji": "uji 10 tahun: korelasi +0,15 dengan USD/IDR empat pekan berikutnya, konsisten di dua paruh"
@@ -135,8 +135,8 @@
      "grup": "rupiah",
      "judul": "Emas 1 bulan",
      "sektor": "",
-     "nilai": -0.9,
-     "nilai_teks": "−0,9%",
+     "nilai": -1.4,
+     "nilai_teks": "−1,4%",
      "arah": "netral",
      "teks": "gerak masih kecil, belum jadi sinyal",
      "uji": "uji 10 tahun: korelasi −0,14 dengan USD/IDR empat pekan berikutnya"
@@ -146,8 +146,8 @@
      "grup": "sektor",
      "judul": "Nikel 1 bulan",
      "sektor": "saham nikel (INCO, ANTM)",
-     "nilai": -5.6,
-     "nilai_teks": "−5,6%",
+     "nilai": -6.2,
+     "nilai_teks": "−6,2%",
      "arah": "menekan",
      "teks": "cenderung tertinggal dari IHSG",
      "uji": "uji 10 tahun: korelasi +0,15 dengan selisih saham nikel terhadap IHSG empat pekan berikutnya"
@@ -157,8 +157,8 @@
      "grup": "sektor",
      "judul": "Emas 6 bulan",
      "sektor": "ANTM dan saham nikel",
-     "nilai": -11.0,
-     "nilai_teks": "−11,0%",
+     "nilai": -11.4,
+     "nilai_teks": "−11,4%",
      "arah": "menekan",
      "teks": "cenderung tertinggal dari IHSG",
      "uji": "uji 10 tahun: korelasi +0,12; ANTM juga penambang emas"
@@ -168,8 +168,8 @@
      "grup": "sektor",
      "judul": "Brent 6 bulan",
      "sektor": "saham batubara (ADRO, PTBA, ITMG)",
-     "nilai": 24.0,
-     "nilai_teks": "+24,0%",
+     "nilai": 27.9,
+     "nilai_teks": "+27,9%",
      "arah": "mendukung",
      "teks": "cenderung unggul dari IHSG",
      "uji": "uji 10 tahun: korelasi +0,14 dengan selisih saham batubara terhadap IHSG empat pekan berikutnya"
@@ -192,23 +192,9 @@
      "berubah": true,
      "tembus_besar": true,
      "rinci": "menembus MA50 ke atas",
-     "gerak": 0.62,
+     "gerak": 0.64,
      "sejak": "2026-12-18",
-     "per": "2026-12-21"
-    },
-    {
-     "kelompok": "Global",
-     "nama": "Nasdaq Composite",
-     "awal": "Turun",
-     "kini": "Pemulihan",
-     "nada_awal": "turun",
-     "nada": "netral",
-     "berubah": true,
-     "tembus_besar": true,
-     "rinci": "menembus MA50 ke atas",
-     "gerak": 0.52,
-     "sejak": "2026-12-18",
-     "per": "2026-12-21"
+     "per": "2026-12-22"
     },
     {
      "kelompok": "Sektor",
@@ -219,10 +205,10 @@
      "nada": "netral",
      "berubah": true,
      "tembus_besar": true,
-     "rinci": "menembus MA20 ke atas; menembus MA50 ke atas",
-     "gerak": 2.81,
+     "rinci": "menembus MA50 ke atas",
+     "gerak": 2.07,
      "sejak": "2026-12-18",
-     "per": "2026-12-21"
+     "per": "2026-12-22"
     },
     {
      "kelompok": "IHSG",
@@ -234,9 +220,23 @@
      "berubah": true,
      "tembus_besar": false,
      "rinci": "",
-     "gerak": 0.01,
+     "gerak": -0.1,
      "sejak": "2026-12-18",
-     "per": "2026-12-21"
+     "per": "2026-12-22"
+    },
+    {
+     "kelompok": "Global",
+     "nama": "Bitcoin",
+     "awal": "Turun kuat",
+     "kini": "Turun",
+     "nada_awal": "turun",
+     "nada": "turun",
+     "berubah": true,
+     "tembus_besar": false,
+     "rinci": "menembus MA20 ke atas",
+     "gerak": 4.81,
+     "sejak": "2026-12-20",
+     "per": "2026-12-22"
     },
     {
      "kelompok": "Global",
@@ -250,7 +250,7 @@
      "rinci": "",
      "gerak": -0.2,
      "sejak": "2026-12-18",
-     "per": "2026-12-21"
+     "per": "2026-12-22"
     },
     {
      "kelompok": "Komoditas",
@@ -262,9 +262,9 @@
      "berubah": true,
      "tembus_besar": false,
      "rinci": "menembus MA20 ke bawah",
-     "gerak": -3.92,
+     "gerak": -6.53,
      "sejak": "2026-12-18",
-     "per": "2026-12-21"
+     "per": "2026-12-22"
     },
     {
      "kelompok": "Komoditas",
@@ -276,9 +276,37 @@
      "berubah": true,
      "tembus_besar": false,
      "rinci": "menembus MA20 ke atas",
-     "gerak": 2.15,
+     "gerak": 1.82,
      "sejak": "2026-12-18",
-     "per": "2026-12-21"
+     "per": "2026-12-22"
+    },
+    {
+     "kelompok": "Sektor",
+     "nama": "Konsumen Primer",
+     "awal": "Turun kuat",
+     "kini": "Turun",
+     "nada_awal": "turun",
+     "nada": "turun",
+     "berubah": true,
+     "tembus_besar": false,
+     "rinci": "",
+     "gerak": 0.53,
+     "sejak": "2026-12-18",
+     "per": "2026-12-22"
+    },
+    {
+     "kelompok": "Komoditas",
+     "nama": "Minyak Brent",
+     "awal": "Koreksi",
+     "kini": "Koreksi",
+     "nada_awal": "netral",
+     "nada": "netral",
+     "berubah": false,
+     "tembus_besar": false,
+     "rinci": "menembus MA20 ke atas",
+     "gerak": 1.67,
+     "sejak": "2026-12-18",
+     "per": "2026-12-22"
     }
    ]
   }
@@ -355,10 +383,10 @@
    "kontribusi": 0.143,
    "arah": "mendukung",
    "pantauan": 0,
-   "wtd": 12.0,
-   "poin_wtd": 0.5,
+   "wtd": 6.0,
+   "poin_wtd": 0.41,
    "status": "sesuai",
-   "aktual": "59% bursa di atas MA20 (+12 poin sejak Jumat), RSI rata-rata +2,1"
+   "aktual": "53% bursa di atas MA20 (+6 poin sejak Jumat), RSI rata-rata +2,7"
   },
   {
    "id": "global",
@@ -371,10 +399,10 @@
    "kontribusi": 0.266,
    "arah": "mendukung",
    "pantauan": 0,
-   "wtd": 0.7,
-   "poin_wtd": 0.7,
+   "wtd": 0.65,
+   "poin_wtd": 0.65,
    "status": "sesuai",
-   "aktual": "+0,70% pekan ini"
+   "aktual": "+0,65% pekan ini"
   },
   {
    "id": "btc",
@@ -388,10 +416,10 @@
    "kontribusi": -0.119,
    "arah": "menekan",
    "pantauan": 0,
-   "wtd": -2.71,
-   "poin_wtd": -0.54,
-   "status": "sesuai",
-   "aktual": "−2,71% pekan ini"
+   "wtd": 5.25,
+   "poin_wtd": 1.05,
+   "status": "menyimpang",
+   "aktual": "+5,25% pekan ini"
   },
   {
    "id": "dxy",
@@ -405,10 +433,10 @@
    "kontribusi": -0.332,
    "arah": "menekan",
    "pantauan": 0,
-   "wtd": -0.29,
-   "poin_wtd": 0.57,
+   "wtd": -0.3,
+   "poin_wtd": 0.59,
    "status": "pantau",
-   "aktual": "−0,29% pekan ini"
+   "aktual": "−0,30% pekan ini"
   },
   {
    "id": "eido",
@@ -439,10 +467,10 @@
    "kontribusi": 0.047,
    "arah": "mendukung",
    "pantauan": 0,
-   "wtd": -0.05,
-   "poin_wtd": -0.02,
+   "wtd": -0.15,
+   "poin_wtd": -0.07,
    "status": "sesuai",
-   "aktual": "−0,05% pekan ini"
+   "aktual": "−0,15% pekan ini"
   },
   {
    "id": "berita",
@@ -472,24 +500,13 @@
    "kontribusi": -0.0,
    "arah": "menekan",
    "pantauan": 1,
-   "wtd": 0.03,
-   "poin_wtd": -0.07,
+   "wtd": 0.11,
+   "poin_wtd": -0.22,
    "status": "sesuai",
-   "aktual": "+0,03% pekan ini"
+   "aktual": "+0,11% pekan ini"
   }
  ],
  "ihsg_harian": [
-  {
-   "tanggal": "2026-09-08",
-   "buka": 6639.51,
-   "tinggi": 6696.28,
-   "rendah": 6636.94,
-   "tutup": 6686.44,
-   "ma20": 6493.04,
-   "ma50": 6251.26,
-   "ma200": null,
-   "pekan_ini": 0
-  },
   {
    "tanggal": "2026-09-09",
    "buka": 6700.84,
@@ -1295,13 +1312,24 @@
   },
   {
    "tanggal": "2026-12-21",
-   "buka": 5191.83,
+   "buka": 5198.04,
    "tinggi": 5205.34,
    "rendah": 5161.71,
    "tutup": 5191.83,
    "ma20": 5272.02,
    "ma50": 5264.15,
    "ma200": 6257.78,
+   "pekan_ini": 1
+  },
+  {
+   "tanggal": "2026-12-22",
+   "buka": 5186.45,
+   "tinggi": 5198.16,
+   "rendah": 5148.06,
+   "tutup": 5186.45,
+   "ma20": 5269.26,
+   "ma50": 5249.36,
+   "ma200": 6242.3,
    "pekan_ini": 1
   }
  ],
@@ -1392,7 +1420,7 @@
    "b3": 5.293,
    "b4": 4.929,
    "b5": 4.926,
-   "b6": 5.016,
+   "b6": 5.02,
    "c1": "",
    "c2": "",
    "c3": "",
@@ -1429,7 +1457,7 @@
    "b3": 4.887,
    "b4": 4.581,
    "b5": 4.735,
-   "b6": 4.86,
+   "b6": 4.852,
    "c1": "",
    "c2": "",
    "c3": "",
@@ -1446,7 +1474,7 @@
    "l_bulan": "Jan 2027",
    "l_tahun": "2027",
    "berjalan": true,
-   "proj_bulan": 4.8555,
+   "proj_bulan": 4.8462,
    "proj_bulan_ket": "perkiraan mekanis: setengah laju tren 3 bulan",
    "proj_tahun": null,
    "proj_tahun_ket": "belum ada survei terbaru yang jelas; UST 2 tahun biasanya mengikuti arah bunga Fed (dot plot: sekitar 4,1% di akhir 2027)",
@@ -1466,7 +1494,7 @@
    "b3": 0.406,
    "b4": 0.348,
    "b5": 0.191,
-   "b6": 0.156,
+   "b6": 0.168,
    "c1": "",
    "c2": "",
    "c3": "",
@@ -1503,7 +1531,7 @@
    "b3": 1.418,
    "b4": 1.054,
    "b5": 1.051,
-   "b6": 0.891,
+   "b6": 0.895,
    "c1": "",
    "c2": "",
    "c3": "",
@@ -1540,7 +1568,7 @@
    "b3": 1.813,
    "b4": 2.714,
    "b5": 2.859,
-   "b6": 3.111,
+   "b6": 3.109,
    "c1": "",
    "c2": "",
    "c3": "",
@@ -1688,7 +1716,7 @@
    "b3": 102.31,
    "b4": 117.64,
    "b5": 95.66,
-   "b6": 88.73,
+   "b6": 91.52,
    "c1": "",
    "c2": "",
    "c3": "",
@@ -1705,7 +1733,7 @@
    "l_bulan": "Jan 2027",
    "l_tahun": "2027",
    "berjalan": true,
-   "proj_bulan": 86.467,
+   "proj_bulan": 89.722,
    "proj_bulan_ket": "perkiraan mekanis: setengah laju tren 3 bulan",
    "proj_tahun": 85.0,
    "proj_tahun_ket": "EIA STEO Des 2026: rata-rata 2027 ±US$85 (Q4 2027 ±US$77) (Rigzone, Oil & Gas Middle East)",
@@ -1725,7 +1753,7 @@
    "b3": 101.451,
    "b4": 101.879,
    "b5": 104.388,
-   "b6": 106.145,
+   "b6": 106.125,
    "c1": "",
    "c2": "",
    "c3": "",
@@ -1742,7 +1770,7 @@
    "l_bulan": "Jan 2027",
    "l_tahun": "2027",
    "berjalan": true,
-   "proj_bulan": 106.927,
+   "proj_bulan": 106.904,
    "proj_bulan_ket": "perkiraan mekanis: setengah laju tren 3 bulan",
    "proj_tahun": null,
    "proj_tahun_ket": "belum ada konsensus terbaru",
@@ -1762,7 +1790,7 @@
    "b3": 4202.3,
    "b4": 3898.9,
    "b5": 3665.8,
-   "b6": 3634.6,
+   "b6": 3615.8,
    "c1": "",
    "c2": "",
    "c3": "",
@@ -1779,7 +1807,7 @@
    "l_bulan": "Jan 2027",
    "l_tahun": "2027",
    "berjalan": true,
-   "proj_bulan": 3539.98,
+   "proj_bulan": 3518.05,
    "proj_bulan_ket": "perkiraan mekanis: setengah laju tren 3 bulan",
    "proj_tahun": 4840.0,
    "proj_tahun_ket": "Oxford Economics: rata-rata 2027 (Continuum 4.600 akhir 2027; Morgan Stanley di atas 5.000 pada paruh II)",
@@ -1799,7 +1827,7 @@
    "b3": 147.75,
    "b4": 152.0,
    "b5": 154.0,
-   "b6": 155.4,
+   "b6": 157.3,
    "c1": "",
    "c2": "perkiraan",
    "c3": "perkiraan",
@@ -1816,7 +1844,7 @@
    "l_bulan": "Jan 2027",
    "l_tahun": "2027",
    "berjalan": true,
-   "proj_bulan": 156.675,
+   "proj_bulan": 158.892,
    "proj_bulan_ket": "perkiraan mekanis: setengah laju tren 3 bulan",
    "proj_tahun": null,
    "proj_tahun_ket": "Bank Dunia (Apr 2026): turun sekitar 12% pada 2027",
@@ -1836,7 +1864,7 @@
    "b3": 15920.0,
    "b4": 15685.0,
    "b5": 15760.0,
-   "b6": 14878.56,
+   "b6": 14779.67,
    "c1": "",
    "c2": "",
    "c3": "",
@@ -1853,7 +1881,7 @@
    "l_bulan": "Jan 2027",
    "l_tahun": "2027",
    "berjalan": true,
-   "proj_bulan": 14704.99,
+   "proj_bulan": 14589.61,
    "proj_bulan_ket": "perkiraan mekanis: setengah laju tren 3 bulan",
    "proj_tahun": null,
    "proj_tahun_ket": "belum ada proyeksi lembaga terbaru",
@@ -1959,7 +1987,7 @@
    "id": "ust3",
    "judul": "UST 10 tahun 3 bulan",
    "target": "rupiah 4 pekan",
-   "nilai_kini": "−0,28 poin %",
+   "nilai_kini": "−0,27 poin %",
    "arah_kini": "mendukung",
    "kor": 0.148,
    "kor_a": 0.137,
@@ -1977,7 +2005,7 @@
    "id": "emas1",
    "judul": "Emas 1 bulan",
    "target": "rupiah 4 pekan",
-   "nilai_kini": "−0,9%",
+   "nilai_kini": "−1,4%",
    "arah_kini": "netral",
    "kor": -0.14,
    "kor_a": -0.135,
@@ -1995,7 +2023,7 @@
    "id": "nikel1",
    "judul": "Nikel 1 bulan",
    "target": "saham nikel vs IHSG, 4 pekan",
-   "nilai_kini": "−5,6%",
+   "nilai_kini": "−6,2%",
    "arah_kini": "menekan",
    "kor": 0.152,
    "kor_a": 0.131,
@@ -2013,7 +2041,7 @@
    "id": "emas6",
    "judul": "Emas 6 bulan",
    "target": "saham nikel vs IHSG, 4 pekan",
-   "nilai_kini": "−11,0%",
+   "nilai_kini": "−11,4%",
    "arah_kini": "menekan",
    "kor": 0.125,
    "kor_a": 0.194,
@@ -2031,7 +2059,7 @@
    "id": "brent6",
    "judul": "Brent 6 bulan",
    "target": "saham batubara vs IHSG, 4 pekan",
-   "nilai_kini": "+24,0%",
+   "nilai_kini": "+27,9%",
    "arah_kini": "mendukung",
    "kor": 0.145,
    "kor_a": 0.092,
@@ -2052,14 +2080,14 @@
    "komoditas": "Batubara Newcastle",
    "satuan": "USD/ton",
    "terkait": "ADRO, PTBA, ITMG, BUMI",
-   "harga": 155.4,
-   "harga_tgl": "2026-12-21",
-   "k1": 5.8,
-   "k3": 10.0,
-   "k6": 19.5,
-   "vs_ma20": 1.9,
-   "vs_ma50": 3.3,
-   "vs_ma200": 9.9,
+   "harga": 157.3,
+   "harga_tgl": "2026-12-22",
+   "k1": 7.0,
+   "k3": 10.2,
+   "k6": 21.9,
+   "vs_ma20": 2.9,
+   "vs_ma50": 4.5,
+   "vs_ma200": 11.1,
    "tren": "Naik kuat",
    "nada": "naik",
    "berita": "Masih naik kuat dan di atas MA20, MA50, serta MA200. Newcastle sempat di atas US$160 per ton, tertinggi tiga tahun, karena risiko pasokan LNG di Selat Hormuz dan permintaan musim dingin Jepang–Korea.",
@@ -2074,14 +2102,14 @@
    "komoditas": "Nikel",
    "satuan": "USD/ton",
    "terkait": "INCO, NCKL, MBMA",
-   "harga": 14878.56,
-   "harga_tgl": "2026-12-21",
-   "k1": -3.2,
-   "k3": -8.5,
-   "k6": -16.0,
-   "vs_ma20": -4.0,
-   "vs_ma50": -5.4,
-   "vs_ma200": -13.3,
+   "harga": 14779.67,
+   "harga_tgl": "2026-12-22",
+   "k1": -3.9,
+   "k3": -10.8,
+   "k6": -14.2,
+   "vs_ma20": -4.1,
+   "vs_ma50": -5.8,
+   "vs_ma200": -13.9,
    "tren": "Turun kuat",
    "nada": "turun",
    "berita": "Tren turun kuat: turun 9,5% sebulan ke ±US$14.900 per ton dan di bawah semua MA. Logam dasar LME melemah sepekan karena tekanan kebijakan Fed yang hawkish.",
@@ -2096,14 +2124,14 @@
    "komoditas": "Emas",
    "satuan": "USD/troy ons",
    "terkait": "ANTM, MDKA, BRMS",
-   "harga": 3634.6,
-   "harga_tgl": "2026-12-21",
-   "k1": 3.4,
-   "k3": -17.0,
-   "k6": -12.4,
-   "vs_ma20": -1.6,
-   "vs_ma50": -6.4,
-   "vs_ma200": -15.6,
+   "harga": 3615.8,
+   "harga_tgl": "2026-12-22",
+   "k1": 2.9,
+   "k3": -16.3,
+   "k6": -9.8,
+   "vs_ma20": -2.1,
+   "vs_ma50": -6.6,
+   "vs_ma200": -15.8,
    "tren": "Turun kuat",
    "nada": "turun",
    "berita": "Melemah dua pekan beruntun ke ±US$3.650–3.675, di bawah MA50 dan MA200. Peluang Fed naik lagi Januari (±85% FedWatch) dan dolar yang kuat menekan harga.",
@@ -2118,14 +2146,14 @@
    "komoditas": "Minyak Brent",
    "satuan": "USD/barel",
    "terkait": "MEDC, ENRG, ELSA",
-   "harga": 88.73,
-   "harga_tgl": "2026-12-21",
-   "k1": -4.1,
-   "k3": -10.6,
-   "k6": 15.1,
-   "vs_ma20": -1.9,
-   "vs_ma50": -9.6,
-   "vs_ma200": -7.9,
+   "harga": 91.52,
+   "harga_tgl": "2026-12-22",
+   "k1": -1.1,
+   "k3": -11.2,
+   "k6": 24.1,
+   "vs_ma20": 1.0,
+   "vs_ma50": -6.5,
+   "vs_ma200": -4.9,
    "tren": "Koreksi",
    "nada": "netral",
    "berita": "Pulih ke ±US$88 setelah sempat ke terendah empat bulan US$82,61, tetapi masih di bawah MA20, MA50, dan MA200. Serangan Iran pada delapan kapal tanker mendorong kenaikan lebih dari 6% sepekan.",
@@ -2162,14 +2190,14 @@
    "komoditas": "Tembaga (COMEX)",
    "satuan": "USD/pon",
    "terkait": "AMMN, MDKA",
-   "harga": 5.5,
-   "harga_tgl": "2026-12-21",
-   "k1": 0.4,
-   "k3": -18.7,
-   "k6": -10.5,
-   "vs_ma20": 0.9,
-   "vs_ma50": -8.0,
-   "vs_ma200": -11.1,
+   "harga": 5.48,
+   "harga_tgl": "2026-12-22",
+   "k1": 0.1,
+   "k3": -17.9,
+   "k6": -7.8,
+   "vs_ma20": 0.8,
+   "vs_ma50": -7.9,
+   "vs_ma200": -11.3,
    "tren": "Turun",
    "nada": "turun",
    "berita": "Harga berjangka turun ke titik terendah sejak April (LME tiga bulan sekitar US$12.471 pada 18 Nov, 16% di bawah rekor September) karena aksi jual saham AI dan lesunya China, padahal pasar fisik Asia ketat: premi impor China dan premi Yangshan mencetak rekor.",
@@ -2184,14 +2212,14 @@
    "komoditas": "Timah (LME)",
    "satuan": "USD/ton",
    "terkait": "TINS",
-   "harga": 42079.72,
-   "harga_tgl": "2026-12-21",
-   "k1": 2.8,
-   "k3": -22.2,
-   "k6": -15.3,
-   "vs_ma20": 2.7,
-   "vs_ma50": -6.8,
-   "vs_ma200": -16.7,
+   "harga": 41718.28,
+   "harga_tgl": "2026-12-22",
+   "k1": 2.0,
+   "k3": -22.7,
+   "k6": -16.7,
+   "vs_ma20": 1.6,
+   "vs_ma50": -7.2,
+   "vs_ma200": -17.3,
    "tren": "Turun",
    "nada": "turun",
    "berita": "Turun tajam dari sekitar US$49.500 per ton di awal November ke sekitar US$40.300 di akhir bulan, jauh di bawah puncak Juni sekitar US$57.500. Pasokan sebenarnya masih terbatas (tambang Wa di Myanmar belum pulih penuh, ekspor timah Indonesia turun), tetapi permintaan melemah seiring koreksi saham teknologi; 30 Nov harga di Shanghai justru melonjak saat London turun.",
@@ -2206,14 +2234,14 @@
    "komoditas": "Aluminium (COMEX)",
    "satuan": "USD/ton",
    "terkait": "INAI, ADMR",
-   "harga": 2814.25,
-   "harga_tgl": "2026-12-21",
-   "k1": -1.6,
-   "k3": -19.0,
-   "k6": -24.7,
-   "vs_ma20": -2.2,
-   "vs_ma50": -7.7,
-   "vs_ma200": -17.0,
+   "harga": 2737.75,
+   "harga_tgl": "2026-12-22",
+   "k1": -4.3,
+   "k3": -20.3,
+   "k6": -23.6,
+   "vs_ma20": -4.8,
+   "vs_ma50": -10.0,
+   "vs_ma200": -19.2,
    "tren": "Turun kuat",
    "nada": "turun",
    "berita": "Pasar fisik sangat ketat: stok gudang LME turun 56% sepanjang 2026 ke level terendah sejak 1990 dan backwardation tunai-tiga bulan tertinggi sejak 1990, sebagian besar sisa stok berasal dari Rusia. Harga berjangka jauh di bawah puncak Juni, jadi fisik dan harga kertas sedang berlawanan.",
@@ -2292,6 +2320,42 @@
  ],
  "kabar_saham": [
   {
+   "id": "2026-12-22-ECII-saham-treasuri",
+   "tanggal": "2026-12-22",
+   "dicatat": "2026-12-23",
+   "emiten": "ECII",
+   "kategori": "Lainnya",
+   "teks": "Berencana mengalihkan sebagian dari 119.451.195 saham treasuri lewat penjualan di bursa. Sahamnya melonjak sekitar 35% pada sesi I 22 Des.",
+   "sumber": "Suara Garut",
+   "url": "https://suaragarut.id/saham-ecii-inpc-melonjak-ihsg-melemah",
+   "baru": true,
+   "urut": 1
+  },
+  {
+   "id": "2026-12-22-PTPP-merger-adhi",
+   "tanggal": "2026-12-22",
+   "dicatat": "2026-12-23",
+   "emiten": "PTPP, ADHI",
+   "kategori": "Akuisisi & kerja sama",
+   "teks": "Penggabungan usaha dengan Adhi Karya ditargetkan tuntas akhir 2026 secara indikatif. Danantara masih menyeleksi entitas yang bertahan.",
+   "sumber": "Riau Realita",
+   "url": "https://riaurealita.com/detail/34181/merger-ptpp-adhi-karya-ditargetkan-tuntas-akhir-2026-danantara-masih-seleksi-entitas-bertahan",
+   "baru": true,
+   "urut": 2
+  },
+  {
+   "id": "2026-12-22-PGEO-lintasarta-hoa",
+   "tanggal": "2026-12-22",
+   "dicatat": "2026-12-23",
+   "emiten": "PGEO",
+   "kategori": "Proyek",
+   "teks": "Menandatangani head of agreement dengan Lintasarta untuk listrik panas bumi bagi pusat data hijau, studi kelayakan sekitar satu tahun. PPA proyek co-generation dengan PLN ditargetkan Desember 2026.",
+   "sumber": "Investor.id",
+   "url": "https://investor.id/business/461158/pge-kejar-target-1-gw-pada-2028",
+   "baru": true,
+   "urut": 3
+  },
+  {
    "id": "2026-12-22-PACK-rights-jadwal",
    "tanggal": "2026-12-22",
    "dicatat": "2026-12-22",
@@ -2300,8 +2364,8 @@
    "teks": "Right issue maksimal Rp8,17 triliun: 54,52 miliar saham di harga Rp150, rasio 627:1.000. Daftar pemegang saham 19 Februari 2027. Eco Energi Perkasa (38,54%) mengambil seluruh haknya dan menjadi pembeli siaga.",
    "sumber": "EmitenNews",
    "url": "https://www.emitennews.com/news/emiten-h-isam-jadwal-right-issue-rp150-dengan-rasio-segini",
-   "baru": true,
-   "urut": 1
+   "baru": false,
+   "urut": 4
   },
   {
    "id": "2026-12-22-CBRE-rights-proses",
@@ -2312,8 +2376,8 @@
    "teks": "Menargetkan right issue efektif Februari 2027, belum ada pernyataan efektif OJK. Rencana maksimal 48 miliar saham, antara lain untuk konversi utang dan membuat ekuitas kembali positif.",
    "sumber": "EmitenNews",
    "url": "https://www.emitennews.com/news/cbre-beber-proses-rights-issue-bidik-efektif-tahun-depan",
-   "baru": true,
-   "urut": 2
+   "baru": false,
+   "urut": 5
   },
   {
    "id": "2026-12-22-TLKM-divestasi-collega",
@@ -2324,8 +2388,8 @@
    "teks": "Anak usaha Telkomsigma menuntaskan penjualan 70% saham Collega Inti Pratama kepada Vela Indonesia One senilai Rp304,9 miliar.",
    "sumber": "IDX Channel",
    "url": "https://www.idxchannel.com/market-news/telkomsigma-tuntaskan-divestasi-saham-collega-senilai-rp305-miliar",
-   "baru": true,
-   "urut": 3
+   "baru": false,
+   "urut": 6
   },
   {
    "id": "2026-12-21-ITMA-tender-pltmg",
@@ -2336,8 +2400,8 @@
    "teks": "Anak usaha dalam konsorsium memenangkan sewa PLTMG senilai Rp315,3 miliar (nilai konsorsium). Kontrak 10 tahun mulai 23 Desember 2026.",
    "sumber": "IDX Channel",
    "url": "https://www.idxchannel.com/market-news/itma-menang-tender-pltmg-rp3153-miliar-durasi-kontrak-10-tahun",
-   "baru": true,
-   "urut": 4
+   "baru": false,
+   "urut": 7
   },
   {
    "id": "2026-12-21-SEMA-pendanaan-datacenter",
@@ -2348,8 +2412,8 @@
    "teks": "Meneken MoU berpotensi pendanaan hingga US$10 juta dengan DigiREIT Graha Utama dan Skytopia untuk infrastruktur listrik pusat data.",
    "sumber": "IDX Channel",
    "url": "https://www.idxchannel.com/market-news/semacom-sema-raup-pendanaan-usd10-juta-siap-bangun-proyek-listrik-data-center",
-   "baru": true,
-   "urut": 5
+   "baru": false,
+   "urut": 8
   },
   {
    "id": "2026-12-21-MAPB-shake-shack",
@@ -2360,8 +2424,8 @@
    "teks": "Bermitra dengan Shake Shack untuk membuka gerai pertama di Indonesia pada 2027. Nilai investasi belum disebut.",
    "sumber": "IDX Channel",
    "url": "https://www.idxchannel.com/market-news/map-boga-mapb-siap-buka-gerai-pertama-shake-shack-di-indonesia-pada-2027",
-   "baru": true,
-   "urut": 6
+   "baru": false,
+   "urut": 9
   },
   {
    "id": "2026-12-21-GTRA-harga-pmthmetd",
@@ -2372,8 +2436,8 @@
    "teks": "Private placement maksimal 189,4 juta saham di harga Rp480, hingga Rp90,93 miliar, untuk melunasi utang ke enam kreditur.",
    "sumber": "IDX Channel",
    "url": "https://www.idxchannel.com/market-news/lunasi-utang-enam-kreditur-grahaprima-gtra-rancang-private-placement-189-juta-saham",
-   "baru": true,
-   "urut": 7
+   "baru": false,
+   "urut": 10
   },
   {
    "id": "2026-12-21-HELI-pmthmetd",
@@ -2384,8 +2448,8 @@
    "teks": "Private placement maksimal 83,29 juta saham di harga Rp183, untuk akuisisi saham PEAR dan modal kerja anak usaha.",
    "sumber": "IDX Channel",
    "url": "https://www.idxchannel.com/market-news/heli-private-placement-83-juta-saham-baru-patok-harga-rp183",
-   "baru": true,
-   "urut": 8
+   "baru": false,
+   "urut": 11
   },
   {
    "id": "2026-12-21-IPCM-dividen",
@@ -2396,8 +2460,8 @@
    "teks": "Dividen interim Rp4,4 per saham. Cum date 30 Desember 2026, pembayaran 15 Januari 2027. Yield indikatif 1,71% pada harga Rp258 (18 Des).",
    "sumber": "Bareksa",
    "url": "https://www.bareksa.com/berita/saham/2026-12-21/kejar-dividen-akhir-2026-bbri-bmri-4-saham-cum-date-terakhir",
-   "baru": true,
-   "urut": 9
+   "baru": false,
+   "urut": 12
   },
   {
    "id": "2026-12-21-SRTG-dividen",
@@ -2408,8 +2472,8 @@
    "teks": "Dividen final tambahan tahun buku 2025 Rp147,47 per saham. Cum date 28 Desember 2026, pembayaran 13 Januari 2027. Yield indikatif 8,33% pada harga Rp1.770 (18 Des).",
    "sumber": "Bareksa",
    "url": "https://www.bareksa.com/berita/saham/2026-12-21/kejar-dividen-akhir-2026-bbri-bmri-4-saham-cum-date-terakhir",
-   "baru": true,
-   "urut": 10
+   "baru": false,
+   "urut": 13
   },
   {
    "id": "2026-12-21-LPIN-dividen",
@@ -2420,8 +2484,8 @@
    "teks": "Dividen interim Rp68 per saham. Cum date 28 Desember 2026, pembayaran 13 Januari 2027. Yield indikatif 11,43% pada harga Rp595 (18 Des).",
    "sumber": "Bareksa",
    "url": "https://www.bareksa.com/berita/saham/2026-12-21/kejar-dividen-akhir-2026-bbri-bmri-4-saham-cum-date-terakhir",
-   "baru": true,
-   "urut": 11
+   "baru": false,
+   "urut": 14
   },
   {
    "id": "2026-12-21-GDST-dividen",
@@ -2432,8 +2496,8 @@
    "teks": "Dividen interim Rp5,2 per saham. Cum date 28 Desember 2026, pembayaran 15 Januari 2027. Yield indikatif 5,98% pada harga Rp87 (18 Des).",
    "sumber": "Bareksa",
    "url": "https://www.bareksa.com/berita/saham/2026-12-21/kejar-dividen-akhir-2026-bbri-bmri-4-saham-cum-date-terakhir",
-   "baru": true,
-   "urut": 12
+   "baru": false,
+   "urut": 15
   },
   {
    "id": "2026-12-18-BBRI-dividen-interim",
@@ -2445,7 +2509,7 @@
    "sumber": "Suara Investor",
    "url": "https://www.suarainvestor.com/bri-bagikan-dividen-interim-rp140-per-saham/",
    "baru": false,
-   "urut": 13
+   "urut": 16
   },
   {
    "id": "2026-12-18-BMRI-dividen-interim-2",
@@ -2457,7 +2521,7 @@
    "sumber": "Investor Daily",
    "url": "https://investor.id/market/466348/bmri-tebar-total-dividen-interim-rp195per-saham",
    "baru": false,
-   "urut": 14
+   "urut": 17
   },
   {
    "id": "2026-12-18-ARKO-rights-issue",
@@ -2469,7 +2533,7 @@
    "sumber": "Kontan",
    "url": "https://investasi.kontan.co.id/news/arkora-hydro-arko-berencana-rights-issue-maksimal-450-juta-saham",
    "baru": false,
-   "urut": 15
+   "urut": 18
   },
   {
    "id": "2026-12-18-MINA-dana-rights-issue",
@@ -2481,7 +2545,7 @@
    "sumber": "Kontan",
    "url": "https://investasi.kontan.co.id/news/mina-baru-serap-1051-dana-rights-issue-proyek-kertasari-masih-tahap-persiapan",
    "baru": false,
-   "urut": 16
+   "urut": 19
   },
   {
    "id": "2026-12-17-gems-dividen-interim",
@@ -2493,7 +2557,7 @@
    "sumber": "Koran Manado",
    "url": "https://www.koranmanado.co.id/jadwal-dividen-bei-as-desember-2026",
    "baru": false,
-   "urut": 17
+   "urut": 20
   },
   {
    "id": "2026-12-16-ptro-right-issue",
@@ -2505,7 +2569,7 @@
    "sumber": "Bisnis.com",
    "url": "https://market.bisnis.com/read/20261217/192/2030341/petrosea-ptro-tambah-modal-siapkan-rights-issue-1681-juta-saham",
    "baru": false,
-   "urut": 18
+   "urut": 21
   },
   {
    "id": "2026-12-15-bsbk-dividen-interim",
@@ -2517,7 +2581,7 @@
    "sumber": "Kabar SDGs",
    "url": "https://kabarsdgs.com/sustainability/2026/12/29939/bsbk-siapkan-dividen-interim-rp5018-miliar-untuk-pemegang-saham/",
    "baru": false,
-   "urut": 19
+   "urut": 22
   },
   {
    "id": "2026-12-14-scpi-tender-offer",
@@ -2529,7 +2593,7 @@
    "sumber": "CNBC Indonesia",
    "url": "https://www.cnbcindonesia.com/market/20261212173008-17-793618/deretan-emiten-mau-delisting-siapkan-buyback-hingga-ratusan-m",
    "baru": false,
-   "urut": 20
+   "urut": 23
   },
   {
    "id": "2026-12-14-aces-buyback",
@@ -2541,7 +2605,7 @@
    "sumber": "Kontan",
    "url": "https://investasi.kontan.co.id/news/aspirasi-hidup-aces-berencana-buyback-rp-200-miliar-simak-rekomendasi-sahamnya",
    "baru": false,
-   "urut": 21
+   "urut": 24
   },
   {
    "id": "2026-12-18-cita-dividen-interim",
@@ -2553,7 +2617,7 @@
    "sumber": "Media Kompeten",
    "url": "https://www.mediakompeten.co.id/enam-emiten-bagikan-dividen-interim-pada-14-hingga-18-desember",
    "baru": false,
-   "urut": 22
+   "urut": 25
   },
   {
    "id": "2026-12-10-towr-dividen-interim",
@@ -2565,7 +2629,7 @@
    "sumber": "Liputan6",
    "url": "https://www.liputan6.com/bisnis/read/8350970/emiten-towr-tebar-dividen-interim-2026-rp-44975-miliar",
    "baru": false,
-   "urut": 23
+   "urut": 26
   },
   {
    "id": "2026-12-10-futr-ekspansi-ebt",
@@ -2577,7 +2641,7 @@
    "sumber": "Demokratis",
    "url": "https://demokratis.co.id/futr-ekspansi-usaha-energi-hijau",
    "baru": false,
-   "urut": 24
+   "urut": 27
   },
   {
    "id": "2026-12-10-bren-buyback-2t",
@@ -2589,7 +2653,7 @@
    "sumber": "Kontan",
    "url": "https://investasi.kontan.co.id/news/bren-siapkan-buyback-rp-2-triliun-seberapa-kuat-menahan-tekanan-saham",
    "baru": false,
-   "urut": 25
+   "urut": 28
   },
   {
    "id": "2026-12-10-gems-dividen-interim",
@@ -2601,7 +2665,7 @@
    "sumber": "Kompas",
    "url": "https://money.kompas.com/read/2026/12/10/111200026/emiten-grup-sinarmas-tebar-dividen-interim-rp-1-84-t-investor-gems-kebagian-rp",
    "baru": false,
-   "urut": 26
+   "urut": 29
   },
   {
    "id": "2026-12-09-nckl-dividen-interim",
@@ -2613,7 +2677,7 @@
    "sumber": "Investortrust",
    "url": "https://investortrust.id/market/125268/harita-nickel-nckl-tebar-dividen-interim-rp-1-84-triliun-yield-capai-4-22",
    "baru": false,
-   "urut": 27
+   "urut": 30
   },
   {
    "id": "2026-12-09-towr-dividen-interim",
@@ -2625,7 +2689,7 @@
    "sumber": "Koran Manado",
    "url": "https://www.koranmanado.co.id/sarana-menara-dividen-interim-2026",
    "baru": false,
-   "urut": 28
+   "urut": 31
   },
   {
    "id": "2026-12-09-budi-buyback",
@@ -2637,7 +2701,7 @@
    "sumber": "Twaslnews",
    "url": "https://twaslnews1.twaslnews.com/9170814/",
    "baru": false,
-   "urut": 29
+   "urut": 32
   },
   {
    "id": "2026-12-08-bike-ekspansi-energi",
@@ -2649,7 +2713,7 @@
    "sumber": "Kontan",
    "url": "https://investasi.kontan.co.id/news/bhineka-bike-siapkan-rp-56-t-untuk-ekspansi-ke-bisnis-energi-hingga-data-center",
    "baru": false,
-   "urut": 30
+   "urut": 33
   },
   {
    "id": "2026-12-08-dewa-kontrak-ptba",
@@ -2661,7 +2725,7 @@
    "sumber": "Suara Garut",
    "url": "https://suaragarut.id/danantara-bakrie-kontrak-ptba",
    "baru": false,
-   "urut": 31
+   "urut": 34
   },
   {
    "id": "2026-12-08-tapg-akuisisi",
@@ -2673,7 +2737,7 @@
    "sumber": "Kontan",
    "url": "https://investasi.kontan.co.id/news/triputra-agro-persada-tapg-akuisisi-dua-perusahaan-nilai-transaksi-rp-7577-miliar",
    "baru": false,
-   "urut": 32
+   "urut": 35
   },
   {
    "id": "2026-12-08-smcb-harga-buyback",
@@ -2685,7 +2749,7 @@
    "sumber": "CNBC Indonesia",
    "url": "https://www.cnbcindonesia.com/market/20261208115237-17-791930/mau-delisting-smcb-bakal-buyback-semua-saham-investor-di-harga-rp960",
    "baru": false,
-   "urut": 33
+   "urut": 36
   },
   {
    "id": "2026-12-08-gmfi-right-issue",
@@ -2697,7 +2761,7 @@
    "sumber": "Suara.com",
    "url": "https://www.suara.com/bisnis/2026/12/09/084100/kejar-free-float-gmfi-siapkan-rights-issue-22-miliar-saham",
    "baru": false,
-   "urut": 34
+   "urut": 37
   },
   {
    "id": "2026-12-08-adro-ex-dividen",
@@ -2709,7 +2773,7 @@
    "sumber": "Mediakompeten",
    "url": "https://www.mediakompeten.co.id/adro-masuki-cum-date-dividen-interim-us-350-juta",
    "baru": false,
-   "urut": 35
+   "urut": 38
   },
   {
    "id": "2026-12-07-gtra-private-placement",
@@ -2721,7 +2785,7 @@
    "sumber": "Kontan",
    "url": "https://stocksetup.kontan.co.id/news/private-placement-189-miliar-saham-baru-intip-profil-gtra-dan-aksi-korporasi-terkini",
    "baru": false,
-   "urut": 36
+   "urut": 39
   },
   {
    "id": "2026-12-11-pack-rupslb-right-issue",
@@ -2733,7 +2797,7 @@
    "sumber": "Katadata",
    "url": "https://katadata.co.id/finansial/bursa/6b1782bfa55b7/ramai-emiten-rights-issue-menjelang-2027-ada-yang-kejar-free-float-dan-ekspansi",
    "baru": false,
-   "urut": 37
+   "urut": 40
   },
   {
    "id": "2026-12-07-bmas-hmetd-diperdagangkan",
@@ -2745,7 +2809,7 @@
    "sumber": "Katadata",
    "url": "https://katadata.co.id/finansial/bursa/6b1782bfa55b7/ramai-emiten-rights-issue-menjelang-2027-ada-yang-kejar-free-float-dan-ekspansi#bmas",
    "baru": false,
-   "urut": 38
+   "urut": 41
   },
   {
    "id": "2026-12-14-cfin-dividen-interim",
@@ -2757,7 +2821,7 @@
    "sumber": "KAF Sekuritas",
    "url": "https://www.kafsekuritas.co.id/id/post/jadwal-dividen-interim-desember-2026-adro-unvr-arci-dan-cfin-data-terbaru",
    "baru": false,
-   "urut": 39
+   "urut": 42
   },
   {
    "id": "2026-12-04-eraa-buyback-tuntas",
@@ -2769,7 +2833,7 @@
    "sumber": "Kontan",
    "url": "https://investasi.kontan.co.id/news/eraa-tuntaskan-buyback-674-juta-saham-senilai-rp-36610-miliar-harga-saham-mendaki",
    "baru": false,
-   "urut": 40
+   "urut": 43
   },
   {
    "id": "2026-12-04-smcb-go-private",
@@ -2781,7 +2845,7 @@
    "sumber": "Liputan6",
    "url": "https://www.liputan6.com/bisnis/read/8348183/emiten-smcb-bakal-go-private-dan-delisting",
    "baru": false,
-   "urut": 41
+   "urut": 44
   },
   {
    "id": "2026-12-04-wskt-kontrak-pengendali-banjir",
@@ -2793,7 +2857,7 @@
    "sumber": "EmitenNews",
    "url": "https://emitennews.com/news/wskt-kantongi-kontrak-rp361m-garap-konstruksi-pengendali-banjir",
    "baru": false,
-   "urut": 42
+   "urut": 45
   },
   {
    "id": "2026-12-03-giaa-mou-aridge",
@@ -2805,7 +2869,7 @@
    "sumber": "Bisnis",
    "url": "https://epaper.bisnis.com/articles/read/20261204/441/2026748/giaa-siapkan-teknologi-mobil-terbang",
    "baru": false,
-   "urut": 43
+   "urut": 46
   },
   {
    "id": "2026-12-03-aali-buyback-lanjutan",
@@ -2817,7 +2881,7 @@
    "sumber": "Kontan",
    "url": "https://insight.kontan.co.id/news/aali-siapkan-dana-rp-400-miliar-untuk-buyback-saham",
    "baru": false,
-   "urut": 44
+   "urut": 47
   },
   {
    "id": "2026-12-03-dgik-target-kontrak-2027",
@@ -2829,7 +2893,7 @@
    "sumber": "IDX Channel",
    "url": "https://www.idxchannel.com/market-news/nusa-konstruksi-dgik-bidik-kontrak-baru-rp23-triliun-pada-2027",
    "baru": false,
-   "urut": 45
+   "urut": 48
   },
   {
    "id": "2026-12-03-bbtn-akuisisi-kredit-smbc",
@@ -2841,7 +2905,7 @@
    "sumber": "Kontan (via TradingView)",
    "url": "https://id.tradingview.com/news/kontan:2eaac999e87ea:0/",
    "baru": false,
-   "urut": 46
+   "urut": 49
   },
   {
    "id": "2026-12-03-unvr-dividen-interim",
@@ -2853,7 +2917,7 @@
    "sumber": "Investor Daily",
    "url": "https://investor.id/market/464420/usai-jual-aset-rp20-triliun-unilever-unvr-langsung-bagikan-dividen-jumbo",
    "baru": false,
-   "urut": 47
+   "urut": 50
   },
   {
    "id": "2026-12-02-bles-dividen-interim",
@@ -2865,7 +2929,7 @@
    "sumber": "Investortrust",
    "url": "https://investortrust.id/market/124313/superior-prima-bles-tebar-dividen-interim-rp-89-79-miliar-intip-jadwal-ini",
    "baru": false,
-   "urut": 48
+   "urut": 51
   },
   {
    "id": "2026-12-01-bnga-dividen-interim",
@@ -2877,7 +2941,7 @@
    "sumber": "Liputan6",
    "url": "https://www.liputan6.com/bisnis/read/8346319/cimb-niaga-tebar-dividen-interim-2026-rp-5359-cek-jadwal-pembagiannya",
    "baru": false,
-   "urut": 49
+   "urut": 52
   },
   {
    "id": "2026-12-01-ptpp-kontrak-baru",
@@ -2889,7 +2953,7 @@
    "sumber": "Kontan",
    "url": "https://investasi.kontan.co.id/news/pt-pp-ptpp-targetkan-raihan-kontrak-baru-rp-23-triliun-pada-tahun-2027",
    "baru": false,
-   "urut": 50
+   "urut": 53
   },
   {
    "id": "2026-11-30-avia-lahan-mortar",
@@ -2901,7 +2965,7 @@
    "sumber": "Bisnis",
    "url": "https://market.bisnis.com/read/20261201/192/2025880/ekspansi-pabrik-mortar-avia-akuisisi-lahan-rp2675-miliar-di-gresik",
    "baru": false,
-   "urut": 51
+   "urut": 54
   },
   {
    "id": "2026-11-30-aadi-dividen-interim",
@@ -2913,7 +2977,7 @@
    "sumber": "Ajaib; Gotrade News",
    "url": "https://ajaib.co.id/belajar/saham/aadi-tebar-dividen-interim-usd500-juta-cum-date-3-desember-2026",
    "baru": false,
-   "urut": 52
+   "urut": 55
   },
   {
    "id": "2026-11-30-dvla-dividen-interim",
@@ -2925,7 +2989,7 @@
    "sumber": "Koran Manado",
    "url": "https://www.koranmanado.co.id/darya-varia-dividen-interim-2026",
    "baru": false,
-   "urut": 53
+   "urut": 56
   },
   {
    "id": "2026-11-30-toba-patungan-pln-nr",
@@ -2937,7 +3001,7 @@
    "sumber": "Katadata",
    "url": "https://katadata.co.id/finansial/bursa/6b0cbf0845805/toba-dan-pln-nr-bentuk-usaha-patungan-energi-terbarukan-modal-awal-rp-110-m",
    "baru": false,
-   "urut": 54
+   "urut": 57
   },
   {
    "id": "2026-11-30-btpn-go-private",
@@ -2949,7 +3013,7 @@
    "sumber": "Rancak Media; Media Kompeten",
    "url": "https://www.rancakmedia.com/finance/107137/smbc-indonesia-btpn-umumkan-harga-tender-offer-go-private-rp4-500-per-saham/",
    "baru": false,
-   "urut": 55
+   "urut": 58
   },
   {
    "id": "2026-11-30-adro-dividen-interim",
@@ -2961,7 +3025,7 @@
    "sumber": "Investor Daily",
    "url": "https://investor.id/market/463972/muncul-dividen-interim-kisaran-rp-223-per-saham",
    "baru": false,
-   "urut": 56
+   "urut": 59
   },
   {
    "id": "2026-11-30-mtel-buyback",
@@ -2973,7 +3037,7 @@
    "sumber": "Kontan; Investor Daily",
    "url": "https://investasi.kontan.co.id/news/harga-saham-anjlok-61-emiten-telekomunikasi-ini-siapkan-rp-500-miliar-untuk-buyback",
    "baru": false,
-   "urut": 57
+   "urut": 60
   },
   {
    "id": "2026-11-30-nest-patungan-yan-palace",
@@ -2985,7 +3049,7 @@
    "sumber": "Kontan; Periskop",
    "url": "https://periskop.id/pasar-modal/20261201/esta-indonesia-nest-usaha-patungan-walet-rp1-84-miliar",
    "baru": false,
-   "urut": 58
+   "urut": 61
   },
   {
    "id": "2026-11-27-unvr-jual-bisnis-makanan",
@@ -2997,7 +3061,7 @@
    "sumber": "Investor Daily",
    "url": "https://investor.id/market/464420/usai-jual-aset-rp20-triliun-unilever-unvr-langsung-bagikan-dividen-jumbo#jual-aset",
    "baru": false,
-   "urut": 59
+   "urut": 62
   },
   {
    "id": "2026-11-27-kota-right-issue-akuisisi",
@@ -3009,7 +3073,7 @@
    "sumber": "Kontan",
    "url": "https://investasi.kontan.co.id/news/kota-kantongi-restu-rights-issue-100-miliar-saham-incar-land-bank-572-ha",
    "baru": false,
-   "urut": 60
+   "urut": 63
   },
   {
    "id": "2026-11-26-adhi-kontrak-irigasi",
@@ -3021,7 +3085,7 @@
    "sumber": "Antara",
    "url": "https://www.antaranews.com/berita/5879131/adhi-raih-kontrak-baru-rp129-triliun-garap-26-proyek-irigasi",
    "baru": false,
-   "urut": 61
+   "urut": 64
   },
   {
    "id": "2026-11-23-tbig-edotco",
@@ -3033,7 +3097,7 @@
    "sumber": "Kontan",
    "url": "https://investasi.kontan.co.id/news/tower-bersama-tbig-akuisisi-100-saham-edotco-infrastruktur-indonesia",
    "baru": false,
-   "urut": 62
+   "urut": 65
   },
   {
    "id": "2026-11-23-prda-stock-split",
@@ -3045,7 +3109,7 @@
    "sumber": "Kontan",
    "url": "https://investasi.kontan.co.id/news/melesat-45-harga-saham-emiten-kesehatan-ini-akan-dipecah-jadi-5-mulai-18-des-2026",
    "baru": false,
-   "urut": 63
+   "urut": 66
   },
   {
    "id": "2026-11-20-pgas-pipeline-proyek",
@@ -3057,7 +3121,7 @@
    "sumber": "Investortrust; Antara; Garuda TV",
    "url": "https://investortrust.id/business/123190/pgn-kucurkan-capex-us-353-juta-bangun-infrastruktur-lng-hingga-pipa-minyak-cikampekplumpang",
    "baru": false,
-   "urut": 64
+   "urut": 67
   },
   {
    "id": "2026-11-20-prda-buyback-selesai",
@@ -3069,7 +3133,7 @@
    "sumber": "Liputan6",
    "url": "https://www.liputan6.com/bisnis/read/8338699/emiten-prda-selesaikan-buyback-saham-rp-11241-miliar",
    "baru": false,
-   "urut": 65
+   "urut": 68
   },
   {
    "id": "2026-11-19-bbca-dividen-interim-3",
@@ -3081,7 +3145,7 @@
    "sumber": "Bisnis.com",
    "url": "https://finansial.bisnis.com/read/20261120/90/2023006/jadwal-dividen-interim-bca-bbca-rp35-per-saham-cum-date-27-november-2026",
    "baru": false,
-   "urut": 66
+   "urut": 69
   },
   {
    "id": "2026-11-19-inco-hpal-pomalaa",
@@ -3093,7 +3157,7 @@
    "sumber": "CNBC Indonesia",
    "url": "https://www.cnbcindonesia.com/news/20261119123041-4-786594/vale-bakal-operasikan-pabrik-nikel-hpal-baru-di-desember-2026",
    "baru": false,
-   "urut": 67
+   "urut": 70
   },
   {
    "id": "2026-11-13-ruis-kontrak-9m",
@@ -3105,7 +3169,7 @@
    "sumber": "Kontan",
    "url": "https://industri.kontan.co.id/news/radiant-utama-ruis-kantongi-kontrak-baru-rp-19-triliun-hingga-september-2026",
    "baru": false,
-   "urut": 68
+   "urut": 71
   },
   {
    "id": "2026-11-10-mglv-right-issue",
@@ -3117,7 +3181,7 @@
    "sumber": "Katadata",
    "url": "https://katadata.co.id/finansial/bursa/6aa739a0d6c5e/deret-emiten-gelar-rights-issue-triliunan-mglv-buva-hingga-cbre-mana-menarik",
    "baru": false,
-   "urut": 69
+   "urut": 72
   },
   {
    "id": "2026-11-06-cbre-right-issue",
@@ -3129,7 +3193,7 @@
    "sumber": "Katadata; CNBC Indonesia",
    "url": "https://www.cnbcindonesia.com/market/20260902075558-17-764212/cbre-rights-issue-rp127-triliun-rp858-miliar-untuk-konversi-utang",
    "baru": false,
-   "urut": 70
+   "urut": 73
   },
   {
    "id": "2026-11-06-akra-beli-saham-bp",
@@ -3141,7 +3205,7 @@
    "sumber": "Media Kompeten",
    "url": "https://www.mediakompeten.co.id/berita-saham-korporasi-terpopuler-november",
    "baru": false,
-   "urut": 71
+   "urut": 74
   },
   {
    "id": "2026-11-06-raja-akuisisi-kapalindo",
@@ -3153,7 +3217,7 @@
    "sumber": "Media Kompeten",
    "url": "https://www.mediakompeten.co.id/berita-saham-korporasi-terpopuler-november",
    "baru": false,
-   "urut": 72
+   "urut": 75
   },
   {
    "id": "2026-10-01-aali-buyback",
@@ -3165,7 +3229,7 @@
    "sumber": "Gotrade News",
    "url": "https://www.heygotrade.com/id/news/aksi-korporasi-emiten-dooh-rights-issue-akuisisi-inet-dividen-interim-bmri-buyback-aali-dada-arb/",
    "baru": false,
-   "urut": 73
+   "urut": 76
   },
   {
    "id": "2026-10-01-dooh-right-issue-inet",
@@ -3177,7 +3241,7 @@
    "sumber": "Gotrade News",
    "url": "https://www.heygotrade.com/id/news/aksi-korporasi-emiten-dooh-rights-issue-akuisisi-inet-dividen-interim-bmri-buyback-aali-dada-arb/",
    "baru": false,
-   "urut": 74
+   "urut": 77
   }
  ],
  "pasar": [
@@ -3192,14 +3256,14 @@
    "satuan": "%",
    "vs_ma20": -1.55,
    "tren": "di bawah MA20",
-   "kini": 5191.83,
-   "wtd": 0.01,
+   "kini": 5186.45,
+   "wtd": -0.1,
    "urut": 1,
-   "harga_terakhir": 5191.83,
-   "tgl_terakhir": "2026-12-21",
-   "h1": 5191.5,
-   "tgl_h1": "2026-12-18",
-   "dod": 0.01,
+   "harga_terakhir": 5186.45,
+   "tgl_terakhir": "2026-12-22",
+   "h1": 5191.83,
+   "tgl_h1": "2026-12-21",
+   "dod": -0.1,
    "sementara": 0
   },
   {
@@ -3213,14 +3277,14 @@
    "satuan": "%",
    "vs_ma20": -0.75,
    "tren": "di bawah MA20",
-   "kini": 546.13,
-   "wtd": -0.14,
+   "kini": 544.74,
+   "wtd": -0.4,
    "urut": 2,
-   "harga_terakhir": 546.13,
-   "tgl_terakhir": "2026-12-21",
-   "h1": 546.92,
-   "tgl_h1": "2026-12-18",
-   "dod": -0.14,
+   "harga_terakhir": 544.74,
+   "tgl_terakhir": "2026-12-22",
+   "h1": 546.14,
+   "tgl_h1": "2026-12-21",
+   "dod": -0.26,
    "sementara": 0
   },
   {
@@ -3234,14 +3298,14 @@
    "satuan": "%",
    "vs_ma20": -0.97,
    "tren": "di bawah MA20",
-   "kini": 308.62,
-   "wtd": -0.0,
+   "kini": 308.34,
+   "wtd": -0.09,
    "urut": 3,
-   "harga_terakhir": 308.62,
-   "tgl_terakhir": "2026-12-21",
-   "h1": 308.63,
-   "tgl_h1": "2026-12-18",
-   "dod": -0.0,
+   "harga_terakhir": 308.34,
+   "tgl_terakhir": "2026-12-22",
+   "h1": 308.62,
+   "tgl_h1": "2026-12-21",
+   "dod": -0.09,
    "sementara": 0
   },
   {
@@ -3251,17 +3315,17 @@
    "terakhir": 7.78,
    "tanggal": "2026-12-20",
    "w1": 11.0,
-   "m1": 58.8,
+   "m1": 58.7,
    "satuan": "bps",
    "vs_ma20": null,
    "tren": "",
    "kini": 7.89,
-   "wtd": 11.5,
-   "harga_terakhir": 7.894,
-   "tgl_terakhir": "2026-12-21",
-   "h1": 7.779,
+   "wtd": 11.3,
+   "harga_terakhir": 7.892,
+   "tgl_terakhir": "2026-12-22",
+   "h1": 7.894,
    "tgl_h1": null,
-   "dod": 11.5,
+   "dod": -0.2,
    "sementara": 0,
    "urut": 4
   },
@@ -3272,17 +3336,17 @@
    "terakhir": 8.13,
    "tanggal": "2026-12-20",
    "w1": 15.9,
-   "m1": 51.9,
+   "m1": 41.7,
    "satuan": "bps",
    "vs_ma20": null,
    "tren": "",
    "kini": 8.13,
-   "wtd": -0.8,
-   "harga_terakhir": 8.127,
-   "tgl_terakhir": "2026-12-21",
-   "h1": 8.135,
+   "wtd": -0.6,
+   "harga_terakhir": 8.129,
+   "tgl_terakhir": "2026-12-22",
+   "h1": 8.127,
    "tgl_h1": null,
-   "dod": -0.8,
+   "dod": 0.2,
    "sementara": 0,
    "urut": 5
   },
@@ -3297,14 +3361,14 @@
    "satuan": "%",
    "vs_ma20": 2.3,
    "tren": "di atas MA20",
-   "kini": 61439.0,
-   "wtd": 1.58,
+   "kini": 61014.0,
+   "wtd": 0.88,
    "urut": 6,
-   "harga_terakhir": 61439.0,
-   "tgl_terakhir": "2026-12-21",
-   "h1": 60482.0,
-   "tgl_h1": "2026-12-18",
-   "dod": 1.58,
+   "harga_terakhir": 61014.0,
+   "tgl_terakhir": "2026-12-22",
+   "h1": 61439.0,
+   "tgl_h1": "2026-12-21",
+   "dod": -0.69,
    "sementara": 0
   },
   {
@@ -3318,14 +3382,14 @@
    "satuan": "%",
    "vs_ma20": -1.53,
    "tren": "di bawah MA20",
-   "kini": 22214.8,
-   "wtd": 0.95,
+   "kini": 22230.68,
+   "wtd": 1.02,
    "urut": 7,
-   "harga_terakhir": 22214.8,
-   "tgl_terakhir": "2026-12-21",
-   "h1": 22006.64,
-   "tgl_h1": "2026-12-18",
-   "dod": 0.95,
+   "harga_terakhir": 22230.68,
+   "tgl_terakhir": "2026-12-22",
+   "h1": 22214.8,
+   "tgl_h1": "2026-12-21",
+   "dod": 0.07,
    "sementara": 0
   },
   {
@@ -3339,14 +3403,14 @@
    "satuan": "%",
    "vs_ma20": 0.27,
    "tren": "di atas MA20",
-   "kini": 3624.26,
-   "wtd": 0.12,
+   "kini": 3603.06,
+   "wtd": -0.46,
    "urut": 8,
-   "harga_terakhir": 3624.26,
-   "tgl_terakhir": "2026-12-21",
-   "h1": 3619.74,
-   "tgl_h1": "2026-12-18",
-   "dod": 0.12,
+   "harga_terakhir": 3603.06,
+   "tgl_terakhir": "2026-12-22",
+   "h1": 3624.26,
+   "tgl_h1": "2026-12-21",
+   "dod": -0.59,
    "sementara": 0
   },
   {
@@ -3360,14 +3424,14 @@
    "satuan": "%",
    "vs_ma20": 0.63,
    "tren": "di atas MA20",
-   "kini": 5290.34,
-   "wtd": 2.72,
+   "kini": 5173.41,
+   "wtd": 0.45,
    "urut": 9,
-   "harga_terakhir": 5290.34,
-   "tgl_terakhir": "2026-12-21",
-   "h1": 5150.48,
-   "tgl_h1": "2026-12-18",
-   "dod": 2.72,
+   "harga_terakhir": 5173.41,
+   "tgl_terakhir": "2026-12-22",
+   "h1": 5290.34,
+   "tgl_h1": "2026-12-21",
+   "dod": -2.21,
    "sementara": 0
   },
   {
@@ -3381,14 +3445,14 @@
    "satuan": "%",
    "vs_ma20": -1.37,
    "tren": "di bawah MA20",
-   "kini": 39520.69,
-   "wtd": 2.82,
+   "kini": 38667.49,
+   "wtd": 0.6,
    "urut": 10,
-   "harga_terakhir": 39520.69,
-   "tgl_terakhir": "2026-12-21",
-   "h1": 38437.38,
-   "tgl_h1": "2026-12-18",
-   "dod": 2.82,
+   "harga_terakhir": 38667.49,
+   "tgl_terakhir": "2026-12-22",
+   "h1": 39520.69,
+   "tgl_h1": "2026-12-21",
+   "dod": -2.16,
    "sementara": 0
   },
   {
@@ -3402,14 +3466,14 @@
    "satuan": "%",
    "vs_ma20": -3.96,
    "tren": "di bawah MA20",
-   "kini": 4774.39,
-   "wtd": 1.47,
+   "kini": 4784.02,
+   "wtd": 1.67,
    "urut": 11,
-   "harga_terakhir": 4774.39,
-   "tgl_terakhir": "2026-12-21",
-   "h1": 4705.43,
-   "tgl_h1": "2026-12-18",
-   "dod": 1.47,
+   "harga_terakhir": 4784.02,
+   "tgl_terakhir": "2026-12-22",
+   "h1": 4774.39,
+   "tgl_h1": "2026-12-21",
+   "dod": 0.2,
    "sementara": 0
   },
   {
@@ -3423,14 +3487,14 @@
    "satuan": "%",
    "vs_ma20": -2.6,
    "tren": "di bawah MA20",
-   "kini": 1509.67,
-   "wtd": -0.45,
+   "kini": 1526.32,
+   "wtd": 0.65,
    "urut": 12,
-   "harga_terakhir": 1509.67,
-   "tgl_terakhir": "2026-12-21",
-   "h1": 1516.48,
-   "tgl_h1": "2026-12-18",
-   "dod": -0.45,
+   "harga_terakhir": 1526.32,
+   "tgl_terakhir": "2026-12-22",
+   "h1": 1509.67,
+   "tgl_h1": "2026-12-21",
+   "dod": 1.1,
    "sementara": 0
   },
   {
@@ -3444,14 +3508,14 @@
    "satuan": "%",
    "vs_ma20": -0.72,
    "tren": "di bawah MA20",
-   "kini": 1451.74,
-   "wtd": 0.73,
+   "kini": 1454.66,
+   "wtd": 0.93,
    "urut": 13,
-   "harga_terakhir": 1451.74,
-   "tgl_terakhir": "2026-12-21",
-   "h1": 1442.07,
-   "tgl_h1": "2026-12-18",
-   "dod": 0.67,
+   "harga_terakhir": 1454.66,
+   "tgl_terakhir": "2026-12-22",
+   "h1": 1451.04,
+   "tgl_h1": "2026-12-21",
+   "dod": 0.25,
    "sementara": 0
   },
   {
@@ -3465,14 +3529,14 @@
    "satuan": "%",
    "vs_ma20": 0.99,
    "tren": "di atas MA20",
-   "kini": 5527.63,
-   "wtd": -1.24,
+   "kini": 5595.25,
+   "wtd": -0.03,
    "urut": 14,
-   "harga_terakhir": 5527.63,
-   "tgl_terakhir": "2026-12-21",
-   "h1": 5597.12,
-   "tgl_h1": "2026-12-18",
-   "dod": -1.24,
+   "harga_terakhir": 5595.25,
+   "tgl_terakhir": "2026-12-22",
+   "h1": 5527.63,
+   "tgl_h1": "2026-12-21",
+   "dod": 1.22,
    "sementara": 0
   },
   {
@@ -3486,14 +3550,14 @@
    "satuan": "%",
    "vs_ma20": -0.25,
    "tren": "di bawah MA20",
-   "kini": 25562.55,
-   "wtd": -0.65,
+   "kini": 25465.2,
+   "wtd": -1.02,
    "urut": 15,
-   "harga_terakhir": 25562.55,
-   "tgl_terakhir": "2026-12-21",
-   "h1": 25728.55,
-   "tgl_h1": "2026-12-18",
-   "dod": -0.65,
+   "harga_terakhir": 25465.2,
+   "tgl_terakhir": "2026-12-22",
+   "h1": 25562.55,
+   "tgl_h1": "2026-12-21",
+   "dod": -0.38,
    "sementara": 0
   },
   {
@@ -3507,14 +3571,14 @@
    "satuan": "%",
    "vs_ma20": -1.33,
    "tren": "di bawah MA20",
-   "kini": null,
-   "wtd": null,
+   "kini": 8875.3,
+   "wtd": 0.99,
    "urut": 16,
-   "harga_terakhir": 8788.3,
-   "tgl_terakhir": "2026-12-18",
-   "h1": 8724.4,
-   "tgl_h1": "2026-12-17",
-   "dod": 0.73,
+   "harga_terakhir": 8875.3,
+   "tgl_terakhir": "2026-12-21",
+   "h1": 8788.3,
+   "tgl_h1": "2026-12-18",
+   "dod": 0.99,
    "sementara": 0
   },
   {
@@ -3528,14 +3592,14 @@
    "satuan": "%",
    "vs_ma20": 1.49,
    "tren": "di atas MA20",
-   "kini": 7349.16,
-   "wtd": 0.66,
+   "kini": 7318.07,
+   "wtd": 0.23,
    "urut": 17,
-   "harga_terakhir": 7349.16,
-   "tgl_terakhir": "2026-12-21",
-   "h1": 7301.33,
-   "tgl_h1": "2026-12-18",
-   "dod": 0.66,
+   "harga_terakhir": 7318.07,
+   "tgl_terakhir": "2026-12-22",
+   "h1": 7349.16,
+   "tgl_h1": "2026-12-21",
+   "dod": -0.42,
    "sementara": 0
   },
   {
@@ -3549,14 +3613,14 @@
    "satuan": "%",
    "vs_ma20": 3.9,
    "tren": "di atas MA20",
-   "kini": 25017.28,
-   "wtd": 0.52,
+   "kini": 24745.98,
+   "wtd": -0.57,
    "urut": 18,
-   "harga_terakhir": 25017.28,
-   "tgl_terakhir": "2026-12-21",
-   "h1": 24888.18,
-   "tgl_h1": "2026-12-18",
-   "dod": 0.52,
+   "harga_terakhir": 24745.98,
+   "tgl_terakhir": "2026-12-22",
+   "h1": 25017.28,
+   "tgl_h1": "2026-12-21",
+   "dod": -1.08,
    "sementara": 0
   },
   {
@@ -3570,14 +3634,14 @@
    "satuan": "%",
    "vs_ma20": -0.49,
    "tren": "di bawah MA20",
-   "kini": 49800.0,
-   "wtd": 0.45,
+   "kini": 49781.0,
+   "wtd": 0.42,
    "urut": 19,
-   "harga_terakhir": 49800.0,
-   "tgl_terakhir": "2026-12-21",
-   "h1": 49575.0,
-   "tgl_h1": "2026-12-18",
-   "dod": 0.45,
+   "harga_terakhir": 49781.0,
+   "tgl_terakhir": "2026-12-22",
+   "h1": 49800.0,
+   "tgl_h1": "2026-12-21",
+   "dod": -0.04,
    "sementara": 0
   },
   {
@@ -3591,14 +3655,14 @@
    "satuan": "%",
    "vs_ma20": 0.41,
    "tren": "di atas MA20",
-   "kini": 6160.26,
-   "wtd": 0.65,
+   "kini": 6173.03,
+   "wtd": 0.86,
    "urut": 20,
-   "harga_terakhir": 6160.26,
-   "tgl_terakhir": "2026-12-21",
-   "h1": 6120.59,
-   "tgl_h1": "2026-12-18",
-   "dod": 0.65,
+   "harga_terakhir": 6173.03,
+   "tgl_terakhir": "2026-12-22",
+   "h1": 6160.26,
+   "tgl_h1": "2026-12-21",
+   "dod": 0.21,
    "sementara": 0
   },
   {
@@ -3612,14 +3676,14 @@
    "satuan": "%",
    "vs_ma20": 0.14,
    "tren": "di atas MA20",
-   "kini": 25786.97,
-   "wtd": 1.26,
+   "kini": 25939.93,
+   "wtd": 1.87,
    "urut": 21,
-   "harga_terakhir": 25786.97,
-   "tgl_terakhir": "2026-12-21",
-   "h1": 25464.88,
-   "tgl_h1": "2026-12-18",
-   "dod": 1.26,
+   "harga_terakhir": 25939.93,
+   "tgl_terakhir": "2026-12-22",
+   "h1": 25786.97,
+   "tgl_h1": "2026-12-21",
+   "dod": 0.59,
    "sementara": 0
   },
   {
@@ -3633,14 +3697,14 @@
    "satuan": "%",
    "vs_ma20": -0.47,
    "tren": "di bawah MA20",
-   "kini": 10753.45,
-   "wtd": 0.64,
+   "kini": 10802.32,
+   "wtd": 1.1,
    "urut": 22,
-   "harga_terakhir": 10753.45,
-   "tgl_terakhir": "2026-12-21",
-   "h1": 10684.8,
-   "tgl_h1": "2026-12-18",
-   "dod": 0.64,
+   "harga_terakhir": 10802.32,
+   "tgl_terakhir": "2026-12-22",
+   "h1": 10753.5,
+   "tgl_h1": "2026-12-21",
+   "dod": 0.45,
    "sementara": 0
   },
   {
@@ -3654,14 +3718,14 @@
    "satuan": "%",
    "vs_ma20": -24.14,
    "tren": "di bawah MA20",
-   "kini": 17.0,
-   "wtd": -2.24,
+   "kini": 17.35,
+   "wtd": -0.23,
    "urut": 23,
-   "harga_terakhir": 17.0,
-   "tgl_terakhir": "2026-12-21",
-   "h1": 17.39,
-   "tgl_h1": "2026-12-18",
-   "dod": -2.24,
+   "harga_terakhir": 17.35,
+   "tgl_terakhir": "2026-12-22",
+   "h1": 17.0,
+   "tgl_h1": "2026-12-21",
+   "dod": 2.06,
    "sementara": 0
   },
   {
@@ -3676,13 +3740,13 @@
    "vs_ma20": 0.62,
    "tren": "di atas MA20",
    "kini": 5.01,
-   "wtd": 3.1,
+   "wtd": 3.2,
    "urut": 24,
    "harga_terakhir": 5.01,
-   "tgl_terakhir": "2026-12-21",
-   "h1": 4.98,
-   "tgl_h1": "2026-12-18",
-   "dod": 3.1,
+   "tgl_terakhir": "2026-12-22",
+   "h1": 5.01,
+   "tgl_h1": "2026-12-21",
+   "dod": 0.1,
    "sementara": 0
   },
   {
@@ -3696,14 +3760,14 @@
    "satuan": "%",
    "vs_ma20": -0.69,
    "tren": "di bawah MA20",
-   "kini": 88.73,
-   "wtd": 0.57,
+   "kini": 91.52,
+   "wtd": 3.73,
    "urut": 25,
-   "harga_terakhir": 88.73,
-   "tgl_terakhir": "2026-12-21",
-   "h1": 90.02,
-   "tgl_h1": "2026-12-18",
-   "dod": -1.43,
+   "harga_terakhir": 91.52,
+   "tgl_terakhir": "2026-12-22",
+   "h1": 90.61,
+   "tgl_h1": "2026-12-21",
+   "dod": 1.0,
    "sementara": 0
   },
   {
@@ -3717,14 +3781,14 @@
    "satuan": "%",
    "vs_ma20": -0.31,
    "tren": "di bawah MA20",
-   "kini": 3634.6,
-   "wtd": -1.1,
+   "kini": 3615.8,
+   "wtd": -1.61,
    "urut": 26,
-   "harga_terakhir": 3634.6,
-   "tgl_terakhir": "2026-12-21",
-   "h1": 3677.9,
-   "tgl_h1": "2026-12-18",
-   "dod": -1.18,
+   "harga_terakhir": 3615.8,
+   "tgl_terakhir": "2026-12-22",
+   "h1": 3635.9,
+   "tgl_h1": "2026-12-21",
+   "dod": -0.55,
    "sementara": 0
   },
   {
@@ -3738,14 +3802,14 @@
    "satuan": "%",
    "vs_ma20": -3.12,
    "tren": "di bawah MA20",
-   "kini": 44962.0,
-   "wtd": -2.71,
+   "kini": 48640.0,
+   "wtd": 5.25,
    "urut": 27,
-   "harga_terakhir": 44962.0,
-   "tgl_terakhir": "2026-12-21",
-   "h1": 46406.0,
-   "tgl_h1": "2026-12-20",
-   "dod": -3.11,
+   "harga_terakhir": 48640.0,
+   "tgl_terakhir": "2026-12-22",
+   "h1": 44984.0,
+   "tgl_h1": "2026-12-21",
+   "dod": 8.13,
    "sementara": 0
   },
   {
@@ -3759,14 +3823,14 @@
    "satuan": "%",
    "vs_ma20": 1.26,
    "tren": "di atas MA20",
-   "kini": 106.14,
-   "wtd": -0.29,
+   "kini": 106.13,
+   "wtd": -0.3,
    "urut": 28,
-   "harga_terakhir": 106.14,
-   "tgl_terakhir": "2026-12-21",
-   "h1": 106.29,
-   "tgl_h1": "2026-12-18",
-   "dod": -0.14,
+   "harga_terakhir": 106.13,
+   "tgl_terakhir": "2026-12-22",
+   "h1": 106.16,
+   "tgl_h1": "2026-12-21",
+   "dod": -0.03,
    "sementara": 0
   },
   {
@@ -3784,10 +3848,10 @@
    "wtd": -0.2,
    "urut": 29,
    "harga_terakhir": 10.09,
-   "tgl_terakhir": "2026-12-21",
-   "h1": 10.11,
-   "tgl_h1": "2026-12-18",
-   "dod": -0.2,
+   "tgl_terakhir": "2026-12-22",
+   "h1": 10.09,
+   "tgl_h1": "2026-12-21",
+   "dod": 0.0,
    "sementara": 0
   },
   {
@@ -3801,14 +3865,14 @@
    "satuan": "%",
    "vs_ma20": null,
    "tren": "",
-   "kini": 2013.0,
-   "wtd": -0.05,
+   "kini": 2011.0,
+   "wtd": -0.15,
    "urut": 30,
-   "harga_terakhir": 2013.0,
-   "tgl_terakhir": "2026-12-21",
-   "h1": 1989.0,
-   "tgl_h1": "2026-12-18",
-   "dod": 1.21,
+   "harga_terakhir": 2011.0,
+   "tgl_terakhir": "2026-12-22",
+   "h1": 2006.0,
+   "tgl_h1": "2026-12-21",
+   "dod": 0.25,
    "sementara": 0
   },
   {
@@ -3822,14 +3886,14 @@
    "satuan": "%",
    "vs_ma20": 0.22,
    "tren": "di atas MA20",
-   "kini": 18426.0,
-   "wtd": 0.03,
+   "kini": 18440.0,
+   "wtd": 0.11,
    "urut": 31,
-   "harga_terakhir": 18426.0,
-   "tgl_terakhir": "2026-12-22",
-   "h1": 18380.0,
-   "tgl_h1": "2026-12-21",
-   "dod": 0.25,
+   "harga_terakhir": 18440.0,
+   "tgl_terakhir": "2026-12-23",
+   "h1": 18430.0,
+   "tgl_h1": "2026-12-22",
+   "dod": 0.05,
    "sementara": 1
   },
   {
@@ -3843,14 +3907,14 @@
    "satuan": "%",
    "vs_ma20": 0.01,
    "tren": "di atas MA20",
-   "kini": 2010.79,
-   "wtd": 0.01,
+   "kini": 2008.06,
+   "wtd": -0.13,
    "urut": 32,
-   "harga_terakhir": 2010.79,
-   "tgl_terakhir": "2026-12-21",
-   "h1": 2010.67,
-   "tgl_h1": "2026-12-18",
-   "dod": 0.01,
+   "harga_terakhir": 2008.06,
+   "tgl_terakhir": "2026-12-22",
+   "h1": 2010.79,
+   "tgl_h1": "2026-12-21",
+   "dod": -0.14,
    "sementara": 0
   }
  ],
@@ -3902,30 +3966,6 @@
    "status": "sesuai",
    "catatan": "Penyesuaian pasif tuntas; IHSG datar, asing jual Rp238 miliar.",
    "jenis": "arus pasif"
-  },
-  {
-   "konsensus_lama": null,
-   "tren_lama": null,
-   "berubah_tgl": null,
-   "id": "us-conf",
-   "tanggal": "2026-12-22",
-   "hari": "Selasa",
-   "jam_wib": "22:00",
-   "wilayah": "AS",
-   "agenda": "Keyakinan konsumen Conference Board",
-   "periode": "Des",
-   "sebelumnya": "",
-   "konsensus": "",
-   "tren": "",
-   "tren_catatan": "Kalender pekanan menyebut 22 Des (satu sumber 21 Des).",
-   "penting": "sedang",
-   "pantau": "Data lemah meredam peluang Fed naik Januari; data kuat sebaliknya.",
-   "aktual": "",
-   "hasil": "",
-   "efek": "",
-   "status": "menunggu",
-   "catatan": "",
-   "jenis": ""
   },
   {
    "konsensus_lama": null,
@@ -4045,6 +4085,30 @@
    "efek": "",
    "status": "menunggu",
    "catatan": "",
+   "jenis": ""
+  },
+  {
+   "konsensus_lama": null,
+   "tren_lama": null,
+   "berubah_tgl": null,
+   "id": "us-conf",
+   "tanggal": "2026-12-29",
+   "hari": "Selasa",
+   "jam_wib": "22:00",
+   "wilayah": "AS",
+   "agenda": "Keyakinan konsumen Conference Board",
+   "periode": "Des",
+   "sebelumnya": "",
+   "konsensus": "",
+   "tren": "",
+   "tren_catatan": "Kalender pekanan menyebut 22 Des (satu sumber 21 Des).",
+   "penting": "sedang",
+   "pantau": "Data lemah meredam peluang Fed naik Januari; data kuat sebaliknya.",
+   "aktual": "",
+   "hasil": "",
+   "efek": "",
+   "status": "menunggu",
+   "catatan": "Jadwal rilis Selasa terakhir bulan (sumber pencarian).",
    "jenis": ""
   },
   {
@@ -4352,8 +4416,8 @@
    "katalis": "Bank besar memimpin pantulan Jumat; dividen interim BBRI Rp140 dan BMRI Rp129 per saham cum 30 Des.",
    "peringkat": 1,
    "pilihan": 1,
-   "wtd": 0.19,
-   "rs_wtd": 0.18,
+   "wtd": 0.04,
+   "rs_wtd": 0.14,
    "status": "konsisten"
   },
   {
@@ -4371,8 +4435,8 @@
    "katalis": "",
    "peringkat": 2,
    "pilihan": 1,
-   "wtd": 2.81,
-   "rs_wtd": 2.8,
+   "wtd": 2.07,
+   "rs_wtd": 2.17,
    "status": "perbaikan"
   },
   {
@@ -4390,8 +4454,8 @@
    "katalis": "Nikel turun 9,5% sebulan ke ±US$14.900, di bawah semua MA.",
    "peringkat": 3,
    "pilihan": 1,
-   "wtd": -0.99,
-   "rs_wtd": -1.0,
+   "wtd": -0.67,
+   "rs_wtd": -0.57,
    "status": "konsisten"
   },
   {
@@ -4409,8 +4473,8 @@
    "katalis": "",
    "peringkat": 4,
    "pilihan": 0,
-   "wtd": -0.75,
-   "rs_wtd": -0.76,
+   "wtd": -0.19,
+   "rs_wtd": -0.09,
    "status": ""
   },
   {
@@ -4428,8 +4492,8 @@
    "katalis": "Batubara Newcastle di atas semua MA dan Brent naik ±6% sepekan karena serangan tanker di Timur Tengah.",
    "peringkat": 5,
    "pilihan": 0,
-   "wtd": 0.17,
-   "rs_wtd": 0.16,
+   "wtd": 0.85,
+   "rs_wtd": 0.95,
    "status": ""
   },
   {
@@ -4447,8 +4511,8 @@
    "katalis": "",
    "peringkat": 6,
    "pilihan": 0,
-   "wtd": 0.19,
-   "rs_wtd": 0.18,
+   "wtd": -0.72,
+   "rs_wtd": -0.62,
    "status": ""
   },
   {
@@ -4466,8 +4530,8 @@
    "katalis": "MTEL dan TBIG keluar dari indeks FTSE efektif 21 Des.",
    "peringkat": 7,
    "pilihan": 0,
-   "wtd": 1.67,
-   "rs_wtd": 1.66,
+   "wtd": 1.78,
+   "rs_wtd": 1.88,
    "status": ""
   },
   {
@@ -4485,8 +4549,8 @@
    "katalis": "BI Rate 6,25% dan yield SBN 8,13% menekan sektor yang sensitif bunga.",
    "peringkat": 8,
    "pilihan": 0,
-   "wtd": 0.49,
-   "rs_wtd": 0.48,
+   "wtd": 0.22,
+   "rs_wtd": 0.32,
    "status": ""
   },
   {
@@ -4504,8 +4568,8 @@
    "katalis": "",
    "peringkat": 9,
    "pilihan": 0,
-   "wtd": -0.04,
-   "rs_wtd": -0.05,
+   "wtd": 0.53,
+   "rs_wtd": 0.63,
    "status": ""
   },
   {
@@ -4523,8 +4587,8 @@
    "katalis": "",
    "peringkat": 10,
    "pilihan": 0,
-   "wtd": -2.29,
-   "rs_wtd": -2.3,
+   "wtd": -3.32,
+   "rs_wtd": -3.22,
    "status": ""
   },
   {
@@ -4542,8 +4606,8 @@
    "katalis": "Tarif kontainer Drewry naik 6% ke US$4.609; Baltic Dry turun tujuh hari ke 3.172.",
    "peringkat": 11,
    "pilihan": 0,
-   "wtd": -0.5,
-   "rs_wtd": -0.51,
+   "wtd": 0.4,
+   "rs_wtd": 0.5,
    "status": ""
   }
  ],
@@ -4573,8 +4637,8 @@
    "risiko_pct": null,
    "catatan": "Dalam tren turun, harga membuat lower high (3.310 pada 7 Des di bawah 3.960 pada 27 Okt) sementara RSI membuat higher high (38 ke 46): tren turun berpeluang berlanjut. Membaik bila ditutup di atas 3.310.",
    "divergensi": -1,
-   "terakhir": 2870.0,
-   "ubah_pct": -0.69,
+   "terakhir": 2800.0,
+   "ubah_pct": -3.11,
    "status": "sesuai",
    "sejak": ""
   },
@@ -4603,9 +4667,9 @@
    "risiko_pct": null,
    "catatan": "Dalam tren turun, harga membuat lower high (2.300 pada 15 Des di bawah 2.600 pada 11 Nov) sementara RSI membuat higher high (30 ke 35): tren turun berpeluang berlanjut. Membaik bila ditutup di atas 2.300.",
    "divergensi": -1,
-   "terakhir": 2190.0,
-   "ubah_pct": 3.79,
-   "status": "pantau",
+   "terakhir": 2350.0,
+   "ubah_pct": 11.37,
+   "status": "berbalik naik",
    "sejak": ""
   },
   {
@@ -4662,8 +4726,8 @@
    "potensi_pct": null,
    "risiko_pct": null,
    "catatan": "Baru saja ditutup di bawah MA50 dan harga di bawah MA20 (24.521). Membaik bila kembali ditutup di atas MA20.",
-   "terakhir": 25550.0,
-   "ubah_pct": 5.25,
+   "terakhir": 25025.0,
+   "ubah_pct": 3.09,
    "status": "berbalik naik",
    "sejak": ""
   },
@@ -4692,26 +4756,55 @@
    "risiko_pct": null,
    "catatan": "Dalam tren turun, harga membuat lower high (3.650 pada 14 Des di bawah 3.920 pada 22 Okt) sementara RSI membuat higher high (39 ke 47): tren turun berpeluang berlanjut. Membaik bila ditutup di atas 3.650.",
    "divergensi": -1,
-   "terakhir": 3540.0,
-   "ubah_pct": -0.84,
-   "status": "sesuai",
+   "terakhir": 3610.0,
+   "ubah_pct": 1.12,
+   "status": "berbalik naik",
    "sejak": ""
+  },
+  {
+   "kode": "AMMN",
+   "nama": "Amman Mineral Internasional",
+   "sektor": "Logam & mineral",
+   "setup": "jebol",
+   "setup_label": "Jebol MA / death cross",
+   "harga": 3580.0,
+   "ma20": 3603.0,
+   "ma50": 3633.0,
+   "ma200": 4261.0,
+   "vs_ma20": -0.6,
+   "vs_ma50": -1.5,
+   "vs_ma200": -16.0,
+   "bendera": "",
+   "tgl_acuan": "2026-12-22",
+   "jenis": "waspada",
+   "area_bawah": null,
+   "area_atas": null,
+   "target": null,
+   "batal": null,
+   "rr": null,
+   "potensi_pct": null,
+   "risiko_pct": null,
+   "catatan": "Baru saja ditutup di bawah MA50 dan harga di bawah MA20 (3.603). Membaik bila kembali ditutup di atas MA20.",
+   "sejak": "2026-12-22",
+   "terakhir": 3580.0,
+   "ubah_pct": null,
+   "status": "baru"
   },
   {
    "kode": "EMAS",
    "nama": "Merdeka Gold Resources",
    "sektor": "Logam & mineral",
-   "setup": "jebol",
-   "setup_label": "Jebol MA / death cross",
-   "harga": 4580.0,
-   "ma20": 4689.0,
-   "ma50": 5378.0,
-   "ma200": 7073.0,
-   "vs_ma20": -2.3,
-   "vs_ma50": -14.8,
-   "vs_ma200": -35.2,
+   "setup": "hbdiv",
+   "setup_label": "Hidden bearish divergence (RSI)",
+   "harga": 4540.0,
+   "ma20": 4686.0,
+   "ma50": 5307.0,
+   "ma200": 7054.0,
+   "vs_ma20": -3.1,
+   "vs_ma50": -14.4,
+   "vs_ma200": -35.6,
    "bendera": "",
-   "tgl_acuan": "2026-12-21",
+   "tgl_acuan": "2026-12-22",
    "jenis": "waspada",
    "area_bawah": null,
    "area_atas": null,
@@ -4720,45 +4813,26 @@
    "rr": null,
    "potensi_pct": null,
    "risiko_pct": null,
-   "catatan": "Baru saja ditutup di bawah MA20 dengan volume naik dan harga di bawah MA20 (4.689). Membaik bila kembali ditutup di atas MA20.",
+   "catatan": "Dalam tren turun, harga membuat lower high (5.025 pada 18 Des di bawah 5.250 pada 4 Des) sementara RSI membuat higher high (42 ke 47): tren turun berpeluang berlanjut. Membaik bila ditutup di atas 5.025.",
+   "divergensi": -1,
    "sejak": "2026-12-21",
-   "terakhir": 4580.0,
+   "terakhir": 4540.0,
    "ubah_pct": null,
-   "status": "baru"
-  },
-  {
-   "kode": "KLBF",
-   "nama": "Kalbe Farma",
-   "sektor": "Kesehatan",
-   "setup": "jebol",
-   "setup_label": "Jebol MA / death cross",
-   "harga": 755.0,
-   "ma20": 784.0,
-   "ma50": 759.0,
-   "ma200": 808.0,
-   "vs_ma20": -3.7,
-   "vs_ma50": -0.5,
-   "vs_ma200": -6.6,
-   "bendera": "",
-   "tgl_acuan": "2026-12-21",
-   "jenis": "waspada",
-   "area_bawah": null,
-   "area_atas": null,
-   "target": null,
-   "batal": null,
-   "rr": null,
-   "potensi_pct": null,
-   "risiko_pct": null,
-   "catatan": "Baru saja ditutup di bawah MA50 dan harga di bawah MA20 (784). Membaik bila kembali ditutup di atas MA20.",
-   "sejak": "2026-12-21",
-   "terakhir": 755.0,
-   "ubah_pct": null,
-   "status": "baru"
+   "status": "masih berlaku"
   }
  ],
  "berita": [
   {
    "id": "b01",
+   "tanggal": "2026-12-22",
+   "ringkasan": "IHSG turun 0,10% ke 5.186, teknologi terkoreksi 1,06%. Asing jual bersih Rp490,88 miliar jelang libur Natal.",
+   "sumber": "Kontan",
+   "url": "https://investasi.kontan.co.id/news/ihsg-terkoreksi-010-ke-5186-disertai-net-sell-asing-cek-saham-yang-banyak-dijual",
+   "lingkup": "Domestik",
+   "dampak": "negatif"
+  },
+  {
+   "id": "b02",
    "tanggal": "2026-12-21",
    "ringkasan": "FTSE Russell mencoret 14 saham RI dari indeks global mulai 21 Des; penyesuaian dana pasif sudah dilakukan di penutupan Jumat.",
    "sumber": "CNBC Indonesia",
@@ -4767,7 +4841,7 @@
    "dampak": "netral"
   },
   {
-   "id": "b02",
+   "id": "b03",
    "tanggal": "2026-12-19",
    "ringkasan": "Analis menilai peluang window dressing masih ada tetapi selektif, karena transaksi reguler tipis dan pekan depan hanya tiga hari bursa.",
    "sumber": "Kontan",
@@ -4776,7 +4850,7 @@
    "dampak": "netral"
   },
   {
-   "id": "b03",
+   "id": "b04",
    "tanggal": "2026-12-18",
    "ringkasan": "IHSG naik 2,57% ke 5.191,49 Jumat, memutus lima hari turun, dipimpin BBCA dan BBRI. Asing masih jual bersih Rp315 miliar.",
    "sumber": "Kontan",
@@ -4785,7 +4859,7 @@
    "dampak": "positif"
   },
   {
-   "id": "b04",
+   "id": "b05",
    "tanggal": "2026-12-18",
    "ringkasan": "Sepekan IHSG turun tipis 0,06% dan asing mencatat jual bersih Rp1,35 triliun. Arus keluar asing masih jadi beban utama.",
    "sumber": "IDX Channel",
@@ -4794,7 +4868,7 @@
    "dampak": "negatif"
   },
   {
-   "id": "b05",
+   "id": "b06",
    "tanggal": "2026-12-18",
    "ringkasan": "FedWatch memberi peluang sekitar 85% Fed menaikkan bunga lagi pada 27 Jan 2027 ke 4,25–4,50%. Dolar dan imbal hasil yang tinggi menekan emas dan pasar berkembang.",
    "sumber": "CNBC",
@@ -4803,7 +4877,7 @@
    "dampak": "negatif"
   },
   {
-   "id": "b06",
+   "id": "b07",
    "tanggal": "2026-12-18",
    "ringkasan": "BoJ menaikkan bunga ke 1,50% dengan voting 7–2, sesuai perkiraan, dan membuka ruang kenaikan lanjutan. Pasar tidak terguncang.",
    "sumber": "Stock Analysis",
@@ -4812,7 +4886,7 @@
    "dampak": "netral"
   },
   {
-   "id": "b07",
+   "id": "b08",
    "tanggal": "2026-12-18",
    "ringkasan": "Rupiah spot menguat 0,19% ke Rp18.413 per dolar AS Jumat setelah BI menaikkan bunga. Efisiensi anggaran MBG disebut katalis pekan depan.",
    "sumber": "Kontan",
@@ -4821,7 +4895,7 @@
    "dampak": "positif"
   },
   {
-   "id": "b08",
+   "id": "b09",
    "tanggal": "2026-12-18",
    "ringkasan": "BBRI membagikan dividen interim Rp140 per saham dan BMRI Rp129 per saham, keduanya cum 30 Des. Ini bisa menopang minat pada bank besar jelang akhir tahun.",
    "sumber": "Suara Investor",
@@ -4830,7 +4904,7 @@
    "dampak": "positif"
   },
   {
-   "id": "b09",
+   "id": "b10",
    "tanggal": "2026-12-18",
    "ringkasan": "Brent naik lebih dari 6% sepekan ke sekitar US$88–90 setelah serangan Iran pada delapan kapal tanker. Positif bagi emiten energi, tetapi menambah beban subsidi dan rupiah.",
    "sumber": "FXEmpire",
@@ -4839,7 +4913,7 @@
    "dampak": "netral"
   },
   {
-   "id": "b10",
+   "id": "b11",
    "tanggal": "2026-12-17",
    "ringkasan": "ECB menaikkan bunga deposit ke 2,75%, sedangkan BoE di luar dugaan menahan di 4%. Hasil campuran mengurangi kekhawatiran pengetatan global serentak.",
    "sumber": "CNBC",
@@ -4848,7 +4922,7 @@
    "dampak": "netral"
   },
   {
-   "id": "b11",
+   "id": "b12",
    "tanggal": "2026-12-16",
    "ringkasan": "BI menaikkan BI Rate 25 bps ke 6,25% di luar perkiraan mayoritas ekonom. Yield SBN 10 tahun naik ke 8,13%.",
    "sumber": "ANTARA News",
@@ -4887,7 +4961,7 @@
   {
    "tanggal": "2026-12-21",
    "hari": "Senin",
-   "buka": 5191.83,
+   "buka": 5198.04,
    "tinggi": 5205.34,
    "rendah": 5161.71,
    "tutup": 5191.83,
@@ -4903,18 +4977,18 @@
   {
    "tanggal": "2026-12-22",
    "hari": "Selasa",
-   "buka": null,
-   "tinggi": null,
-   "rendah": null,
-   "tutup": null,
-   "harian_pct": null,
-   "wtd_pct": null,
-   "posisi": "",
+   "buka": 5186.45,
+   "tinggi": 5198.16,
+   "rendah": 5148.06,
+   "tutup": 5186.45,
+   "harian_pct": -0.1,
+   "wtd_pct": -0.1,
+   "posisi": "di dalam rentang inti",
    "sementara": 0,
-   "catatan": "",
-   "asing": null,
-   "skor": null,
-   "skor_ubah": null
+   "catatan": "IHSG turun tipis 0,10% ke 5.186,45 dipimpin teknologi, asing jual bersih Rp490,88 miliar dan rupiah melemah ke sekitar Rp18.400–18.446 per dolar.",
+   "asing": -490.9,
+   "skor": -0.1,
+   "skor_ubah": 0.22
   },
   {
    "tanggal": "2026-12-23",
@@ -4971,7 +5045,7 @@
    "kategori": "IHSG",
    "butir": "Rentang pekan ini",
    "proyeksi": "Inti 5.084 – 5.299; lebar 4.976 – 5.407",
-   "aktual": "Tutup 5.191,83 (+0,01% sejak Jumat)",
+   "aktual": "Tutup 5.186,45 (−0,10% sejak Jumat)",
    "status": "sesuai",
    "catatan": "",
    "urut": 1,
@@ -4985,9 +5059,9 @@
    "kategori": "IHSG",
    "butir": "Arah pekan ini",
    "proyeksi": "Cenderung melemah (skor −0,18)",
-   "aktual": "+0,01% sejak penutupan Jumat",
-   "status": "pantau",
-   "catatan": "Toleransi arah ±0,69% (seperempat simpangan baku mingguan).",
+   "aktual": "−0,10% sejak penutupan Jumat",
+   "status": "sesuai",
+   "catatan": "",
    "urut": 2,
    "implikasi": "IHSG cenderung datar",
    "implikasi_kode": "tetap",
@@ -4999,7 +5073,7 @@
    "kategori": "Faktor",
    "butir": "Tren lintas pasar",
    "proyeksi": "mendukung (skor +0,48)",
-   "aktual": "59% bursa di atas MA20 (+12 poin sejak Jumat), RSI rata-rata +2,1",
+   "aktual": "53% bursa di atas MA20 (+6 poin sejak Jumat), RSI rata-rata +2,7",
    "status": "sesuai",
    "catatan": "",
    "urut": 3,
@@ -5013,7 +5087,7 @@
    "kategori": "Faktor",
    "butir": "Indeks global",
    "proyeksi": "mendukung (skor +1,00)",
-   "aktual": "+0,70% pekan ini",
+   "aktual": "+0,65% pekan ini",
    "status": "sesuai",
    "catatan": "",
    "urut": 4,
@@ -5027,21 +5101,21 @@
    "kategori": "Faktor",
    "butir": "Bitcoin",
    "proyeksi": "menekan (skor −0,54)",
-   "aktual": "−2,71% pekan ini",
-   "status": "sesuai",
-   "catatan": "",
+   "aktual": "+5,25% pekan ini",
+   "status": "menyimpang",
+   "catatan": "Berbalik mendukung IHSG.",
    "urut": 5,
-   "implikasi": "Tetap menekan",
-   "implikasi_kode": "turun",
-   "dampak": "",
-   "dampak_alasan": ""
+   "implikasi": "Berubah mendukung",
+   "implikasi_kode": "naik",
+   "dampak": "belum direspons",
+   "dampak_alasan": "IHSG baru −0,10% sejak Jumat."
   },
   {
    "id": "f-dxy",
    "kategori": "Faktor",
    "butir": "USD Index (DXY)",
    "proyeksi": "menekan (skor −1,00)",
-   "aktual": "−0,29% pekan ini",
+   "aktual": "−0,30% pekan ini",
    "status": "pantau",
    "catatan": "",
    "urut": 6,
@@ -5069,7 +5143,7 @@
    "kategori": "Faktor",
    "butir": "FTSE Indonesia",
    "proyeksi": "mendukung (skor +0,27)",
-   "aktual": "−0,05% pekan ini",
+   "aktual": "−0,15% pekan ini",
    "status": "sesuai",
    "catatan": "",
    "urut": 8,
@@ -5121,20 +5195,6 @@
    "dampak_alasan": ""
   },
   {
-   "id": "k-us-conf",
-   "kategori": "Kalender",
-   "butir": "Keyakinan konsumen Conference Board",
-   "proyeksi": "Tanpa konsensus angka",
-   "aktual": "Dijadwalkan 22 Des, 22:00 WIB",
-   "status": "menunggu",
-   "catatan": "",
-   "urut": 12,
-   "implikasi": "Menunggu rilis",
-   "implikasi_kode": "tunggu",
-   "dampak": "",
-   "dampak_alasan": ""
-  },
-  {
    "id": "k-us-gdp",
    "kategori": "Kalender",
    "butir": "PDB AS Q3 (perkiraan ketiga)",
@@ -5142,7 +5202,7 @@
    "aktual": "Dijadwalkan 23 Des, 20:30 WIB",
    "status": "menunggu",
    "catatan": "",
-   "urut": 13,
+   "urut": 12,
    "implikasi": "Menunggu rilis",
    "implikasi_kode": "tunggu",
    "dampak": "",
@@ -5156,7 +5216,7 @@
    "aktual": "Dijadwalkan 23 Des, 20:30 WIB",
    "status": "menunggu",
    "catatan": "",
-   "urut": 14,
+   "urut": 13,
    "implikasi": "Menunggu rilis",
    "implikasi_kode": "tunggu",
    "dampak": "",
@@ -5170,7 +5230,7 @@
    "aktual": "Dijadwalkan 23 Des, 20:30 WIB",
    "status": "menunggu",
    "catatan": "",
-   "urut": 15,
+   "urut": 14,
    "implikasi": "Menunggu rilis",
    "implikasi_kode": "tunggu",
    "dampak": "",
@@ -5184,7 +5244,7 @@
    "aktual": "Dijadwalkan 24 Des, 20:30 WIB",
    "status": "menunggu",
    "catatan": "",
-   "urut": 16,
+   "urut": 15,
    "implikasi": "Menunggu rilis",
    "implikasi_kode": "tunggu",
    "dampak": "",
@@ -5198,7 +5258,7 @@
    "aktual": "Dijadwalkan 25 Des, 06:30 WIB",
    "status": "menunggu",
    "catatan": "",
-   "urut": 17,
+   "urut": 16,
    "implikasi": "Menunggu rilis",
    "implikasi_kode": "tunggu",
    "dampak": "",
@@ -5209,10 +5269,10 @@
    "kategori": "Sektor",
    "butir": "Keuangan",
    "proyeksi": "Lebih kuat dari IHSG",
-   "aktual": "+0,19% vs IHSG +0,01%",
+   "aktual": "+0,04% vs IHSG −0,10%",
    "status": "konsisten",
    "catatan": "Bergerak seiring IHSG (selisih kurang dari 1 poin persentase).",
-   "urut": 18,
+   "urut": 17,
    "implikasi": "Seiring IHSG",
    "implikasi_kode": "tetap",
    "dampak": "",
@@ -5223,10 +5283,10 @@
    "kategori": "Sektor",
    "butir": "Perindustrian",
    "proyeksi": "Lebih kuat dari IHSG",
-   "aktual": "+2,81% vs IHSG +0,01%",
+   "aktual": "+2,07% vs IHSG −0,10%",
    "status": "perbaikan",
    "catatan": "Keunggulan atas IHSG bertambah lebih dari 1 poin persentase.",
-   "urut": 19,
+   "urut": 18,
    "implikasi": "Makin unggul",
    "implikasi_kode": "naik",
    "dampak": "",
@@ -5237,10 +5297,10 @@
    "kategori": "Sektor",
    "butir": "Barang Baku",
    "proyeksi": "Lebih kuat dari IHSG",
-   "aktual": "−0,99% vs IHSG +0,01%",
+   "aktual": "−0,67% vs IHSG −0,10%",
    "status": "konsisten",
    "catatan": "Bergerak seiring IHSG (selisih kurang dari 1 poin persentase).",
-   "urut": 20,
+   "urut": 19,
    "implikasi": "Seiring IHSG",
    "implikasi_kode": "tetap",
    "dampak": "",
@@ -5256,11 +5316,11 @@
    "atas": 5299,
    "bias": "Cenderung melemah",
    "skor": -0.36,
-   "tutup_akhir": 5191.83,
-   "pct": 0.01,
+   "tutup_akhir": 5186.45,
+   "pct": -0.1,
    "dalam_rentang": "berjalan",
    "arah_tepat": "berjalan",
-   "jml_simpang": 0,
+   "jml_simpang": 1,
    "pelajaran": "Pekan masih berjalan.",
    "dalam_lebar": "berjalan",
    "versi_model": "2.0"
@@ -5361,14 +5421,14 @@
    "id": "rsi",
    "indikator": "RSI 14",
    "awal": 45.3,
-   "kini": 45.3,
+   "kini": 45.0,
    "bacaan": "netral"
   },
   {
    "id": "macd",
    "indikator": "Histogram MACD (12, 26, 9)",
    "awal": -17.8,
-   "kini": -11.8,
+   "kini": -7.4,
    "bacaan": "momentum turun"
   },
   {
@@ -5382,35 +5442,35 @@
    "id": "bb_atas",
    "indikator": "Pita atas Bollinger",
    "awal": 5510.41,
-   "kini": 5510.6,
+   "kini": 5510.44,
    "bacaan": "resistance dinamis"
   },
   {
    "id": "bb_bawah",
    "indikator": "Pita bawah Bollinger",
    "awal": 5036.03,
-   "kini": 5033.44,
+   "kini": 5028.08,
    "bacaan": "support dinamis"
   },
   {
    "id": "atr",
    "indikator": "ATR 14 (rata-rata rentang harian, poin)",
    "awal": 91.2,
-   "kini": 87.2,
+   "kini": 84.2,
    "bacaan": "ukuran volatilitas"
   },
   {
    "id": "vol_5_50",
    "indikator": "Volume 5 hari vs rata-rata 50 hari (%)",
    "awal": -41.0,
-   "kini": -39.0,
+   "kini": -40.0,
    "bacaan": "partisipasi pasar"
   },
   {
    "id": "vol_tren4",
    "indikator": "Rata-rata volume 20 hari vs 20 hari sebelumnya (%)",
    "awal": -23.0,
-   "kini": -20.0,
+   "kini": -25.0,
    "bacaan": "volume menyusut; pantauan, bukan bagian skor (uji 10 tahun: tidak memprediksi arah pekan depan)"
   },
   {
@@ -5561,156 +5621,165 @@
  "evaluasi": [
   {
    "id": "e01",
-   "tanggal": "2026-12-21",
+   "tanggal": "2026-12-22",
    "jenis": "Perubahan skor",
-   "butir": "Skor komposit −0,18 menjadi −0,16",
-   "rincian": "Bias awal pekan cenderung melemah, bias berjalan cenderung melemah. Pergeseran terbesar: Kurs rupiah (USD/IDR) −0,8 menjadi +0,1; Tren lintas pasar +1,0 menjadi +1,5; Bitcoin −1,1 menjadi −1,4.",
-   "nada": "tetap",
+   "butir": "Skor komposit −0,18 menjadi −0,05",
+   "rincian": "Bias awal pekan cenderung melemah, bias berjalan mendatar. Arah skor berubah. Pergeseran terbesar: Bitcoin −1,1 menjadi +0,7; Tren lintas pasar +1,0 menjadi +1,4.",
+   "nada": "naik",
    "urut": 1
   },
   {
    "id": "e02",
-   "tanggal": "2026-12-21",
-   "jenis": "Level",
-   "butir": "Belum ada support atau resistance yang tersentuh",
-   "rincian": "IHSG bergerak di antara support 5.156 dan resistance 5.246.",
+   "tanggal": "2026-12-22",
+   "jenis": "Penilaian",
+   "butir": "Belum jelas: pasar belum merespons perubahan itu",
+   "rincian": "Dari 1 butir yang berubah: 1 belum direspons pasar. IHSG −0,10% sejak Jumat, support terdekat 5.156.",
    "nada": "tetap",
    "urut": 2
   },
   {
    "id": "e03",
-   "tanggal": "2026-12-21",
-   "jenis": "Sinyal pembalikan",
-   "butir": "Belum ada sinyal pembalikan arah",
-   "rincian": "RSI 45,3, histogram MACD −11,8, harga di bawah MA20 (5.272).",
+   "tanggal": "2026-12-22",
+   "jenis": "Level",
+   "butir": "Support 5.156 diuji",
+   "rincian": "Pivot mingguan P. Terendah pekan ini 5.148,06, tetapi penutupan 5.186,45 bertahan di atasnya.",
    "nada": "tetap",
    "urut": 3
   },
   {
    "id": "e04",
-   "tanggal": "2026-12-21",
-   "jenis": "Dalam rentang inti",
-   "butir": "IHSG: Rentang pekan ini",
-   "rincian": "Awal pekan Inti 5.084 – 5.299; lebar 4.976 – 5.407. Sekarang Tutup 5.191,83 (+0,01% sejak Jumat).",
+   "tanggal": "2026-12-22",
+   "jenis": "Sinyal pembalikan",
+   "butir": "Belum ada sinyal pembalikan arah",
+   "rincian": "RSI 45,0, histogram MACD −7,4, harga di bawah MA20 (5.269).",
    "nada": "tetap",
    "urut": 4
   },
   {
    "id": "e05",
-   "tanggal": "2026-12-21",
-   "jenis": "IHSG cenderung datar",
-   "butir": "IHSG: Arah pekan ini",
-   "rincian": "Awal pekan Cenderung melemah (skor −0,18). Sekarang +0,01% sejak penutupan Jumat. Toleransi arah ±0,69% (seperempat simpangan baku mingguan).",
+   "tanggal": "2026-12-22",
+   "jenis": "Dalam rentang inti",
+   "butir": "IHSG: Rentang pekan ini",
+   "rincian": "Awal pekan Inti 5.084 – 5.299; lebar 4.976 – 5.407. Sekarang Tutup 5.186,45 (−0,10% sejak Jumat).",
    "nada": "tetap",
    "urut": 5
   },
   {
    "id": "e06",
-   "tanggal": "2026-12-21",
-   "jenis": "Tetap mendukung",
-   "butir": "Faktor: Tren lintas pasar",
-   "rincian": "Awal pekan mendukung (skor +0,48). Sekarang 59% bursa di atas MA20 (+12 poin sejak Jumat), RSI rata-rata +2,1.",
-   "nada": "naik",
+   "tanggal": "2026-12-22",
+   "jenis": "IHSG cenderung datar",
+   "butir": "IHSG: Arah pekan ini",
+   "rincian": "Awal pekan Cenderung melemah (skor −0,18). Sekarang −0,10% sejak penutupan Jumat.",
+   "nada": "tetap",
    "urut": 6
   },
   {
    "id": "e07",
-   "tanggal": "2026-12-21",
+   "tanggal": "2026-12-22",
    "jenis": "Tetap mendukung",
-   "butir": "Faktor: Indeks global",
-   "rincian": "Awal pekan mendukung (skor +1,00). Sekarang +0,70% pekan ini.",
+   "butir": "Faktor: Tren lintas pasar",
+   "rincian": "Awal pekan mendukung (skor +0,48). Sekarang 53% bursa di atas MA20 (+6 poin sejak Jumat), RSI rata-rata +2,7.",
    "nada": "naik",
    "urut": 7
   },
   {
    "id": "e08",
-   "tanggal": "2026-12-21",
-   "jenis": "Tetap menekan",
-   "butir": "Faktor: Bitcoin",
-   "rincian": "Awal pekan menekan (skor −0,54). Sekarang −2,71% pekan ini.",
-   "nada": "turun",
+   "tanggal": "2026-12-22",
+   "jenis": "Tetap mendukung",
+   "butir": "Faktor: Indeks global",
+   "rincian": "Awal pekan mendukung (skor +1,00). Sekarang +0,65% pekan ini.",
+   "nada": "naik",
    "urut": 8
   },
   {
    "id": "e09",
-   "tanggal": "2026-12-21",
+   "tanggal": "2026-12-22",
    "jenis": "Berubah mendukung",
-   "butir": "Faktor: USD Index (DXY)",
-   "rincian": "Awal pekan menekan (skor −1,00). Sekarang −0,29% pekan ini.",
+   "butir": "Faktor: Bitcoin",
+   "rincian": "Awal pekan menekan (skor −0,54). Sekarang +5,25% pekan ini. Berbalik mendukung IHSG. Belum direspons pasar: IHSG baru −0,10% sejak Jumat.",
    "nada": "naik",
    "urut": 9
   },
   {
    "id": "e10",
-   "tanggal": "2026-12-21",
-   "jenis": "Tekanan mereda",
-   "butir": "Faktor: EIDO",
-   "rincian": "Awal pekan menekan (skor −0,97). Sekarang −0,20% pekan ini.",
+   "tanggal": "2026-12-22",
+   "jenis": "Berubah mendukung",
+   "butir": "Faktor: USD Index (DXY)",
+   "rincian": "Awal pekan menekan (skor −1,00). Sekarang −0,30% pekan ini.",
    "nada": "naik",
    "urut": 10
   },
   {
    "id": "e11",
-   "tanggal": "2026-12-21",
-   "jenis": "Dukungan memudar",
-   "butir": "Faktor: FTSE Indonesia",
-   "rincian": "Awal pekan mendukung (skor +0,27). Sekarang −0,05% pekan ini.",
-   "nada": "turun",
+   "tanggal": "2026-12-22",
+   "jenis": "Tekanan mereda",
+   "butir": "Faktor: EIDO",
+   "rincian": "Awal pekan menekan (skor −0,97). Sekarang −0,20% pekan ini.",
+   "nada": "naik",
    "urut": 11
   },
   {
    "id": "e12",
-   "tanggal": "2026-12-21",
-   "jenis": "Hasil netral",
-   "butir": "Kalender: FTSE Russell: 14 saham HSC keluar",
-   "rincian": "Awal pekan Konsensus BRIS, MTEL, TBIG, MAPI, TKIM, dan 9 saham lain. Sekarang Berlaku 21 Des (sesuai konsensus). Penyesuaian pasif tuntas; IHSG datar, asing jual Rp238 miliar.",
-   "nada": "tetap",
+   "tanggal": "2026-12-22",
+   "jenis": "Dukungan memudar",
+   "butir": "Faktor: FTSE Indonesia",
+   "rincian": "Awal pekan mendukung (skor +0,27). Sekarang −0,15% pekan ini.",
+   "nada": "turun",
    "urut": 12
   },
   {
    "id": "e13",
-   "tanggal": "2026-12-21",
+   "tanggal": "2026-12-22",
    "jenis": "Hasil netral",
-   "butir": "Kalender: Suku bunga LPR China",
-   "rincian": "Awal pekan Konsensus Tetap. Sekarang 1Y 3,0%; 5Y 3,5% (sesuai konsensus). Tetap untuk bulan ke-19 berturut-turut.",
+   "butir": "Kalender: FTSE Russell: 14 saham HSC keluar",
+   "rincian": "Awal pekan Konsensus BRIS, MTEL, TBIG, MAPI, TKIM, dan 9 saham lain. Sekarang Berlaku 21 Des (sesuai konsensus). Penyesuaian pasif tuntas; IHSG datar, asing jual Rp238 miliar.",
    "nada": "tetap",
    "urut": 13
   },
   {
    "id": "e14",
-   "tanggal": "2026-12-21",
-   "jenis": "Kaitan",
-   "butir": "Kenapa pasar bergerak",
-   "rincian": "IHSG nyaris datar karena reli Jumat tertahan oleh arus asing dan rupiah. Asing jual bersih Rp238 miliar dan rupiah lemah ke sekitar Rp18.400. Penyesuaian FTSE tuntas dan LPR China tetap, jadi tidak ada pemicu baru. Skor berjalan -0,32 (awal pekan -0,36), penggerak sejalan.",
+   "tanggal": "2026-12-22",
+   "jenis": "Hasil netral",
+   "butir": "Kalender: Suku bunga LPR China",
+   "rincian": "Awal pekan Konsensus Tetap. Sekarang 1Y 3,0%; 5Y 3,5% (sesuai konsensus). Tetap untuk bulan ke-19 berturut-turut.",
    "nada": "tetap",
    "urut": 14
   },
   {
    "id": "e15",
-   "tanggal": "2026-12-21",
-   "jenis": "Berita",
-   "butir": "Penggerak berikutnya",
-   "rincian": "Rabu 23 Des PDB AS Q3 dan PCE inti: di atas konsensus menekan rupiah dan IHSG, di bawah konsensus mendukung. Arus asing dan rupiah tetap penentu.",
+   "tanggal": "2026-12-22",
+   "jenis": "Kaitan",
+   "butir": "Kenapa pasar bergerak",
+   "rincian": "IHSG turun tipis 0,10% karena tekanan teknologi dan arus asing keluar. Asing jual bersih Rp490,88 miliar, sebagian besar di pasar tunai dan negosiasi, dan rupiah lemah ke sekitar Rp18.400. Skor berjalan -0,10 (awal pekan -0,36): penggerak membaik, terutama Bitcoin yang berbalik mendukung, tetapi belum tercermin di harga.",
    "nada": "tetap",
    "urut": 15
   },
   {
    "id": "e16",
-   "tanggal": "2026-12-21",
-   "jenis": "Waspada baru",
-   "butir": "EMAS – Jebol MA / death cross",
-   "rincian": "Baru saja ditutup di bawah MA20 dengan volume naik dan harga di bawah MA20 (4.689). Membaik bila kembali ditutup di atas MA20.",
-   "nada": "turun",
+   "tanggal": "2026-12-22",
+   "jenis": "Berita",
+   "butir": "Penggerak berikutnya",
+   "rincian": "Rabu 23 Des PDB AS Q3 (konsensus 4,3%) dan PCE inti: di atas konsensus menekan rupiah dan IHSG, di bawah konsensus mendukung. Libur Natal membuat volume tipis.",
+   "nada": "tetap",
    "urut": 16
   },
   {
    "id": "e17",
-   "tanggal": "2026-12-21",
+   "tanggal": "2026-12-22",
    "jenis": "Waspada baru",
-   "butir": "KLBF – Jebol MA / death cross",
-   "rincian": "Baru saja ditutup di bawah MA50 dan harga di bawah MA20 (784). Membaik bila kembali ditutup di atas MA20.",
+   "butir": "AMMN – Jebol MA / death cross",
+   "rincian": "Baru saja ditutup di bawah MA50 dan harga di bawah MA20 (3.603). Membaik bila kembali ditutup di atas MA20.",
    "nada": "turun",
    "urut": 17
+  },
+  {
+   "id": "e18",
+   "tanggal": "2026-12-22",
+   "jenis": "Waspada baru",
+   "butir": "EMAS – Hidden bearish divergence (RSI)",
+   "rincian": "Dalam tren turun, harga membuat lower high (5.025 pada 18 Des di bawah 5.250 pada 4 Des) sementara RSI membuat higher high (42 ke 47): tren turun berpeluang berlanjut. Membaik bila ditutup di atas 5.025.",
+   "nada": "turun",
+   "urut": 18
   }
  ],
  "arsip_faktor": [
@@ -5722,7 +5791,7 @@
    "bobot": 14.9,
    "skor": 0.96,
    "arah": "mendukung",
-   "pekan_itu": 12.0,
+   "pekan_itu": 6.0,
    "status": "sesuai"
   },
   {
@@ -5733,7 +5802,7 @@
    "bobot": 13.3,
    "skor": 2.0,
    "arah": "mendukung",
-   "pekan_itu": 0.7,
+   "pekan_itu": 0.65,
    "status": "sesuai"
   },
   {
@@ -5744,8 +5813,8 @@
    "bobot": 11.0,
    "skor": -1.08,
    "arah": "menekan",
-   "pekan_itu": -2.71,
-   "status": "sesuai"
+   "pekan_itu": 5.25,
+   "status": "menyimpang"
   },
   {
    "id": "2026-12-21-dxy",
@@ -5755,7 +5824,7 @@
    "bobot": 16.6,
    "skor": -2.0,
    "arah": "menekan",
-   "pekan_itu": -0.29,
+   "pekan_itu": -0.3,
    "status": "pantau"
   },
   {
@@ -5777,7 +5846,7 @@
    "bobot": 8.8,
    "skor": 0.53,
    "arah": "mendukung",
-   "pekan_itu": -0.05,
+   "pekan_itu": -0.15,
    "status": "sesuai"
   },
   {
@@ -5799,7 +5868,7 @@
    "bobot": 0.0,
    "skor": -0.82,
    "arah": "menekan",
-   "pekan_itu": 0.03,
+   "pekan_itu": 0.11,
    "status": "sesuai"
   },
   {
@@ -6816,21 +6885,6 @@
    "efek": "negatif",
    "catatan": "Industri melambat dari 4,8%; permintaan domestik lemah.",
    "status": "sesuai"
-  },
-  {
-   "id": "us-ppi",
-   "tanggal": "2026-12-15",
-   "jam_wib": "20:30",
-   "wilayah": "AS",
-   "agenda": "Inflasi produsen AS (PPI)",
-   "periode": "Nov",
-   "sebelumnya": "0,3% bln; inti 0,3% bln",
-   "konsensus": "−0,2% bln; inti 0,2% bln",
-   "aktual": "−0,1% bln; inti +0,4% bln",
-   "hasil": "di bawah",
-   "efek": "negatif",
-   "catatan": "Utama turun 0,1% sesuai perkiraan, tetapi inti naik 0,4% dua kali lipat konsensus; tekanan harga jasa masih ada.",
-   "status": "menyimpang"
   }
  ],
  "arsip_butir": [
@@ -6841,7 +6895,7 @@
    "kategori": "IHSG",
    "butir": "Rentang pekan ini",
    "proyeksi": "Inti 5.084 – 5.299; lebar 4.976 – 5.407",
-   "aktual": "Tutup 5.191,83 (+0,01% sejak Jumat)",
+   "aktual": "Tutup 5.186,45 (−0,10% sejak Jumat)",
    "status": "sesuai",
    "catatan": ""
   },
@@ -6852,9 +6906,9 @@
    "kategori": "IHSG",
    "butir": "Arah pekan ini",
    "proyeksi": "Cenderung melemah (skor −0,18)",
-   "aktual": "+0,01% sejak penutupan Jumat",
-   "status": "pantau",
-   "catatan": "Toleransi arah ±0,69% (seperempat simpangan baku mingguan)."
+   "aktual": "−0,10% sejak penutupan Jumat",
+   "status": "sesuai",
+   "catatan": ""
   },
   {
    "id": "2026-12-21-f-tren",
@@ -6863,7 +6917,7 @@
    "kategori": "Faktor",
    "butir": "Tren lintas pasar",
    "proyeksi": "mendukung (skor +0,48)",
-   "aktual": "59% bursa di atas MA20 (+12 poin sejak Jumat), RSI rata-rata +2,1",
+   "aktual": "53% bursa di atas MA20 (+6 poin sejak Jumat), RSI rata-rata +2,7",
    "status": "sesuai",
    "catatan": ""
   },
@@ -6874,7 +6928,7 @@
    "kategori": "Faktor",
    "butir": "Indeks global",
    "proyeksi": "mendukung (skor +1,00)",
-   "aktual": "+0,70% pekan ini",
+   "aktual": "+0,65% pekan ini",
    "status": "sesuai",
    "catatan": ""
   },
@@ -6885,9 +6939,9 @@
    "kategori": "Faktor",
    "butir": "Bitcoin",
    "proyeksi": "menekan (skor −0,54)",
-   "aktual": "−2,71% pekan ini",
-   "status": "sesuai",
-   "catatan": ""
+   "aktual": "+5,25% pekan ini",
+   "status": "menyimpang",
+   "catatan": "Berbalik mendukung IHSG."
   },
   {
    "id": "2026-12-21-f-dxy",
@@ -6896,7 +6950,7 @@
    "kategori": "Faktor",
    "butir": "USD Index (DXY)",
    "proyeksi": "menekan (skor −1,00)",
-   "aktual": "−0,29% pekan ini",
+   "aktual": "−0,30% pekan ini",
    "status": "pantau",
    "catatan": ""
   },
@@ -6918,7 +6972,7 @@
    "kategori": "Faktor",
    "butir": "FTSE Indonesia",
    "proyeksi": "mendukung (skor +0,27)",
-   "aktual": "−0,05% pekan ini",
+   "aktual": "−0,15% pekan ini",
    "status": "sesuai",
    "catatan": ""
   },
@@ -6954,17 +7008,6 @@
    "aktual": "1Y 3,0%; 5Y 3,5% (sesuai konsensus)",
    "status": "sesuai",
    "catatan": "Tetap untuk bulan ke-19 berturut-turut."
-  },
-  {
-   "id": "2026-12-21-k-us-conf",
-   "pekan": "2026-12-21",
-   "label": "21–25 Des 2026",
-   "kategori": "Kalender",
-   "butir": "Keyakinan konsumen Conference Board",
-   "proyeksi": "Tanpa konsensus angka",
-   "aktual": "Dijadwalkan 22 Des, 22:00 WIB",
-   "status": "menunggu",
-   "catatan": ""
   },
   {
    "id": "2026-12-21-k-us-gdp",
@@ -7028,7 +7071,7 @@
    "kategori": "Sektor",
    "butir": "Keuangan",
    "proyeksi": "Lebih kuat dari IHSG",
-   "aktual": "+0,19% vs IHSG +0,01%",
+   "aktual": "+0,04% vs IHSG −0,10%",
    "status": "konsisten",
    "catatan": "Bergerak seiring IHSG (selisih kurang dari 1 poin persentase)."
   },
@@ -7039,7 +7082,7 @@
    "kategori": "Sektor",
    "butir": "Perindustrian",
    "proyeksi": "Lebih kuat dari IHSG",
-   "aktual": "+2,81% vs IHSG +0,01%",
+   "aktual": "+2,07% vs IHSG −0,10%",
    "status": "perbaikan",
    "catatan": "Keunggulan atas IHSG bertambah lebih dari 1 poin persentase."
   },
@@ -7050,7 +7093,7 @@
    "kategori": "Sektor",
    "butir": "Barang Baku",
    "proyeksi": "Lebih kuat dari IHSG",
-   "aktual": "−0,99% vs IHSG +0,01%",
+   "aktual": "−0,67% vs IHSG −0,10%",
    "status": "konsisten",
    "catatan": "Bergerak seiring IHSG (selisih kurang dari 1 poin persentase)."
   },
@@ -8619,17 +8662,6 @@
    "status": "sesuai"
   },
   {
-   "id": "2026-12-21-us-conf",
-   "pekan": "2026-12-21",
-   "label": "21–25 Des 2026",
-   "tanggal": "2026-12-22",
-   "agenda": "Keyakinan konsumen Conference Board",
-   "konsensus": "",
-   "aktual": "",
-   "hasil": "",
-   "status": "menunggu"
-  },
-  {
    "id": "2026-12-21-us-gdp",
    "pekan": "2026-12-21",
    "label": "21–25 Des 2026",
@@ -9314,6 +9346,26 @@
  ],
  "arsip_harian": [
   {
+   "tanggal": "2026-12-22",
+   "pekan": "2026-12-21",
+   "label": "21–25 Des 2026",
+   "hari": "Selasa",
+   "tutup": 5186.45,
+   "harian_pct": -0.1,
+   "wtd_pct": -0.1,
+   "posisi": "di dalam rentang inti",
+   "bawah": 5084,
+   "atas": 5299,
+   "skor_awal": -0.36,
+   "bawah_lebar": 4976,
+   "atas_lebar": 5407,
+   "asing": -490.9,
+   "skor_kini": -0.1,
+   "skor_final": true,
+   "jml_simpang": 1,
+   "catatan": "IHSG turun tipis 0,10% ke 5.186,45 dipimpin teknologi, asing jual bersih Rp490,88 miliar dan rupiah melemah ke sekitar Rp18.400–18.446 per dolar."
+  },
+  {
    "tanggal": "2026-12-21",
    "pekan": "2026-12-21",
    "label": "21–25 Des 2026",
@@ -9835,16 +9887,16 @@
    "kuadran_kode": "wall-street",
    "kuadran": "Risk-on, dana ke AS",
    "kalimat": "Investor global berani ambil risiko, tetapi dananya menumpuk di AS: IHSG cenderung tertinggal. Lima hari lalu masih di \"Risk-off\".",
-   "skor_global": 0.095,
-   "skor_em": -0.335,
-   "skor_indonesia": -0.226,
-   "label_global": "Netral",
+   "skor_global": 0.169,
+   "skor_em": -0.47,
+   "skor_indonesia": -0.32,
+   "label_global": "Positif",
    "label_em": "Negatif",
    "label_indonesia": "Negatif",
-   "peringkat_indonesia": 4,
+   "peringkat_indonesia": 5,
    "jumlah_negara": 7,
-   "asing_5h": -1418.2,
-   "tanggal": "2026-12-21"
+   "asing_5h": -1809.5,
+   "tanggal": "2026-12-22"
   }
  ],
  "aliran_indikator": [
@@ -9852,11 +9904,11 @@
    "id": "vix",
    "lapis": "global",
    "indikator": "VIX (rasa takut Wall Street)",
-   "terakhir": 17.0,
-   "tanggal": "2026-12-21",
-   "ubah_5h": -30.922,
-   "ubah_20h": -36.138,
-   "skor": 0.9,
+   "terakhir": 17.35,
+   "tanggal": "2026-12-22",
+   "ubah_5h": -31.693,
+   "ubah_20h": -34.181,
+   "skor": 0.886,
    "label": "Positif kuat",
    "arti": "turun = investor tenang"
   },
@@ -9864,11 +9916,11 @@
    "id": "dxy",
    "lapis": "global",
    "indikator": "USD Index",
-   "terakhir": 106.158,
-   "tanggal": "2026-12-21",
-   "ubah_5h": 0.225,
-   "ubah_20h": 2.262,
-   "skor": -0.441,
+   "terakhir": 106.127,
+   "tanggal": "2026-12-22",
+   "ubah_5h": 0.385,
+   "ubah_20h": 1.732,
+   "skor": -0.407,
    "label": "Negatif",
    "arti": "dolar melemah = uang keluar dari AS"
   },
@@ -9876,23 +9928,23 @@
    "id": "ust10",
    "lapis": "global",
    "indikator": "Imbal hasil UST 10 tahun",
-   "terakhir": 5.01,
-   "tanggal": "2026-12-21",
-   "ubah_5h": 3.108,
-   "ubah_20h": 1.995,
-   "skor": -0.489,
-   "label": "Negatif",
+   "terakhir": 5.011,
+   "tanggal": "2026-12-22",
+   "ubah_5h": 3.554,
+   "ubah_20h": 1.891,
+   "skor": -0.533,
+   "label": "Negatif kuat",
    "arti": "turun = biaya dana global lebih murah"
   },
   {
    "id": "hyg_ief",
    "lapis": "global",
    "indikator": "Obligasi junk vs obligasi AS (HYG/IEF)",
-   "terakhir": 0.8395,
-   "tanggal": "2026-12-21",
-   "ubah_5h": 1.524,
-   "ubah_20h": 0.8,
-   "skor": 0.803,
+   "terakhir": 0.8387,
+   "tanggal": "2026-12-22",
+   "ubah_5h": 1.62,
+   "ubah_20h": 0.442,
+   "skor": 0.753,
    "label": "Positif kuat",
    "arti": "naik = investor berani ambil risiko"
   },
@@ -9900,23 +9952,23 @@
    "id": "emas",
    "lapis": "global",
    "indikator": "Emas",
-   "terakhir": 3634.6001,
-   "tanggal": "2026-12-21",
-   "ubah_5h": -1.491,
-   "ubah_20h": 3.391,
-   "skor": -0.021,
-   "label": "Netral",
+   "terakhir": 3615.8,
+   "tanggal": "2026-12-22",
+   "ubah_5h": -3.272,
+   "ubah_20h": -0.975,
+   "skor": 0.242,
+   "label": "Positif",
    "arti": "naik = lari ke aset aman"
   },
   {
    "id": "usdjpy",
    "lapis": "global",
    "indikator": "USD/JPY",
-   "terakhir": 161.659,
-   "tanggal": "2026-12-21",
-   "ubah_5h": 0.154,
-   "ubah_20h": 1.716,
-   "skor": 0.291,
+   "terakhir": 161.603,
+   "tanggal": "2026-12-22",
+   "ubah_5h": -0.098,
+   "ubah_20h": 1.631,
+   "skor": 0.221,
    "label": "Positif",
    "arti": "yen menguat tajam = carry trade dibongkar"
   },
@@ -9924,23 +9976,23 @@
    "id": "btc",
    "lapis": "global",
    "indikator": "Bitcoin",
-   "terakhir": 44961.7695,
-   "tanggal": "2026-12-21",
-   "ubah_5h": 2.212,
-   "ubah_20h": -24.588,
-   "skor": -0.38,
-   "label": "Negatif",
+   "terakhir": 48591.2891,
+   "tanggal": "2026-12-22",
+   "ubah_5h": 8.529,
+   "ubah_20h": -17.457,
+   "skor": 0.021,
+   "label": "Netral",
    "arti": "naik = selera risiko tinggi"
   },
   {
    "id": "eem_spy",
    "lapis": "em",
    "indikator": "Emerging market vs AS (EEM/SPY)",
-   "terakhir": 0.0787,
-   "tanggal": "2026-12-21",
-   "ubah_5h": -2.831,
-   "ubah_20h": 0.784,
-   "skor": -0.263,
+   "terakhir": 0.0778,
+   "tanggal": "2026-12-22",
+   "ubah_5h": -2.23,
+   "ubah_20h": -2.834,
+   "skor": -0.412,
    "label": "Negatif",
    "arti": "naik = dana memilih emerging market"
   },
@@ -9948,134 +10000,134 @@
    "id": "usdcny",
    "lapis": "em",
    "indikator": "USD/CNY",
-   "terakhir": 6.6959,
-   "tanggal": "2026-12-21",
-   "ubah_5h": 0.267,
-   "ubah_20h": 0.283,
-   "skor": -0.408,
-   "label": "Negatif",
+   "terakhir": 6.6965,
+   "tanggal": "2026-12-22",
+   "ubah_5h": 0.276,
+   "ubah_20h": 0.483,
+   "skor": -0.527,
+   "label": "Negatif kuat",
    "arti": "yuan stabil/menguat = Asia aman"
   },
   {
    "id": "eido_eem",
    "lapis": "indonesia",
    "indikator": "Indonesia vs emerging market (EIDO/EEM)",
-   "terakhir": 0.1754,
-   "tanggal": "2026-12-21",
-   "ubah_5h": -2.553,
-   "ubah_20h": -6.615,
-   "skor": -0.336,
-   "label": "Negatif",
+   "terakhir": 0.178,
+   "tanggal": "2026-12-22",
+   "ubah_5h": -0.795,
+   "ubah_20h": -3.08,
+   "skor": -0.134,
+   "label": "Netral",
    "arti": "naik = Indonesia kebagian"
   },
   {
    "id": "usdidr",
    "lapis": "indonesia",
    "indikator": "USD/IDR",
-   "terakhir": 18426.0,
-   "tanggal": "2026-12-21",
-   "ubah_5h": 0.141,
-   "ubah_20h": 0.766,
-   "skor": -0.166,
+   "terakhir": 18440.0,
+   "tanggal": "2026-12-22",
+   "ubah_5h": 0.18,
+   "ubah_20h": 1.419,
+   "skor": -0.287,
    "label": "Negatif",
    "arti": "rupiah menguat = dana asing masuk"
   }
  ],
  "aliran_negara": [
   {
-   "id": "ewy",
-   "negara": "Korea",
-   "etf": "EWY",
-   "rel_5h": -10.362,
-   "rel_20h": -3.28,
-   "ubah_20h": 3.367,
-   "peringkat": 1
-  },
-  {
    "id": "ephe",
    "negara": "Filipina",
    "etf": "EPHE",
-   "rel_5h": -2.884,
-   "rel_20h": -3.286,
-   "ubah_20h": 3.361,
+   "rel_5h": -3.352,
+   "rel_20h": 2.827,
+   "ubah_20h": 0.8,
+   "peringkat": 1
+  },
+  {
+   "id": "inda",
+   "negara": "India",
+   "etf": "INDA",
+   "rel_5h": -5.058,
+   "rel_20h": 2.304,
+   "ubah_20h": 0.288,
    "peringkat": 2
   },
   {
    "id": "thd",
    "negara": "Thailand",
    "etf": "THD",
-   "rel_5h": -2.089,
-   "rel_20h": -6.183,
-   "ubah_20h": 0.264,
+   "rel_5h": -1.192,
+   "rel_20h": 0.404,
+   "ubah_20h": -1.576,
    "peringkat": 3
-  },
-  {
-   "id": "eido",
-   "negara": "Indonesia",
-   "etf": "EIDO",
-   "rel_5h": -2.553,
-   "rel_20h": -6.615,
-   "ubah_20h": -0.198,
-   "peringkat": 4
-  },
-  {
-   "id": "inda",
-   "negara": "India",
-   "etf": "INDA",
-   "rel_5h": -3.092,
-   "rel_20h": -6.89,
-   "ubah_20h": -0.491,
-   "peringkat": 5
   },
   {
    "id": "ewm",
    "negara": "Malaysia",
    "etf": "EWM",
-   "rel_5h": -3.802,
-   "rel_20h": -10.888,
-   "ubah_20h": -4.764,
-   "peringkat": 6
+   "rel_5h": -1.498,
+   "rel_20h": -2.419,
+   "ubah_20h": -4.343,
+   "peringkat": 4
+  },
+  {
+   "id": "eido",
+   "negara": "Indonesia",
+   "etf": "EIDO",
+   "rel_5h": -0.795,
+   "rel_20h": -3.08,
+   "ubah_20h": -4.991,
+   "peringkat": 5
   },
   {
    "id": "vnm",
    "negara": "Vietnam",
    "etf": "VNM",
-   "rel_5h": -5.696,
-   "rel_20h": -11.68,
-   "ubah_20h": -5.61,
+   "rel_5h": -6.628,
+   "rel_20h": -6.047,
+   "ubah_20h": -7.899,
+   "peringkat": 6
+  },
+  {
+   "id": "ewy",
+   "negara": "Korea",
+   "etf": "EWY",
+   "rel_5h": 0.933,
+   "rel_20h": -6.34,
+   "ubah_20h": -8.186,
    "peringkat": 7
   }
  ],
  "aliran_jejak": [
   {
    "id": "j4",
-   "tanggal": "2026-12-15",
-   "global": -0.186,
-   "em": -0.219
-  },
-  {
-   "id": "j3",
    "tanggal": "2026-12-16",
    "global": -0.215,
    "em": -0.386
   },
   {
-   "id": "j2",
+   "id": "j3",
    "tanggal": "2026-12-17",
    "global": 0.067,
    "em": -0.486
   },
   {
-   "id": "j1",
+   "id": "j2",
    "tanggal": "2026-12-18",
    "global": 0.061,
    "em": -0.574
   },
   {
-   "id": "j0",
+   "id": "j1",
    "tanggal": "2026-12-21",
    "global": 0.095,
-   "em": -0.335
+   "em": -0.438
+  },
+  {
+   "id": "j0",
+   "tanggal": "2026-12-22",
+   "global": 0.169,
+   "em": -0.47
   }
  ],
  "minervini_hampir": [
@@ -10084,80 +10136,80 @@
    "kode": "PKPK",
    "nama": "Paragon Karya Perkasa",
    "sektor": "Jasa industri",
-   "harga": 6075.0,
+   "harga": 6025.0,
    "rs": 98,
    "syarat": "7/8",
    "jml": 7,
    "kurang": "harga di atas MA50",
-   "ma50": 6696,
-   "tanggal": "2026-12-21",
+   "ma50": 6670,
+   "tanggal": "2026-12-22",
    "akumulasi": "Netral",
-   "akum_skor": 0.18,
-   "akum_teks": "5 pembeli besar PG/CP/HP 43 vs 5 penjual besar BK/CC/AK 30 (Rp miliar, 2026-11-23 s.d. 2026-12-21)"
+   "akum_skor": 0.19,
+   "akum_teks": "5 pembeli besar PG/CP/HP 44 vs 5 penjual besar BK/CC/AK 30 (Rp miliar, 2026-11-24 s.d. 2026-12-22)"
   },
   {
    "id": "BDMN",
    "kode": "BDMN",
    "nama": "Bank Danamon Indonesia",
    "sektor": "Keuangan",
-   "harga": 4680.0,
+   "harga": 4590.0,
    "rs": 96,
    "syarat": "7/8",
    "jml": 7,
    "kurang": "harga di atas MA50",
-   "ma50": 4759,
-   "tanggal": "2026-12-21",
+   "ma50": 4752,
+   "tanggal": "2026-12-22",
    "akumulasi": "Netral",
-   "akum_skor": 0.06,
-   "akum_teks": "5 pembeli besar PD/XL/NI 32 vs 5 penjual besar AI/YU/YJ 28 (Rp miliar, 2026-11-23 s.d. 2026-12-21)"
+   "akum_skor": 0.02,
+   "akum_teks": "5 pembeli besar PD/XL/NI 32 vs 5 penjual besar AI/YU/KZ 31 (Rp miliar, 2026-11-24 s.d. 2026-12-22)"
   },
   {
    "id": "ASGR",
    "kode": "ASGR",
    "nama": "Astra Graphia",
    "sektor": "Teknologi",
-   "harga": 2230.0,
+   "harga": 2220.0,
    "rs": 95,
    "syarat": "7/8",
    "jml": 7,
    "kurang": "harga di atas MA50",
-   "ma50": 2398,
-   "tanggal": "2026-12-21",
+   "ma50": 2393,
+   "tanggal": "2026-12-22",
    "akumulasi": "Netral",
-   "akum_skor": -0.05,
-   "akum_teks": "5 pembeli besar XL/KK/XC 32 vs 5 penjual besar CC/ZP/AK 35 (Rp miliar, 2026-11-23 s.d. 2026-12-21)"
+   "akum_skor": -0.03,
+   "akum_teks": "5 pembeli besar XL/KK/XC 31 vs 5 penjual besar CC/ZP/AK 33 (Rp miliar, 2026-11-24 s.d. 2026-12-22)"
+  },
+  {
+   "id": "AALI",
+   "kode": "AALI",
+   "nama": "Astra Agro Lestari",
+   "sektor": "Industri proses",
+   "harga": 9350.0,
+   "rs": 94,
+   "syarat": "7/8",
+   "jml": 7,
+   "kurang": "harga di atas MA50",
+   "ma50": 9380,
+   "tanggal": "2026-12-22",
+   "akumulasi": "Netral",
+   "akum_skor": 0.15,
+   "akum_teks": "5 pembeli besar SQ/ZP/DX 79 vs 5 penjual besar XA/CP/CC 59 (Rp miliar, 2026-11-24 s.d. 2026-12-22)"
   },
   {
    "id": "ULTJ",
    "kode": "ULTJ",
    "nama": "Ultrajaya Milk Industry & Trading Co.",
    "sektor": "Konsumen primer",
-   "harga": 1975.0,
+   "harga": 1970.0,
    "rs": 93,
    "syarat": "7/8",
    "jml": 7,
    "kurang": "harga di atas MA50",
-   "ma50": 2039,
-   "tanggal": "2026-12-21",
+   "ma50": 2037,
+   "tanggal": "2026-12-22",
    "akumulasi": "Netral",
-   "akum_skor": 0.04,
-   "akum_teks": "5 pembeli besar KZ/MG/DR 80 vs 5 penjual besar RB/AK/CC 74 (Rp miliar, 2026-11-23 s.d. 2026-12-21)"
-  },
-  {
-   "id": "INDF",
-   "kode": "INDF",
-   "nama": "Indofood Sukses Makmur",
-   "sektor": "Konsumen primer",
-   "harga": 7275.0,
-   "rs": 90,
-   "syarat": "7/8",
-   "jml": 7,
-   "kurang": "≥30% dari titik terendah 1 tahun",
-   "ma50": 7002,
-   "tanggal": "2026-12-21",
-   "akumulasi": "Akumulasi",
-   "akum_skor": 0.21,
-   "akum_teks": "5 pembeli besar RX/OD/AK 270 vs 5 penjual besar KZ/CC/BQ 178 (Rp miliar, 2026-11-23 s.d. 2026-12-21)"
+   "akum_skor": 0.02,
+   "akum_teks": "5 pembeli besar KZ/MG/DR 71 vs 5 penjual besar RB/DD/AK 68 (Rp miliar, 2026-11-24 s.d. 2026-12-22)"
   }
  ],
  "minervini_ringkas": [
@@ -10166,342 +10218,321 @@
    "mode": "Bertahan",
    "teks_pasar": "IHSG di bawah MA50 atau MA50 belum naik: breakout lebih sering gagal, ide dibatasi 3 saham.",
    "disaring": 123,
-   "lolos_tren": 2,
-   "lolos_semua": 2,
-   "tampil": 2,
-   "siap": 1
+   "lolos_tren": 1,
+   "lolos_semua": 1,
+   "tampil": 1,
+   "siap": 0
   }
  ],
  "minervini": [
-  {
-   "id": "AALI",
-   "kode": "AALI",
-   "nama": "Astra Agro Lestari",
-   "sektor": "Industri proses",
-   "status": "Siap breakout",
-   "harga": 9375.0,
-   "pivot": 9600,
-   "stop": 9225,
-   "target": 10725,
-   "risiko_pct": 3.9,
-   "rs": 94,
-   "jarak_pivot_pct": -2.3,
-   "koreksi": "10,1% → 7,2% → 3,9%",
-   "vol_kering": true,
-   "dari_puncak_pct": -7.2,
-   "akumulasi": "Netral",
-   "akum_skor": 0.13,
-   "akum_teks": "5 pembeli besar SQ/ZP/DX 81 vs 5 penjual besar CP/XA/CC 63 (Rp miliar, 2026-11-23 s.d. 2026-12-21)",
-   "tanggal": "2026-12-21"
-  },
   {
    "id": "AYAM",
    "kode": "AYAM",
    "nama": "Janu Putra Sejahtera",
    "sektor": "Industri proses",
    "status": "Lolos tren",
-   "harga": 555.0,
+   "harga": 560.0,
    "pivot": 625,
    "stop": 575,
    "target": 775,
    "risiko_pct": 8.0,
    "rs": 97,
-   "jarak_pivot_pct": -11.2,
+   "jarak_pivot_pct": -10.4,
    "koreksi": "14,4%",
    "vol_kering": true,
-   "dari_puncak_pct": -11.2,
-   "akumulasi": "Akumulasi",
-   "akum_skor": 0.22,
-   "akum_teks": "5 pembeli besar AK/ZP/BK 21 vs 5 penjual besar AG/KI/XA 13 (Rp miliar, 2026-11-23 s.d. 2026-12-21)",
-   "tanggal": "2026-12-21"
+   "dari_puncak_pct": -10.4,
+   "akumulasi": "Netral",
+   "akum_skor": 0.03,
+   "akum_teks": "5 pembeli besar AK/ZP/BK 22 vs 5 penjual besar XA/CC/AZ 21 (Rp miliar, 2026-11-24 s.d. 2026-12-22)",
+   "tanggal": "2026-12-22"
   }
  ],
  "rotasi_sektor": [
   {
+   "id": "IDXHEALTH",
+   "sektor": "Kesehatan",
+   "rs": 3.68,
+   "momentum": 2.28,
+   "kuadran": "Memimpin",
+   "jejak": [
+    {
+     "rs": 1.82,
+     "momentum": -6.53
+    },
+    {
+     "rs": 4.23,
+     "momentum": 3.46
+    },
+    {
+     "rs": 5.18,
+     "momentum": 5.49
+    },
+    {
+     "rs": 3.68,
+     "momentum": 2.28
+    }
+   ],
+   "ubah_20h": -2.11
+  },
+  {
    "id": "IDXINFRA",
    "sektor": "Infrastruktur",
-   "rs": -17.2,
-   "momentum": 1.29,
+   "rs": -17.08,
+   "momentum": 2.16,
    "kuadran": "Membaik",
    "jejak": [
     {
-     "rs": -19.16,
-     "momentum": -7.49
+     "rs": -18.31,
+     "momentum": -7.1
     },
     {
-     "rs": -17.98,
-     "momentum": -3.93
+     "rs": -18.56,
+     "momentum": -3.32
     },
     {
-     "rs": -14.45,
-     "momentum": 6.08
+     "rs": -14.98,
+     "momentum": 5.79
     },
     {
-     "rs": -17.2,
-     "momentum": 1.29
+     "rs": -17.08,
+     "momentum": 2.16
     }
    ],
-   "ubah_20h": -1.26
-  },
-  {
-   "id": "IDXFINANCE",
-   "sektor": "Keuangan",
-   "rs": 11.63,
-   "momentum": -1.9,
-   "kuadran": "Melemah",
-   "jejak": [
-    {
-     "rs": 10.9,
-     "momentum": 1.47
-    },
-    {
-     "rs": 11.72,
-     "momentum": -0.53
-    },
-    {
-     "rs": 11.31,
-     "momentum": -0.95
-    },
-    {
-     "rs": 11.63,
-     "momentum": -1.9
-    }
-   ],
-   "ubah_20h": -1.19
-  },
-  {
-   "id": "IDXNONCYC",
-   "sektor": "Konsumen Primer",
-   "rs": 4.37,
-   "momentum": -2.34,
-   "kuadran": "Melemah",
-   "jejak": [
-    {
-     "rs": 6.46,
-     "momentum": 0.83
-    },
-    {
-     "rs": 5.75,
-     "momentum": -0.66
-    },
-    {
-     "rs": 8.0,
-     "momentum": 1.02
-    },
-    {
-     "rs": 4.37,
-     "momentum": -2.34
-    }
-   ],
-   "ubah_20h": -3.23
-  },
-  {
-   "id": "IDXHEALTH",
-   "sektor": "Kesehatan",
-   "rs": 3.09,
-   "momentum": -0.19,
-   "kuadran": "Melemah",
-   "jejak": [
-    {
-     "rs": 2.72,
-     "momentum": -4.09
-    },
-    {
-     "rs": 3.96,
-     "momentum": 0.2
-    },
-    {
-     "rs": 4.81,
-     "momentum": 6.01
-    },
-    {
-     "rs": 3.09,
-     "momentum": -0.19
-    }
-   ],
-   "ubah_20h": -2.14
-  },
-  {
-   "id": "IDXINDUST",
-   "sektor": "Perindustrian",
-   "rs": -3.63,
-   "momentum": -6.98,
-   "kuadran": "Tertinggal",
-   "jejak": [
-    {
-     "rs": -2.0,
-     "momentum": 1.28
-    },
-    {
-     "rs": -5.68,
-     "momentum": -1.99
-    },
-    {
-     "rs": -6.27,
-     "momentum": -12.08
-    },
-    {
-     "rs": -3.63,
-     "momentum": -6.98
-    }
-   ],
-   "ubah_20h": 1.8
-  },
-  {
-   "id": "IDXTRANS",
-   "sektor": "Transportasi & Logistik",
-   "rs": -4.83,
-   "momentum": -13.78,
-   "kuadran": "Tertinggal",
-   "jejak": [
-    {
-     "rs": 2.88,
-     "momentum": -9.61
-    },
-    {
-     "rs": -0.71,
-     "momentum": -0.16
-    },
-    {
-     "rs": -0.31,
-     "momentum": -2.38
-    },
-    {
-     "rs": -4.83,
-     "momentum": -13.78
-    }
-   ],
-   "ubah_20h": -8.59
-  },
-  {
-   "id": "IDXPROPERT",
-   "sektor": "Properti & Real Estat",
-   "rs": -5.31,
-   "momentum": -5.45,
-   "kuadran": "Tertinggal",
-   "jejak": [
-    {
-     "rs": -2.63,
-     "momentum": -8.28
-    },
-    {
-     "rs": -4.77,
-     "momentum": -4.74
-    },
-    {
-     "rs": -4.24,
-     "momentum": -2.01
-    },
-    {
-     "rs": -5.31,
-     "momentum": -5.45
-    }
-   ],
-   "ubah_20h": -6.91
-  },
-  {
-   "id": "IDXCYCLIC",
-   "sektor": "Konsumen Non-Primer",
-   "rs": -12.09,
-   "momentum": -8.1,
-   "kuadran": "Tertinggal",
-   "jejak": [
-    {
-     "rs": -8.22,
-     "momentum": -2.23
-    },
-    {
-     "rs": -6.89,
-     "momentum": 0.47
-    },
-    {
-     "rs": -5.73,
-     "momentum": -1.17
-    },
-    {
-     "rs": -12.09,
-     "momentum": -8.1
-    }
-   ],
-   "ubah_20h": -3.95
-  },
-  {
-   "id": "IDXENERGY",
-   "sektor": "Energi",
-   "rs": -13.47,
-   "momentum": -5.97,
-   "kuadran": "Tertinggal",
-   "jejak": [
-    {
-     "rs": -8.58,
-     "momentum": -10.63
-    },
-    {
-     "rs": -12.82,
-     "momentum": -8.13
-    },
-    {
-     "rs": -11.83,
-     "momentum": -4.16
-    },
-    {
-     "rs": -13.47,
-     "momentum": -5.97
-    }
-   ],
-   "ubah_20h": -4.1
+   "ubah_20h": -1.71
   },
   {
    "id": "IDXBASIC",
    "sektor": "Barang Baku",
-   "rs": -20.52,
-   "momentum": -2.68,
+   "rs": -19.38,
+   "momentum": 0.63,
+   "kuadran": "Membaik",
+   "jejak": [
+    {
+     "rs": -14.72,
+     "momentum": -6.62
+    },
+    {
+     "rs": -16.34,
+     "momentum": -5.45
+    },
+    {
+     "rs": -17.86,
+     "momentum": -3.24
+    },
+    {
+     "rs": -19.38,
+     "momentum": 0.63
+    }
+   ],
+   "ubah_20h": -2.12
+  },
+  {
+   "id": "IDXFINANCE",
+   "sektor": "Keuangan",
+   "rs": 11.72,
+   "momentum": -3.42,
+   "kuadran": "Melemah",
+   "jejak": [
+    {
+     "rs": 9.79,
+     "momentum": -1.96
+    },
+    {
+     "rs": 11.02,
+     "momentum": 0.43
+    },
+    {
+     "rs": 11.8,
+     "momentum": -0.93
+    },
+    {
+     "rs": 11.72,
+     "momentum": -3.42
+    }
+   ],
+   "ubah_20h": -2.21
+  },
+  {
+   "id": "IDXNONCYC",
+   "sektor": "Konsumen Primer",
+   "rs": 4.19,
+   "momentum": -2.98,
+   "kuadran": "Melemah",
+   "jejak": [
+    {
+     "rs": 4.51,
+     "momentum": -3.01
+    },
+    {
+     "rs": 5.94,
+     "momentum": 0.58
+    },
+    {
+     "rs": 5.86,
+     "momentum": -2.04
+    },
+    {
+     "rs": 4.19,
+     "momentum": -2.98
+    }
+   ],
+   "ubah_20h": -3.33
+  },
+  {
+   "id": "IDXINDUST",
+   "sektor": "Perindustrian",
+   "rs": -3.34,
+   "momentum": -4.16,
    "kuadran": "Tertinggal",
    "jejak": [
     {
-     "rs": -14.82,
-     "momentum": -9.63
+     "rs": -1.08,
+     "momentum": 1.74
     },
     {
-     "rs": -15.95,
-     "momentum": -3.63
+     "rs": -5.45,
+     "momentum": -5.31
     },
     {
-     "rs": -17.6,
-     "momentum": -3.07
+     "rs": -5.27,
+     "momentum": -10.32
     },
     {
-     "rs": -20.52,
-     "momentum": -2.68
+     "rs": -3.34,
+     "momentum": -4.16
     }
    ],
-   "ubah_20h": -4.06
+   "ubah_20h": 0.99
+  },
+  {
+   "id": "IDXTRANS",
+   "sektor": "Transportasi & Logistik",
+   "rs": -4.22,
+   "momentum": -11.32,
+   "kuadran": "Tertinggal",
+   "jejak": [
+    {
+     "rs": 0.62,
+     "momentum": -11.48
+    },
+    {
+     "rs": -0.68,
+     "momentum": 0.61
+    },
+    {
+     "rs": -1.6,
+     "momentum": -3.16
+    },
+    {
+     "rs": -4.22,
+     "momentum": -11.32
+    }
+   ],
+   "ubah_20h": -7.56
+  },
+  {
+   "id": "IDXPROPERT",
+   "sektor": "Properti & Real Estat",
+   "rs": -5.02,
+   "momentum": -3.88,
+   "kuadran": "Tertinggal",
+   "jejak": [
+    {
+     "rs": -4.15,
+     "momentum": -8.41
+    },
+    {
+     "rs": -5.24,
+     "momentum": -5.53
+    },
+    {
+     "rs": -3.89,
+     "momentum": -1.05
+    },
+    {
+     "rs": -5.02,
+     "momentum": -3.88
+    }
+   ],
+   "ubah_20h": -7.37
+  },
+  {
+   "id": "IDXCYCLIC",
+   "sektor": "Konsumen Non-Primer",
+   "rs": -12.73,
+   "momentum": -6.07,
+   "kuadran": "Tertinggal",
+   "jejak": [
+    {
+     "rs": -7.76,
+     "momentum": -3.33
+    },
+    {
+     "rs": -7.82,
+     "momentum": -2.29
+    },
+    {
+     "rs": -7.21,
+     "momentum": -2.93
+    },
+    {
+     "rs": -12.73,
+     "momentum": -6.07
+    }
+   ],
+   "ubah_20h": -4.44
+  },
+  {
+   "id": "IDXENERGY",
+   "sektor": "Energi",
+   "rs": -13.3,
+   "momentum": -4.44,
+   "kuadran": "Tertinggal",
+   "jejak": [
+    {
+     "rs": -8.25,
+     "momentum": -9.98
+    },
+    {
+     "rs": -11.39,
+     "momentum": -7.33
+    },
+    {
+     "rs": -13.34,
+     "momentum": -5.14
+    },
+    {
+     "rs": -13.3,
+     "momentum": -4.44
+    }
+   ],
+   "ubah_20h": -3.81
   },
   {
    "id": "IDXTECHNO",
    "sektor": "Teknologi",
-   "rs": -31.81,
-   "momentum": -9.57,
+   "rs": -32.51,
+   "momentum": -10.65,
    "kuadran": "Tertinggal",
    "jejak": [
     {
-     "rs": -28.94,
-     "momentum": -13.31
+     "rs": -27.45,
+     "momentum": -14.69
     },
     {
-     "rs": -26.33,
-     "momentum": -5.13
+     "rs": -28.07,
+     "momentum": -6.75
     },
     {
-     "rs": -28.79,
-     "momentum": -7.74
+     "rs": -29.86,
+     "momentum": -8.44
     },
     {
-     "rs": -31.81,
-     "momentum": -9.57
+     "rs": -32.51,
+     "momentum": -10.65
     }
    ],
-   "ubah_20h": -13.28
+   "ubah_20h": -14.51
   }
  ]
 }
