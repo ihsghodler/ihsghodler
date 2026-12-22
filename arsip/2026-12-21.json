@@ -25,10 +25,10 @@
    "label_pekan": "21–25 Des 2026",
    "data_per": "2026-12-18",
    "dibuat": "2026-12-19T07:46:22+07:00",
-   "diperbarui": "2026-12-23T06:10:53+07:00",
+   "diperbarui": "2026-12-23T06:32:42+07:00",
    "ihsg_dasar": 5191.5,
    "ihsg_w1": -0.06,
-   "diperbarui_label": "Rabu, 23 Des 2026, 06.10 WIB",
+   "diperbarui_label": "Rabu, 23 Des 2026, 06.32 WIB",
    "skor": -0.36,
    "bias": "Cenderung melemah",
    "bias_kode": "turun",
@@ -10221,7 +10221,15 @@
    "lolos_tren": 1,
    "lolos_semua": 1,
    "tampil": 1,
-   "siap": 0
+   "siap": 0,
+   "ubah": [
+    {
+     "arah": "keluar",
+     "kode": "AALI",
+     "alasan": "harga 9.350 di bawah MA50 9.380"
+    }
+   ],
+   "ubah_teks": "Perubahan sejak penutupan sebelumnya: AALI keluar: harga 9.350 di bawah MA50 9.380."
   }
  ],
  "minervini": [
