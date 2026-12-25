@@ -343,7 +343,7 @@ const KUIS = [
  {
   "judul": "Duitnya ngalir ke mana?",
   "ingat": "Income statement bilang untung atau nggak, balance sheet bilang punya apa dan utang berapa, cash flow bilang duitnya beneran masuk atau nggak.",
-  "suara": "Bu Tini bingung. Untungnya lima belas juta, tapi lacinya cuma nambah lima juta. Sepuluh jutanya ke mana? Ternyata nggak hilang. Ada yang jadi stok beras, ada yang jadi kompor baru, ada yang dibagi jadi dividen. Makanya untung dan uang itu dua hal yang beda. Yang paling enak dilihat namanya free cash flow, uang yang benar-benar bebas setelah usahanya diurus. Untung itu pendapat di catatan. Free cash flow itu uang di laci.",
+  "suara": "Bu Tini bingung. Untungnya lima belas juta, tapi lacinya cuma nambah lima juta. Sepuluh jutanya ke mana? Ternyata nggak hilang. Ada yang jadi stok beras, ada yang jadi kompor baru, ada yang dibagi jadi dividen. Makanya untung dan uang itu dua hal yang beda. Yang paling enak dilihat namanya free cash flow, uang yang benar-benar bebas setelah usahanya diurus. Untung bisa cuma ada di catatan. Free cash flow itu uang yang beneran ada.",
   "soal": [
    [
     "Net profit Rp20 juta, depreciation Rp4 juta, stok naik Rp6 juta, capex Rp8 juta, tanpa dividen. Laci nambah…",
@@ -411,7 +411,7 @@ const KUIS = [
  {
   "judul": "DCF: harga dari uang yang bakal masuk",
   "ingat": "Uang nanti dipotong pakai discount rate. Buat menilai seluruh perusahaan, pakai WACC.",
-  "suara": "DCF itu kedengarannya seram, padahal cuma empat langkah. Tebak uang yang bakal dihasilkan warungnya lima tahun ke depan. Potong satu-satu ke nilai hari ini. Hitung nilai semua tahun sesudahnya sekaligus, namanya terminal value. Jumlahkan, kurangi utang, bagi jumlah lembar. Ketemu seratus lima puluh dua ribu. Tapi geser tebakannya sedikit aja, hasilnya lari jauh. Jadi DCF nggak ngasih tahu harga yang benar. Dia ngasih tahu apa yang harus kamu percaya.",
+  "suara": "DCF itu kedengarannya seram, padahal cuma empat langkah. Tebak uang yang bakal dihasilkan warungnya lima tahun ke depan. Potong satu-satu ke nilai hari ini. Hitung nilai semua tahun sesudahnya sekaligus, namanya terminal value. Jumlahkan, kurangi utang, bagi jumlah lembar. Ketemu seratus lima puluh dua ribu. Tapi geser tebakannya sedikit aja, hasilnya lari jauh. Jadi DCF nggak bisa bilang harga pastinya. Tapi dia bisa nunjukin, supaya harga ini pantas, apa yang harus terjadi.",
   "soal": [
    [
     "Enterprise value Rp300 juta, utang bersih Rp50 juta, 1.000 lembar. Per lembar…",
@@ -479,7 +479,7 @@ const KUIS = [
  {
   "judul": "Ada yang mau beli, nggak?",
   "ingat": "Harga di chart itu bukti transaksi, tapi yang pindah tangan mungkin cuma sedikit.",
-  "suara": "Di layar tulisannya seribu lima ratus. Begitu kamu jual semua, dapatnya rata-rata cuma seribu dua ratus sembilan puluhan. Lho, kok bisa? Soalnya harga di layar itu harga transaksi terakhir, bukan janji. Kamu cuma bisa jual ke orang yang lagi antre. Kalau antreannya tipis, harganya kamu dorong turun sendiri. Itu namanya liquidity. Jadi sebelum beli, jangan cuma nanya bisa naik berapa. Tanya juga, nanti keluarnya lewat mana, dan butuh berapa hari.",
+  "suara": "Di layar tulisannya seribu lima ratus. Begitu kamu jual semua, dapatnya rata-rata cuma seribu empat ratus dua puluhan. Lho, kok bisa? Soalnya harga di layar itu harga transaksi terakhir, bukan janji. Kamu cuma bisa jual ke orang yang lagi antre. Kalau antreannya tipis, harganya kamu dorong turun sendiri. Itu namanya liquidity. Jadi sebelum beli, jangan cuma nanya bisa naik berapa. Tanya juga, nanti keluarnya lewat mana, dan butuh berapa hari.",
   "soal": [
    [
     "Harga terakhir di layar Rp1.000. Kamu mau jual 500 lot dan antrean bid-nya cuma 50 lot. Kemungkinan…",
