@@ -1,0 +1,50 @@
+@font-face{font-family:Lilita;src:url(aset/lilita.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Jakarta;src:url(aset/jakarta.woff2) format("woff2");font-weight:200 800;font-display:swap}
+:root{--teal:#0b5a5e;--teal2:#00897b;--kunyit:#f2b632;--bata:#b8452c;--latar:#f1f7f5;--tinta:#12302f;--redup:#50696a;--garis:#c9dcd8;--krem:#fce7b6}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--latar);color:var(--tinta);font:400 17px/1.55 Jakarta,system-ui,sans-serif;padding-bottom:40px}
+h1,h2{font-family:Lilita,Jakarta,sans-serif;font-weight:400;line-height:1.1;color:var(--teal);text-wrap:balance}
+a{color:var(--teal)}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--teal2);outline-offset:2px}
+.tenda{height:44px;background:repeating-linear-gradient(90deg,#0b7f86 0 42px,#fffaf0 42px 84px);-webkit-mask:radial-gradient(21px at 21px 23px,#000 98%,#0000) 0 0/42px 100%,linear-gradient(#000 0 0) 0 0/100% 23px no-repeat;mask:radial-gradient(21px at 21px 23px,#000 98%,#0000) 0 0/42px 100%,linear-gradient(#000 0 0) 0 0/100% 23px no-repeat}
+main{max-width:600px;margin:0 auto;padding:0 18px}
+.kepala{display:flex;align-items:flex-end;justify-content:space-between;gap:8px;border-bottom:3px solid var(--kunyit);min-height:190px}
+.kepala div{padding:20px 0 22px;flex:1}
+.kepala small{display:block;font-weight:700;font-size:16px;color:var(--bata);margin-bottom:4px}
+.kepala h1{font-size:clamp(32px,9.4vw,44px)}
+.kepala img{height:200px;width:auto;margin-top:-10px;flex:none}
+section{margin-top:22px;scroll-margin-top:14px}
+.kartu{background:#fff;border-radius:16px;padding:18px}
+h2{font-size:25px;margin-bottom:10px}
+.putar{display:flex;align-items:center;gap:14px;width:100%;border:0;background:var(--kunyit);border-radius:14px;padding:13px 16px;text-align:left;font-weight:700}
+.putar svg{width:44px;height:44px;flex:none}
+.putar span{display:block;font-weight:500;font-size:15px}
+.jalur{height:8px;border-radius:4px;background:var(--garis);margin:14px 0 4px;overflow:hidden}
+.jalur i{display:block;height:100%;width:0;background:var(--teal2)}
+details{margin-top:10px}summary{cursor:pointer;font-weight:600;color:var(--teal);padding:6px 0}
+.ingat{background:var(--krem);border-radius:16px;padding:16px 18px;margin-bottom:12px}
+.ingat b{display:block;font-family:Lilita,sans-serif;font-weight:400;font-size:20px;margin-bottom:2px}
+.soal{background:#fff;border-radius:16px;padding:18px;margin-bottom:12px}
+.soal p{font-weight:700;margin-bottom:12px}
+.pil{display:flex;align-items:center;gap:10px;width:100%;min-height:50px;text-align:left;background:#fff;border:2px solid var(--garis);border-radius:12px;padding:10px 14px;margin-top:8px;font-weight:500}
+.pil:hover:not(:disabled){border-color:var(--teal2)}
+.pil:disabled{cursor:default;color:var(--tinta);opacity:.62}
+.pil.benar{border-color:var(--teal2);background:#e2f3ef;opacity:1;font-weight:700}
+.pil.salah{border-color:var(--bata);background:#fbeae6;opacity:1}
+.pil em{font-style:normal;font-weight:700;margin-left:auto;font-size:15px;white-space:nowrap}
+.kata{display:flex;gap:10px;margin-top:14px}
+.kata img{width:40px;height:40px;border-radius:50%;flex:none;background:var(--kunyit);object-fit:cover;object-position:top}
+.kata div{background:var(--latar);border-radius:4px 14px 14px 14px;padding:10px 14px}
+.hasil{display:flex;align-items:flex-end;gap:12px;background:var(--teal);color:#fff;border-radius:16px;padding:16px 0 0 18px;overflow:hidden}
+.hasil div{flex:1;padding-bottom:18px}.hasil h2{color:#fff;font-size:30px;margin-bottom:4px}.hasil img{height:170px;flex:none}
+.hasil button{margin-top:12px;border:0;background:var(--kunyit);color:var(--tinta);border-radius:12px;padding:11px 18px;font-weight:700}
+.pindah{display:flex;justify-content:space-between;gap:10px;margin-top:22px;font-weight:600}
+.pindah a{padding:10px 0}
+.daftar a{display:flex;gap:14px;align-items:baseline;padding:13px 0;border-bottom:1px solid var(--garis);text-decoration:none;color:var(--tinta);font-weight:600}
+.daftar a b{font-family:Lilita,sans-serif;font-weight:400;color:var(--bata);font-size:20px;min-width:24px}
+.besar{display:block;text-align:center;background:var(--kunyit);color:var(--tinta);font-weight:700;border-radius:14px;padding:15px;text-decoration:none;margin-top:16px}
+footer{margin-top:30px;font-size:14px;color:var(--redup)}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
