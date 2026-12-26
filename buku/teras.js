@@ -1,12 +1,14 @@
-// Satu halaman untuk semua bab: ?bab=1#suara atau ?bab=1#kuis. Isi soal ada di kuis.js.
+// Satu halaman untuk semua bab: ?b=1#suara atau ?b=1#kuis. Isi soal ada di kuis.js.
+// ?bab= dipakai PDF cetakan lama (18 bab, sebelum bab modal kerja ada), jadi nomornya tetap nomor lama.
 (function () {
   'use strict';
-  const isi = document.getElementById('isi'), n = Number(new URLSearchParams(location.search).get('bab')), b = KUIS[n - 1];
+  const isi = document.getElementById('isi'), q = new URLSearchParams(location.search), LAMA = KUIS.filter((x) => !x.berkas), kunci = q.has('bab') ? 'bab' : 'b', D = q.has('bab') ? LAMA : KUIS;
+  const n = Number(q.get(kunci)), b = D[n - 1];
   const el = (h) => { const t = document.createElement('template'); t.innerHTML = h.trim(); return t.content.firstElementChild; };
   const kaki = '<footer>Untuk belajar, bukan ajakan membeli atau menjual saham. Suara dan gambar Kak Wulan dibuat dengan bantuan AI.</footer>';
   if (!b) {
     isi.innerHTML = '<div class="kepala"><div><h1>Duduk dulu di teras</h1></div><img src="aset/wulan_jelas.webp" alt="Kak Wulan"></div><section class="daftar">' +
-      KUIS.map((x, i) => `<a href="?bab=${i + 1}"><b>${i + 1}</b>${x.judul}</a>`).join('') + '</section>' + kaki;
+      KUIS.map((x, i) => `<a href="?b=${i + 1}"><b>${i + 1}</b>${x.judul}</a>`).join('') + '</section>' + kaki;
     return;
   }
   document.title = `Bab ${n}: ${b.judul}`;
@@ -15,10 +17,10 @@
       <button class="putar" type="button"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="22" fill="#12302f"/><path class="ik" d="M17 13l15 9-15 9z" fill="#f2b632"/></svg><div><b>Putar</b><span></span></div></button>
       <div class="jalur"><i></i></div><details><summary>Baca teksnya</summary><p>${b.suara}</p></details></section>
     <section id="kuis"><h2>Tiga soal, santai aja</h2><div class="ingat"><b>Ingat lagi, yuk</b>${b.ingat}</div><div class="soal2"></div></section>
-    <nav class="pindah">${n > 1 ? `<a href="?bab=${n - 1}">Bab ${n - 1}</a>` : '<span></span>'}<a href="./">Semua bab</a>${n < KUIS.length ? `<a href="?bab=${n + 1}">Bab ${n + 1}</a>` : '<span></span>'}</nav>${kaki}`;
+    <nav class="pindah">${n > 1 ? `<a href="?${kunci}=${n - 1}">Bab ${n - 1}</a>` : '<span></span>'}<a href="./">Semua bab</a>${n < D.length ? `<a href="?${kunci}=${n + 1}">Bab ${n + 1}</a>` : '<span></span>'}</nav>${kaki}`;
 
   // suara
-  const a = new Audio(`suara/bab${String(n).padStart(2, '0')}.mp3`); a.preload = 'metadata';
+  const a = new Audio(`suara/${b.berkas || 'bab' + String(LAMA.indexOf(b) + 1).padStart(2, '0')}.mp3`); a.preload = 'metadata';
   const t = isi.querySelector('.putar'), lbl = t.querySelector('b'), ket = t.querySelector('span'), ik = t.querySelector('.ik'), bar = isi.querySelector('.jalur i');
   const jam = (s) => `${Math.floor(s / 60)}.${String(Math.floor(s % 60)).padStart(2, '0')}`;
   const segar = () => { const p = a.paused; lbl.textContent = p ? 'Putar' : 'Jeda'; ik.setAttribute('d', p ? 'M17 13l15 9-15 9z' : 'M15 13h5v18h-5zM24 13h5v18h-5z'); if (a.duration) { ket.textContent = `${jam(a.currentTime)} dari ${jam(a.duration)}`; bar.style.width = `${a.currentTime / a.duration * 100}%`; } };

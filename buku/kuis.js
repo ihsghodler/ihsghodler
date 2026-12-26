@@ -375,6 +375,41 @@ const KUIS = [
   ]
  },
  {
+  "judul": "Untungnya besar, uangnya nyangkut",
+  "berkas": "modal_kerja",
+  "ingat": "Cash conversion cycle = ARDOH + IDOH − APDOH. Itu lamanya uangmu nyangkut, dari beli bahan sampai dibayar pembeli.",
+  "suara": "Bu Tini lagi senang. Kantor di ujung jalan mau pesan katering tiap hari. Tapi bayarnya sebulan kemudian. Aku tanya, berasnya siapa yang nalangin? Soalnya beras dibeli sekarang, uangnya baru datang nanti. Kalau pesanannya jadi tiga kali lipat, yang ditalangin juga tiga kali lipat. Banyak usaha tutup bukan karena sepi, tapi karena uangnya nyangkut. Jadi jangan cuma tanya untungnya berapa. Tanya juga, uangnya balik berapa hari lagi.",
+  "soal": [
+   [
+    "Bu Tini ambil beras hari ini, bayarnya 20 hari lagi. Itu namanya apa?",
+    [
+     "Utang usaha, atau accounts payable",
+     "Piutang usaha, atau accounts receivable",
+     "Inventory"
+    ],
+    "Berasnya sudah diambil, uangnya belum dibayar. Itu pinjam waktu dari pemasok."
+   ],
+   [
+    "ARDOH 40 hari, IDOH 30 hari, APDOH 25 hari. Uangnya nyangkut berapa lama?",
+    [
+     "45 hari",
+     "95 hari",
+     "35 hari"
+    ],
+    "40 + 30 − 25 = 45 hari. APDOH dikurangi, karena selama itu kamu belum bayar pemasok."
+   ],
+   [
+    "Dua perusahaan ROE-nya sama-sama 20%. Kenapa kamu masih harus bongkar isinya?",
+    [
+     "Karena bisa jadi yang satu tinggi cuma gara-gara utangnya banyak",
+     "Karena ROE nggak ada gunanya",
+     "Karena yang sahamnya lebih mahal pasti lebih bagus"
+    ],
+    "ROE bisa datang dari margin, perputaran aset, atau utang. Cari tahu mesin mana yang kerja."
+   ]
+  ]
+ },
+ {
   "judul": "Uang nanti nggak sama dengan uang sekarang",
   "ingat": "Free cash flow itu uang yang bebas setelah usaha dan peralatannya diurus.",
   "suara": "Mau satu setengah juta hari ini, atau satu setengah juta tiga tahun lagi? Pasti hari ini, kan? Soalnya uang hari ini bisa diputar dulu, dan yang nanti belum tentu datang. Makanya uang masa depan selalu kita potong nilainya. Persen pemotongnya namanya discount rate. Makin lama nunggunya, makin besar potongannya. Makin berisiko usahanya, makin besar juga. Buat satu perusahaan, pemotongnya kita sebut WACC, rata-rata yang diminta semua orang yang memodali.",
