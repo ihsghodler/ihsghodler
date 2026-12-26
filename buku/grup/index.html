@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Teras Kak Wulan</title>
+<link rel="icon" href="../aset/wulan_kepala.webp"><link rel="stylesheet" href="../gaya.css">
+<style>.grup{text-align:center;padding:28px 0 48px}.grup img{width:min(260px,70%);display:block;margin:0 auto}.grup h1{margin:18px 0 8px}.grup p{margin:0 auto 20px;max-width:34ch}
+.grup a{display:inline-block;background:#f2b632;color:#12302f;font-weight:700;text-decoration:none;border-radius:14px;padding:14px 24px}.grup a[hidden]{display:none}</style></head>
+<body><div class="tenda" aria-hidden="true"></div><main class="grup"><img src="../aset/wulan_tawa.webp" alt="Kak Wulan tertawa">
+<h1>Ketemu juga!</h1><p id="ket" role="status">Sebentar, aku bukain pintunya.</p><a id="gabung" hidden>Gabung grup WhatsApp</a></main>
+<script>
+const ket = document.getElementById("ket"), a = document.getElementById("gabung");
+fetch("https://lynk-webhook.rosmaidasiagian46.workers.dev/grup").then(r => r.json()).then(({ tautan }) => {
+  if (!tautan) { ket.textContent = "Grupnya masih disiapkan. Klik lagi titik merahnya beberapa hari lagi, ya."; return; }
+  a.href = tautan; a.hidden = false; ket.textContent = "Kalau WhatsApp nggak kebuka sendiri, pakai tombol di bawah."; location.href = tautan;
+}).catch(() => { ket.textContent = "Koneksinya lagi putus. Coba muat ulang halaman ini."; });
+</script></body></html>
