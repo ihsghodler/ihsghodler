@@ -571,7 +571,9 @@ details.ix-lain[open] > summary.ix-lain-judul { margin-bottom: 12px; }
           <p class="ix-note">Net asing BEI 5 hari: <b data-draw="fig" data-source="aliran" data-field="asing_5h" data-row="0" data-tone="sign">—</b>. Data per <span data-draw="fig" data-source="aliran" data-field="tanggal" data-row="0">—</span>.</p>
         </div>
       </div>
-      <h3 class="ix-kpi-label">Peringkat ETF negara emerging market Asia: <b data-draw="t-peringkat" data-source="aliran_negara">—</b></h3>
+      <details class="ix-lain" id="lipat-negara">
+        <summary class="ix-lain-judul">Peringkat ETF negara emerging market Asia</summary>
+      <p class="ix-kpi-label"><b data-draw="t-peringkat" data-source="aliran_negara">—</b></p>
       <p class="ix-note">Harga ETF saham tiap negara di bursa AS dibanding EEM (ETF emerging market). Diurutkan dari kinerja 20 hari bursa. Ini kinerja harga, bukan jumlah dana yang masuk.</p>
       <div class="ix-scroll">
         <table class="ix-table" id="tabel-negara" data-source="aliran_negara" data-row-key="id">
@@ -579,6 +581,7 @@ details.ix-lain[open] > summary.ix-lain-judul { margin-bottom: 12px; }
           <tbody data-draw="tb-negara"></tbody>
         </table>
       </div>
+      </details>
       <div class="ix-scroll">
         <table class="ix-table" id="tabel-aliran" data-source="aliran_indikator" data-row-key="id">
           <thead><tr><th data-field="indikator">Indikator</th><th data-field="lapis">Lapis</th><th class="is-num" data-field="terakhir">Terakhir</th><th class="is-num" data-field="ubah_5h">5 hari</th><th class="is-num" data-field="ubah_20h">20 hari</th><th class="is-num" data-field="skor">Skor</th><th data-field="arti">Cara baca</th></tr></thead>
