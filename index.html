@@ -560,7 +560,7 @@ details.ix-lain[open] > summary.ix-lain-judul { margin-bottom: 12px; }
       <p class="ix-sub">Tiga pertanyaan, tiga skor dari −1 (dana keluar) sampai +1 (dana masuk). <b>Global</b>: investor dunia sedang <i>risk-on</i> (berani ambil risiko) atau <i>risk-off</i> (menghindari risiko), dibaca dari VIX, dolar, imbal hasil AS, obligasi junk, emas, yen, dan bitcoin. <b>Emerging market</b>: kalau risk-on, dananya lari ke emerging market atau tetap di AS (EEM dibanding S&amp;P 500, yuan). <b>Indonesia</b>: Indonesia kebagian atau ditinggal (EIDO dibanding EEM, rupiah, net asing BEI). Skor memakai perubahan 5 dan 20 hari dibanding kebiasaan 1 tahun terakhir. Selain net asing, semuanya membaca arah dana dari gerak harga, bukan data aliran dana langsung.</p>
       <div class="ix-aliran-atas">
         <div>
-          <p class="ix-kpi-label">Posisi kompas <span class="ix-muted">(titik tebal = hari ini, ekor = 5 pekan terakhir)</span></p>
+          <p class="ix-kpi-label">Posisi kompas <span class="ix-muted">(titik tebal = hari ini, ekor = 5 hari bursa terakhir)</span></p>
           <div class="ix-chart is-kompas" id="grafik-kompas" data-draw="c-kompas" data-source="aliran aliran_jejak">—</div>
         </div>
         <div>
@@ -570,6 +570,14 @@ details.ix-lain[open] > summary.ix-lain-judul { margin-bottom: 12px; }
           <div class="ix-chart" id="grafik-negara" data-draw="c-negara" data-source="aliran_negara">—</div>
           <p class="ix-note">Net asing BEI 5 hari: <b data-draw="fig" data-source="aliran" data-field="asing_5h" data-row="0" data-tone="sign">—</b>. Data per <span data-draw="fig" data-source="aliran" data-field="tanggal" data-row="0">—</span>.</p>
         </div>
+      </div>
+      <h3 class="ix-kpi-label">Peringkat ETF negara emerging market Asia: <b data-draw="t-peringkat" data-source="aliran_negara">—</b></h3>
+      <p class="ix-note">Harga ETF saham tiap negara di bursa AS dibanding EEM (ETF emerging market). Diurutkan dari kinerja 20 hari bursa. Ini kinerja harga, bukan jumlah dana yang masuk.</p>
+      <div class="ix-scroll">
+        <table class="ix-table" id="tabel-negara" data-source="aliran_negara" data-row-key="id">
+          <thead><tr><th data-field="negara">Peringkat dan negara</th><th class="is-num" data-field="rel_20h">20 hari vs EEM</th><th class="is-num" data-field="rel_5h">5 hari vs EEM</th><th class="is-num" data-field="ubah_20h">Harga 20 hari</th></tr></thead>
+          <tbody data-draw="tb-negara"></tbody>
+        </table>
       </div>
       <div class="ix-scroll">
         <table class="ix-table" id="tabel-aliran" data-source="aliran_indikator" data-row-key="id">
@@ -1917,6 +1925,12 @@ dash.draw('tb-rotasi', (tb) => { const S = rowsOf('rotasi_sektor'); if (!S) retu
   const urut = ['Memimpin', 'Membaik', 'Melemah', 'Tertinggal'];
   isi(tb, [...S].sort((a, b) => urut.indexOf(a.kuadran) - urut.indexOf(b.kuadran) || b.rs - a.rs), (r) => r.id, [['is-strong is-nowrap', (r) => r.sektor],
     ['is-nowrap', (r) => h('span', 'ix-pill ' + (FASE[r.kuadran] || 'is-wait'), r.kuadran)], ['is-num', (r) => delta(r.rs, 1)], ['is-num', (r) => delta(r.momentum, 1, '')], ['is-num', (r) => delta(r.ubah_20h)]]); });
+dash.draw('t-peringkat', (el) => { const N = (rowsOf('aliran_negara') || []).filter((d) => d.peringkat), I = N.find((d) => d.id === 'eido'); if (!I) return dashMark(el);
+  const p5 = I.rel_5h == null ? 0 : 1 + N.filter((d) => d.rel_5h > I.rel_5h).length;
+  el.textContent = 'Indonesia ke-' + I.peringkat + ' dari ' + N.length + ' (20 hari)' + (p5 ? ', ke-' + p5 + ' (5 hari)' : ''); });
+dash.draw('tb-negara', (tb) => { const N = rowsOf('aliran_negara'); if (!N) return tb.replaceChildren();
+  isi(tb, [...N].sort((a, b) => (a.peringkat || 99) - (b.peringkat || 99)), (r) => r.id, [['is-strong is-nowrap', (r) => [(r.peringkat || '—') + '. ', r.id === 'eido' ? h('span', 'ix-pill is-wait', r.negara) : r.negara, sub(r.etf)]],
+    ['is-num', (r) => delta(r.rel_20h, 1)], ['is-num', (r) => delta(r.rel_5h, 1)], ['is-num', (r) => delta(r.ubah_20h, 1)]]); });
 dash.draw('tb-aliran', (tb) => { const I = rowsOf('aliran_indikator'); if (!I) return tb.replaceChildren();
   isi(tb, I, (r) => r.id, [['is-strong', (r) => r.indikator], ['is-nowrap', (r) => h('span', 'ix-tag', LAPIS[r.lapis] || r.lapis)],
     ['is-num', (r) => [num(r.terakhir, Math.abs(r.terakhir) >= 1000 ? 0 : 2), sub(tgl(r.tanggal))]], ['is-num', (r) => delta(r.ubah_5h, 1)], ['is-num', (r) => delta(r.ubah_20h, 1)],
